@@ -266,10 +266,11 @@ public class Main {
         // TODO
         Student s = students.get(studentId);
         Course c = courses.get(courseCode);
-        if (s == null || c == null) {
+        // only a missing course is an error here, an unknown student simply has no application
+        if (c == null) {
             return "ERROR";
         }
-        Application app = s.findApplication(c);
+        Application app = s == null ? null : s.findApplication(c);
         if (app == null) {
             return studentId + " has no application for " + courseCode + ".";
         }

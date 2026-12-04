@@ -3,6 +3,7 @@ import java.io.BufferedWriter;
 import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.IOException;
+import java.util.ArrayList;
 
 /**
  * CMPE250 Project 2 - Course Registration System
@@ -19,6 +20,22 @@ import java.io.IOException;
  */
 public class Main {
 
+    // all students and courses, found by id or code
+    static final HashTable<Student> students = new HashTable<>(1 << 16);
+    static final HashTable<Course> courses = new HashTable<>(1 << 12);
+
+    // students and courses in the order they were added, used by the reports
+    static final ArrayList<Student> studentList = new ArrayList<>();
+    static final ArrayList<Course> courseList = new ArrayList<>();
+
+    // students sorted by id for the StudentRegistration report, only the first sortedCount are valid
+    static Student[] sortedStudents = new Student[0];
+    static int sortedCount = 0;
+
+    static CampusGraph graph; // null in phase 1
+    static int currentPhase;
+    static long applicationClock = 0; // grows with every new application to keep their order
+
     public static void main(String[] args) throws IOException {
         if (args.length < 3) {
             System.err.println("Usage: java Main 1 <input> <output>  |  java Main 2 <graph> <input> <output>");
@@ -26,6 +43,7 @@ public class Main {
         }
 
         int phase = Integer.parseInt(args[0]);
+        currentPhase = phase;
         String inputFile;
         String outputFile;
 
@@ -51,6 +69,7 @@ public class Main {
             String[] p = line.split("\\s+");
 
             String result;
+            try {
             switch (p[0]) {
                 case "AddStudent":            // AddStudent <ID> <Name> <Surname> <Department> <Year> <GPA>
                     result = addStudent(p[1], p[2], p[3], p[4], p[5], p[6]);
@@ -85,6 +104,10 @@ public class Main {
                 default:
                     result = "ERROR";
             }
+            } catch (ArrayIndexOutOfBoundsException | NumberFormatException e) {
+                // a line with missing or broken arguments is treated as an invalid command
+                result = "ERROR";
+            }
 
             // A result may span several lines; separate them with '\n' inside the string.
             writer.write(result);
@@ -99,6 +122,7 @@ public class Main {
 
     /** Reads the campus map. Every line of the file is "<NodeA> <NodeB> <Minutes>". */
     static void readGraph(String graphFile) throws IOException {
+        graph = new CampusGraph();
         BufferedReader reader = new BufferedReader(new FileReader(graphFile));
         String line;
         while ((line = reader.readLine()) != null) {
@@ -111,8 +135,10 @@ public class Main {
             String nodeB = p[1];
             int minutes = Integer.parseInt(p[2]);
             // TODO: store the path between nodeA and nodeB
+            graph.addPath(nodeA, nodeB, minutes);
         }
         reader.close();
+        graph.build(); // turn the collected paths into adjacency arrays
     }
 
     // ------------------------------------------------------------------ commands
@@ -122,48 +148,216 @@ public class Main {
 
     static String addStudent(String id, String name, String surname, String department, String year, String gpa) {
         // TODO
-        return "";
+        if (students.contains(id)) {
+            return "Student " + id + " already exists.";
+        }
+        Student s = new Student(id, name, surname, department, Integer.parseInt(year), parseHundredths(gpa));
+        students.put(id, s);
+        studentList.add(s);
+        return "Student " + name + " " + surname + " (" + id + ") added.";
     }
 
     static String addCourse(String code, String capacity, String minGpa, String day, String start, String end,
                             String building) {
         // TODO
-        return "";
+        if (courses.contains(code)) {
+            return "Course " + code + " already exists.";
+        }
+        Course c = new Course(code, Integer.parseInt(capacity), parseHundredths(minGpa), day, start, end, building);
+        if (graph != null) {
+            c.buildingNode = graph.nodeId(building); // the building is only used in phase 2
+        }
+        courses.put(code, c);
+        courseList.add(c);
+        return "Course " + code + " added.";
     }
 
     static String apply(String studentId, String courseCode) {
         // TODO
-        return "";
+        Student s = students.get(studentId);
+        Course c = courses.get(courseCode);
+        if (s == null || c == null) {
+            return "ERROR";
+        }
+        String rejected = studentId + " rejected from " + courseCode + ": ";
+
+        // 1. already applied
+        if (s.findApplication(c) != null) {
+            return rejected + "already applied.";
+        }
+        // 2. gpa
+        if (s.gpa < c.minGpa) {
+            return rejected + "insufficient GPA.";
+        }
+        // find the sessions right before and right after c on the same day
+        int pos = s.countUpTo(c.weekStart);
+        Course prev = pos > 0 ? s.schedule.get(pos - 1).course : null;
+        Course next = pos < s.schedule.size() ? s.schedule.get(pos).course : null;
+        if (prev != null && !prev.day.equals(c.day)) {
+            prev = null;
+        }
+        if (next != null && !next.day.equals(c.day)) {
+            next = null;
+        }
+        // 3. time conflict, the session before is checked first
+        if (prev != null && prev.end > c.start) {
+            return rejected + "time conflict with " + prev.code + ".";
+        }
+        if (next != null && c.end > next.start) {
+            return rejected + "time conflict with " + next.code + ".";
+        }
+        // 4. walking time between the neighbour sessions, phase 2 only
+        if (currentPhase == 2) {
+            if (prev != null && walkingTime(prev, c) > c.start - prev.end) {
+                return rejected + "cannot reach on time.";
+            }
+            if (next != null && walkingTime(c, next) > next.start - c.end) {
+                return rejected + "cannot reach on time.";
+            }
+        }
+
+        // the student is eligible, create the application
+        Application app = new Application(s, c, applicationClock++);
+        s.addToSchedule(app);
+
+        if (c.enrolled.size() < c.capacity) {
+            enroll(app);
+            return studentId + " enrolled in " + courseCode + ".";
+        }
+        // the course is full, try to take the seat of the weakest enrolled student
+        Application weakest = c.enrolled.peek();
+        if (app.strongerThan(weakest)) {
+            c.enrolled.remove(weakest);
+            putOnWaitingList(weakest);
+            enroll(app);
+            return studentId + " enrolled in " + courseCode + ", " + weakest.student.id + " moved to waiting list.";
+        }
+        putOnWaitingList(app);
+        return studentId + " added to waiting list of " + courseCode + ".";
     }
 
     static String drop(String studentId, String courseCode) {
         // TODO
-        return "";
+        Student s = students.get(studentId);
+        Course c = courses.get(courseCode);
+        if (s == null || c == null) {
+            return "ERROR";
+        }
+        Application app = s.findApplication(c);
+        if (app == null) {
+            return studentId + " is not registered or waiting for " + courseCode + ".";
+        }
+        s.removeFromSchedule(app);
+        if (!app.enrolled) {
+            c.waiting.remove(app);
+            return studentId + " removed from waiting list of " + courseCode + ".";
+        }
+        c.enrolled.remove(app);
+        if (c.waiting.isEmpty()) {
+            return studentId + " dropped " + courseCode + ".";
+        }
+        // the strongest waiting student takes the free seat
+        Application promoted = c.waiting.poll();
+        enroll(promoted);
+        return studentId + " dropped " + courseCode + ", " + promoted.student.id + " promoted from waiting list.";
     }
 
     static String getRegistrationStatus(String studentId, String courseCode) {
         // TODO
-        return "";
+        Student s = students.get(studentId);
+        Course c = courses.get(courseCode);
+        if (s == null || c == null) {
+            return "ERROR";
+        }
+        Application app = s.findApplication(c);
+        if (app == null) {
+            return studentId + " has no application for " + courseCode + ".";
+        }
+        if (app.enrolled) {
+            return studentId + " is enrolled in " + courseCode + ".";
+        }
+        return studentId + " is on the waiting list of " + courseCode + ".";
     }
 
     static String getStudent(String studentId) {
         // TODO
-        return "";
+        Student s = students.get(studentId);
+        if (s == null) {
+            return "ERROR";
+        }
+        StringBuilder sb = new StringBuilder();
+        sb.append("Schedule of ").append(s.id).append(" (").append(s.name).append(' ').append(s.surname).append("):");
+        if (s.schedule.isEmpty()) {
+            return sb.append(" empty.").toString();
+        }
+        // the schedule is already kept in chronological order
+        for (int i = 0; i < s.schedule.size(); i++) {
+            Application app = s.schedule.get(i);
+            Course c = app.course;
+            sb.append("\n- ").append(c.code).append(" (").append(c.day).append(' ').append(c.startText).append('-')
+                    .append(c.endText).append(", ").append(c.building).append("): ").append(statusText(app));
+        }
+        return sb.toString();
     }
 
     static String getCourse(String courseCode) {
         // TODO
-        return "";
+        Course c = courses.get(courseCode);
+        if (c == null) {
+            return "ERROR";
+        }
+        StringBuilder sb = new StringBuilder();
+        sb.append("Roster for ").append(c.code).append(" (").append(c.enrolled.size()).append('/').append(c.capacity)
+                .append("):\nEnrolled: ");
+        appendRoster(sb, c.enrolled.sortedStrongestFirst());
+        sb.append("\nWaiting: ");
+        appendRoster(sb, c.waiting.sortedStrongestFirst());
+        return sb.toString();
     }
 
     static String courseOccupancy() {
         // TODO
-        return "";
+        Course[] list = new Course[courseList.size()];
+        for (int i = 0; i < list.length; i++) {
+            list[i] = courseList.get(i);
+        }
+        // higher fill ratio first, compared with cross multiplication to stay exact
+        MergeSort.sort(list, (a, b) -> {
+            long left = (long) a.enrolled.size() * b.capacity;
+            long right = (long) b.enrolled.size() * a.capacity;
+            if (left != right) {
+                return left > right;
+            }
+            return a.code.compareTo(b.code) < 0;
+        });
+        StringBuilder sb = new StringBuilder("Course occupancy:");
+        for (Course c : list) {
+            sb.append("\n- ").append(c.code).append(": ").append(c.enrolled.size()).append('/').append(c.capacity)
+                    .append(" (waiting: ").append(c.waiting.size()).append(')');
+        }
+        return sb.toString();
     }
 
     static String studentRegistration() {
         // TODO
-        return "";
+        updateSortedStudents();
+        StringBuilder sb = new StringBuilder("Student registrations:");
+        for (int i = 0; i < sortedCount; i++) {
+            Student s = sortedStudents[i];
+            sb.append("\n- ").append(s.id).append(": ");
+            if (s.schedule.isEmpty()) {
+                sb.append("none");
+                continue;
+            }
+            for (int j = 0; j < s.schedule.size(); j++) {
+                Application app = s.schedule.get(j);
+                if (j > 0) {
+                    sb.append(", ");
+                }
+                sb.append(app.course.code).append(" (").append(statusText(app)).append(')');
+            }
+        }
+        return sb.toString();
     }
 
     static String route(int phase, String nodeA, String nodeB) {
@@ -171,6 +365,83 @@ public class Main {
             return "ERROR";
         }
         // TODO
-        return "";
+        int a = graph.nodeId(nodeA);
+        int b = graph.nodeId(nodeB);
+        int d = graph.distance(a, b);
+        if (d == CampusGraph.INF) {
+            return "Cannot reach " + nodeB + " from " + nodeA + ".";
+        }
+        return "Shortest walk from " + nodeA + " to " + nodeB + " is " + d + " minutes.";
+    }
+
+    // ------------------------------------------------------------------ helpers
+
+    /** turns a number with two decimals like "3.50" into an integer like 350, without using doubles */
+    static int parseHundredths(String text) {
+        int dot = text.indexOf('.');
+        if (dot < 0) {
+            return Integer.parseInt(text) * 100;
+        }
+        int whole = dot == 0 ? 0 : Integer.parseInt(text.substring(0, dot));
+        String fraction = (text.substring(dot + 1) + "00").substring(0, 2);
+        return whole * 100 + Integer.parseInt(fraction);
+    }
+
+    /** walking time between the buildings of two courses */
+    static int walkingTime(Course from, Course to) {
+        if (from.building.equals(to.building)) {
+            return 0;
+        }
+        return graph.distance(from.buildingNode, to.buildingNode);
+    }
+
+    static void enroll(Application app) {
+        app.enrolled = true;
+        app.course.enrolled.add(app);
+    }
+
+    static void putOnWaitingList(Application app) {
+        app.enrolled = false;
+        app.course.waiting.add(app);
+    }
+
+    static String statusText(Application app) {
+        return app.enrolled ? "ENROLLED" : "WAITING";
+    }
+
+    /** writes "id (score), id (score), ..." or "none" for an empty list */
+    static void appendRoster(StringBuilder sb, Application[] apps) {
+        if (apps.length == 0) {
+            sb.append("none");
+            return;
+        }
+        for (int i = 0; i < apps.length; i++) {
+            if (i > 0) {
+                sb.append(", ");
+            }
+            sb.append(apps[i].student.id).append(" (").append(apps[i].score).append(')');
+        }
+    }
+
+    /**
+     * keeps sortedStudents sorted by id.
+     * only the students added since the last report are sorted, then merged with the old sorted part.
+     */
+    static void updateSortedStudents() {
+        int total = studentList.size();
+        if (sortedCount == total) {
+            return;
+        }
+        Ordering<Student> byId = (a, b) -> a.id.compareTo(b.id) < 0;
+        int newCount = total - sortedCount;
+        Student[] fresh = new Student[newCount];
+        for (int i = 0; i < newCount; i++) {
+            fresh[i] = studentList.get(sortedCount + i);
+        }
+        MergeSort.sort(fresh, byId);
+        Student[] merged = new Student[total];
+        MergeSort.merge(sortedStudents, 0, sortedCount, fresh, 0, newCount, merged, 0, byId);
+        sortedStudents = merged;
+        sortedCount = total;
     }
 }

@@ -69,7 +69,6 @@ public class Main {
             String[] p = line.split("\\s+");
 
             String result;
-            try {
             switch (p[0]) {
                 case "AddStudent":            // AddStudent <ID> <Name> <Surname> <Department> <Year> <GPA>
                     result = addStudent(p[1], p[2], p[3], p[4], p[5], p[6]);
@@ -103,10 +102,6 @@ public class Main {
                     break;
                 default:
                     result = "ERROR";
-            }
-            } catch (ArrayIndexOutOfBoundsException | NumberFormatException e) {
-                // a line with missing or broken arguments is treated as an invalid command
-                result = "ERROR";
             }
 
             // A result may span several lines; separate them with '\n' inside the string.

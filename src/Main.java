@@ -321,13 +321,16 @@ public class Main {
             list[i] = courseList.get(i);
         }
         // higher fill ratio first, compared with cross multiplication to stay exact
-        MergeSort.sort(list, (a, b) -> {
-            long left = (long) a.enrolled.size() * b.capacity;
-            long right = (long) b.enrolled.size() * a.capacity;
-            if (left != right) {
-                return left > right;
+        MergeSort.sort(list, new Ordering<Course>() {
+            @Override
+            public boolean before(Course a, Course b) {
+                long left = (long) a.enrolled.size() * b.capacity;
+                long right = (long) b.enrolled.size() * a.capacity;
+                if (left != right) {
+                    return left > right;
+                }
+                return a.code.compareTo(b.code) < 0;
             }
-            return a.code.compareTo(b.code) < 0;
         });
         StringBuilder sb = new StringBuilder("Course occupancy:");
         for (Course c : list) {

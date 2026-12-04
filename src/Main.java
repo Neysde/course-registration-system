@@ -265,7 +265,10 @@ public class Main {
         if (c == null) {
             return "ERROR";
         }
-        Application app = s == null ? null : s.findApplication(c);
+        Application app = null;
+        if (s != null) {
+            app = s.findApplication(c);
+        }
         if (app == null) {
             return studentId + " has no application for " + courseCode + ".";
         }

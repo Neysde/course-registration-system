@@ -1,0 +1,907 @@
+Student Can Aslan (2019100074) added.
+Student Yagmur Korkmaz (2024400918) added.
+Student Murat Kalkan (2020200812) added.
+Student Murat Erdogan (2022800195) added.
+Student Ceren Oral (2024200474) added.
+Student Aslihan Kilic (2019400784) added.
+Student Efe Kaya (2020800908) added.
+Student Cansu Cetin (2019500852) added.
+Student Murat Kaplan (2024100383) added.
+Student Ahmet_Emir Tunc (2022700977) added.
+Student Elif_Naz Koc (2022400243) added.
+Student Doruk Tekin (2019200391) added.
+Student Ilker Aydin (2020800266) added.
+Student Ali Gul (2018500251) added.
+Student Elif Arslan (2018500100) added.
+Student Ali Uysal (2025800640) added.
+Student Mustafa Tunc (2021200750) added.
+Student Burak Yildiz (2021200394) added.
+Student Damla Aslan (2024500735) added.
+Student Volkan Duman (2022300524) added.
+Student Ebru Arslan (2022300094) added.
+Student Yagmur Akbas (2019100040) added.
+Student Defne Tunc (2023800595) added.
+Student Mustafa Avci (2021800679) added.
+Student Deniz Keskin (2022400507) added.
+Student Ebru Yildirim (2019300693) added.
+Student Gizem Oral (2019100505) added.
+Student Okan Simsek (2025500884) added.
+Student Fatma Kurtulus (2022300273) added.
+Student Ahmet_Emir Avci (2020800520) added.
+Student Sena Yavuz (2020300462) added.
+Student Selin Sahin (2019700593) added.
+Student Serkan Celik (2024800965) added.
+Student Ahmet_Emir Korkmaz (2020400680) added.
+Student Irem Bulut (2024800216) added.
+Student Deniz Kurt (2025100694) added.
+Student Berk Yilmaz (2019800085) added.
+Student Damla Erdogan (2020500400) added.
+Student Zeynep Ozturk (2018400213) added.
+Student Umut Kalkan (2020100708) added.
+Student Cem Aslan (2022200318) added.
+Student Levent Coskun (2025800257) added.
+Student Elif_Naz Kaya (2021100855) added.
+Student Berk Tekin (2025200705) added.
+Student Mert Kalkan (2020200081) added.
+Student Ahmet Toprak (2025300972) added.
+Student Volkan Karaca (2022300909) added.
+Student Ozan Tunc (2023700723) added.
+Course AST626 added.
+Course ALC672 added.
+Course ARC223 added.
+Course ALC158 added.
+Course AST306 added.
+Course ARC686 added.
+Course ALC255 added.
+Course AST243 added.
+Course ARC182 added.
+Course ALC654 added.
+Course ARC648 added.
+Course ALC855 added.
+Course ALC396 added.
+Course ALC137 added.
+Course ARC553 added.
+Course AST841 added.
+Course ALC271 added.
+2018500251 enrolled in AST306.
+2020400680 enrolled in ALC271.
+2022300524 enrolled in ALC271, 2020400680 moved to waiting list.
+Roster for ARC182 (0/2):
+Enrolled: none
+Waiting: none
+2018500251 enrolled in AST626.
+2022400243 enrolled in ARC648.
+2020100708 added to waiting list of ALC271.
+2022300524 dropped ALC271, 2020400680 promoted from waiting list.
+2024100383 enrolled in ALC271, 2020400680 moved to waiting list.
+Schedule of 2018500251 (Ali Gul):
+- AST626 (Mon 08:30-10:00, ETA): ENROLLED
+- AST306 (Wed 08:00-09:00, WASHBURN): ENROLLED
+2025300972 rejected from ALC255: insufficient GPA.
+2025100694 enrolled in ALC255.
+2023800595 added to waiting list of ALC271.
+2025200705 added to waiting list of ALC271.
+2024100383 dropped ALC271, 2020400680 promoted from waiting list.
+Shortest walk from AB to KARE is 14 minutes.
+2021100855 rejected from ARC648: insufficient GPA.
+Roster for ALC855 (0/3):
+Enrolled: none
+Waiting: none
+2020100708 enrolled in AST243.
+2019800085 added to waiting list of ALC271.
+2020100708 dropped AST243.
+2020200812 has no application for ALC396.
+Student Eren Altun (2020300252) added.
+2018500251 dropped AST306.
+2023800595 enrolled in AST841.
+2022200318 enrolled in ARC223.
+2020200081 enrolled in ALC137.
+Shortest walk from WASHBURN to ETA is 17 minutes.
+2023800595 rejected from AST841: already applied.
+Roster for ALC137 (1/3):
+Enrolled: 2020200081 (959)
+Waiting: none
+2020500400 added to waiting list of ALC271.
+2024800965 added to waiting list of ALC271.
+2019500852 enrolled in AST841.
+2020100708 enrolled in ALC855.
+2022300094 added to waiting list of ALC271.
+Schedule of 2020300462 (Sena Yavuz): empty.
+2020200081 enrolled in AST841.
+2020200081 dropped AST841.
+2020500400 rejected from ALC271: already applied.
+2019100074 enrolled in AST243.
+2024800216 rejected from AST243: insufficient GPA.
+2019200391 enrolled in AST306.
+2018400213 rejected from ALC672: insufficient GPA.
+Cannot reach NOWHERE_16 from LIBRARY.
+Student Nazli Ucar (2019400880) added.
+2023700723 enrolled in ALC396.
+2020500400 is on the waiting list of ALC271.
+2025100694 added to waiting list of AST626.
+2022200318 enrolled in ARC182.
+2019100074 dropped AST243.
+2019300693 added to waiting list of ALC271.
+2020800266 enrolled in ALC855.
+2019100074 is not registered or waiting for ALC855.
+2024400918 rejected from ARC686: insufficient GPA.
+2019400784 added to waiting list of ALC271.
+Shortest walk from KARE to KARE is 0 minutes.
+ERROR
+Roster for ALC654 (0/2):
+Enrolled: none
+Waiting: none
+2020400680 enrolled in ALC137.
+2021800679 enrolled in ALC654.
+2023700723 enrolled in ARC182.
+2024800216 added to waiting list of ALC271.
+2025500884 rejected from ALC672: insufficient GPA.
+2022400507 enrolled in ALC271, 2020400680 moved to waiting list.
+2019400784 added to waiting list of ALC255.
+2021200750 enrolled in AST841.
+2024200474 added to waiting list of ALC271.
+2020100708 dropped ALC855.
+Shortest walk from ETA to GYM_HALL is 18 minutes.
+2021800679 dropped ALC654.
+2020400680 enrolled in AST841, 2023800595 moved to waiting list.
+2024800216 is not registered or waiting for AST306.
+2022700977 enrolled in AST841, 2019500852 moved to waiting list.
+2022200318 dropped ARC223.
+2022400507 dropped ALC271, 2020400680 promoted from waiting list.
+2019200391 enrolled in ARC223.
+2019500852 rejected from AST841: already applied.
+2020200081 dropped ALC137.
+Student Can Toprak (2021700895) added.
+2020200081 enrolled in ALC271, 2020400680 moved to waiting list.
+Shortest walk from WASHBURN to AB is 7 minutes.
+2023800595 has no application for ARC648.
+2024400918 added to waiting list of AST841.
+2020300462 enrolled in ALC158.
+2020400680 dropped ALC137.
+2019800085 rejected from AST243: insufficient GPA.
+2022200318 added to waiting list of ALC271.
+2025100694 enrolled in ALC654.
+Schedule of 2022300524 (Volkan Duman): empty.
+Shortest walk from NH to LIBRARY is 3 minutes.
+2022800195 enrolled in ALC137.
+2023800595 rejected from AST841: already applied.
+2025200705 enrolled in ALC158.
+2023700723 dropped ALC396.
+2019500852 rejected from ALC158: time conflict with AST841.
+2019400880 enrolled in ARC686.
+2020100708 removed from waiting list of ALC271.
+2019700593 added to waiting list of ARC223.
+2020800908 has no application for ALC158.
+2020400680 rejected from ARC686: time conflict with AST841.
+2019100074 has no application for ALC396.
+2019500852 enrolled in ARC648.
+2025100694 rejected from ARC686: insufficient GPA.
+2019100074 enrolled in ALC158.
+Shortest walk from LIBRARY to NH is 3 minutes.
+2019400784 rejected from ALC855: insufficient GPA.
+2019700593 added to waiting list of AST626.
+2018500251 dropped AST626, 2025100694 promoted from waiting list.
+2024800965 removed from waiting list of ALC271.
+Shortest walk from SARI_BINA to GYM_HALL is 17 minutes.
+2019400784 is on the waiting list of ALC255.
+2022400243 enrolled in ARC182, 2023700723 moved to waiting list.
+2020800266 added to waiting list of AST626.
+2024800216 rejected from ALC271: already applied.
+2025500884 added to waiting list of ALC271.
+2020100708 added to waiting list of ALC271.
+2022200318 enrolled in ALC137.
+2022300094 enrolled in ARC182, 2022200318 moved to waiting list.
+2019400784 added to waiting list of ARC223.
+Roster for AST243 (0/1):
+Enrolled: none
+Waiting: none
+2019500852 added to waiting list of ALC271.
+Roster for AST626 (1/1):
+Enrolled: 2025100694 (775)
+Waiting: 2019700593 (754), 2020800266 (500)
+2025200705 dropped ALC158.
+2020100708 rejected from ALC271: already applied.
+2022400243 dropped ARC648.
+2022300094 enrolled in ALC396.
+2021800679 enrolled in ALC654.
+2020400680 enrolled in ARC223, 2019200391 moved to waiting list.
+2019100074 enrolled in ALC396, 2022300094 moved to waiting list.
+Roster for ALC158 (2/3):
+Enrolled: 2020300462 (877), 2019100074 (481)
+Waiting: none
+Student Gokhan Erdem (2025400927) added.
+2020200081 dropped ALC271, 2020400680 promoted from waiting list.
+2022800195 enrolled in ALC396, 2019100074 moved to waiting list.
+2022700977 dropped AST841, 2019500852 promoted from waiting list.
+2018400213 rejected from AST306: insufficient GPA.
+2018500251 enrolled in ARC223, 2020400680 moved to waiting list.
+2022300273 enrolled in AST841, 2019500852 moved to waiting list.
+2023700723 added to waiting list of ALC271.
+2021800679 dropped ALC654.
+2019100074 enrolled in ALC137.
+2019400784 enrolled in ARC648.
+2020400680 dropped ALC271, 2020500400 promoted from waiting list.
+2021800679 is not registered or waiting for ARC686.
+Shortest walk from LIBRARY to KARE is 5 minutes.
+2021200750 enrolled in AST243.
+2021700895 rejected from ARC223: insufficient GPA.
+2019400880 enrolled in ALC396, 2022800195 moved to waiting list.
+Student 2022400507 already exists.
+Roster for AST306 (1/2):
+Enrolled: 2019200391 (500)
+Waiting: none
+2019100505 is not registered or waiting for ALC158.
+Course occupancy:
+- ALC137: 3/3 (waiting: 0)
+- ALC255: 1/1 (waiting: 1)
+- ALC271: 1/1 (waiting: 13)
+- ALC396: 1/1 (waiting: 3)
+- ARC182: 2/2 (waiting: 2)
+- ARC223: 1/1 (waiting: 4)
+- ARC686: 1/1 (waiting: 0)
+- AST243: 1/1 (waiting: 0)
+- AST626: 1/1 (waiting: 2)
+- AST841: 3/3 (waiting: 3)
+- ALC158: 2/3 (waiting: 0)
+- ARC648: 2/3 (waiting: 0)
+- ALC654: 1/2 (waiting: 0)
+- AST306: 1/2 (waiting: 0)
+- ALC855: 1/3 (waiting: 0)
+- ALC672: 0/5 (waiting: 0)
+- ARC553: 0/5 (waiting: 0)
+2019100505 added to waiting list of ARC182.
+2019100040 enrolled in ALC654.
+2019100074 rejected from ARC223: time conflict with ALC137.
+2019100074 dropped ALC137.
+2020400680 enrolled in ALC255, 2025100694 moved to waiting list.
+2021200394 added to waiting list of ALC271.
+2021200394 rejected from ALC271: already applied.
+2021200750 rejected from AST841: already applied.
+2025500884 added to waiting list of ARC223.
+2019400880 dropped ALC396, 2022800195 promoted from waiting list.
+2020800266 added to waiting list of ARC223.
+2021200750 enrolled in ARC648.
+2019400784 rejected from ARC648: already applied.
+ERROR
+2020400680 dropped AST841, 2019500852 promoted from waiting list.
+2025500884 added to waiting list of ALC255.
+2019400784 rejected from ALC271: already applied.
+2020800908 added to waiting list of AST841.
+2019200391 added to waiting list of AST841.
+2021700895 added to waiting list of ALC271.
+2024400918 added to waiting list of ALC271.
+Roster for ALC255 (1/1):
+Enrolled: 2020400680 (925)
+Waiting: 2025500884 (825), 2025100694 (775), 2019400784 (750)
+Student 2024400918 already exists.
+2023700723 rejected from ALC271: already applied.
+2019700593 is on the waiting list of AST626.
+2022400507 enrolled in AST841, 2019500852 moved to waiting list.
+2021100855 rejected from ALC396: insufficient GPA.
+2021100855 added to waiting list of ALC271.
+2020500400 added to waiting list of AST243.
+2020800520 added to waiting list of ALC271.
+Roster for ARC553 (0/5):
+Enrolled: none
+Waiting: none
+2020400680 enrolled in ALC396, 2022800195 moved to waiting list.
+2020500400 enrolled in ALC855.
+2024800965 added to waiting list of ALC255.
+2023800595 rejected from ALC271: already applied.
+2022300094 added to waiting list of AST626.
+2024500735 rejected from ALC137: insufficient GPA.
+Roster for ARC686 (1/1):
+Enrolled: 2019400880 (725)
+Waiting: none
+ERROR
+2020200812 enrolled in AST626, 2025100694 moved to waiting list.
+2021200394 enrolled in ALC158.
+Shortest walk from SARI_BINA to AB is 5 minutes.
+2023700723 rejected from ALC271: already applied.
+Student Sena Toprak (2022500196) added.
+2019200391 removed from waiting list of AST841.
+2019200391 rejected from ARC223: already applied.
+2019100505 added to waiting list of ALC271.
+2020400680 rejected from ALC855: time conflict with ALC396.
+2021800679 added to waiting list of ALC271.
+Shortest walk from KARE to WASHBURN is 11 minutes.
+2019200391 dropped AST306.
+2018500100 added to waiting list of ARC182.
+2022300094 added to waiting list of AST243.
+2025800640 enrolled in ALC654, 2019100040 moved to waiting list.
+2020800908 added to waiting list of ALC255.
+ERROR
+2024200474 added to waiting list of ALC396.
+Student Cansu Dogan (2021800639) added.
+2024800216 rejected from ALC271: already applied.
+2020400680 added to waiting list of AST841.
+2020200812 dropped AST626, 2025100694 promoted from waiting list.
+2020500400 dropped ALC271, 2024400918 promoted from waiting list.
+Shortest walk from J2 to AB is 2 minutes.
+Roster for ALC255 (1/1):
+Enrolled: 2020400680 (925)
+Waiting: 2025500884 (825), 2025100694 (775), 2019400784 (750), 2020800908 (729), 2024800965 (700)
+2024400918 dropped ALC271, 2019300693 promoted from waiting list.
+2022300094 removed from waiting list of AST243.
+2018500251 rejected from ALC672: time conflict with ARC223.
+2018500251 dropped ARC223, 2025500884 promoted from waiting list.
+2021200394 rejected from AST243: insufficient GPA.
+2025800257 rejected from ALC855: insufficient GPA.
+Schedule of 2021100855 (Elif_Naz Kaya):
+- ALC271 (Wed 12:30-13:50, AB): WAITING
+2025800640 enrolled in AST306.
+2020100708 is not registered or waiting for AST306.
+Shortest walk from GYM_HALL to KARE is 6 minutes.
+Shortest walk from NH to LIBRARY is 3 minutes.
+2019200391 added to waiting list of AST841.
+2019400880 rejected from ARC686: already applied.
+2020300462 rejected from AST626: time conflict with ALC158.
+2021200750 dropped AST841, 2020400680 promoted from waiting list.
+2024800965 added to waiting list of AST841.
+2019100505 enrolled in AST841, 2020400680 moved to waiting list.
+2022200318 added to waiting list of ARC686.
+2019100040 added to waiting list of AST841.
+2021200394 rejected from ALC158: already applied.
+2024200474 enrolled in ALC672.
+2022800195 dropped ALC137.
+Shortest walk from ETA to LIBRARY is 7 minutes.
+2025800640 is enrolled in ALC654.
+2025100694 dropped AST626, 2019700593 promoted from waiting list.
+2019300693 is not registered or waiting for ALC672.
+Shortest walk from NH to GYM_HALL is 14 minutes.
+2025800257 enrolled in AST841, 2022400507 moved to waiting list.
+2022300273 rejected from AST841: already applied.
+2021200750 added to waiting list of ALC271.
+2020800520 rejected from AST243: insufficient GPA.
+2019400880 enrolled in AST306.
+2021800639 enrolled in AST841, 2025800257 moved to waiting list.
+Student Ali Kaplan (2020800932) added.
+2022800195 enrolled in AST841, 2022300273 moved to waiting list.
+2020800520 added to waiting list of ARC182.
+2025800640 enrolled in ARC182, 2022300094 moved to waiting list.
+Roster for ARC182 (2/2):
+Enrolled: 2025800640 (1200), 2022400243 (1000)
+Waiting: 2022300094 (800), 2020800520 (745), 2022200318 (575), 2019100505 (575), 2023700723 (500), 2018500100 (317)
+2025500884 rejected from ALC672: insufficient GPA.
+Shortest walk from KARE to WASHBURN is 11 minutes.
+2022400507 is not registered or waiting for ARC648.
+2022700977 added to waiting list of ARC182.
+2021200750 added to waiting list of ARC182.
+2022500196 added to waiting list of ALC271.
+2024200474 added to waiting list of AST841.
+2019100505 enrolled in ALC137.
+2020300462 enrolled in ALC271, 2019300693 moved to waiting list.
+2025800640 is enrolled in ARC182.
+2020200081 added to waiting list of AST243.
+2021800679 rejected from ARC223: insufficient GPA.
+2025800640 dropped ARC182, 2022300094 promoted from waiting list.
+2019200391 added to waiting list of ALC271.
+2018400213 added to waiting list of AST841.
+2024500735 added to waiting list of ARC182.
+Schedule of 2018400213 (Zeynep Ozturk):
+- AST841 (Mon 09:00-11:00, AB): WAITING
+2019700593 rejected from ALC137: insufficient GPA.
+2025300972 has no application for ALC271.
+2021800639 dropped AST841, 2022300273 promoted from waiting list.
+2019100040 added to waiting list of ALC271.
+Shortest walk from ETA to LIBRARY is 7 minutes.
+2025200705 enrolled in AST626, 2019700593 moved to waiting list.
+2020300252 enrolled in AST841, 2022300273 moved to waiting list.
+2020200081 is on the waiting list of AST243.
+2020800266 dropped ALC855.
+2025200705 rejected from AST243: insufficient GPA.
+Shortest walk from KARE to SARI_BINA is 18 minutes.
+2025800640 enrolled in ARC553.
+2020800266 enrolled in ARC648, 2019400784 moved to waiting list.
+2020300462 dropped ALC271, 2019300693 promoted from waiting list.
+2025800640 dropped ALC654, 2019100040 promoted from waiting list.
+2025300972 added to waiting list of ARC182.
+Shortest walk from WASHBURN to LIBRARY is 12 minutes.
+2022300094 added to waiting list of AST243.
+2024200474 rejected from ALC396: already applied.
+2022300094 removed from waiting list of ALC396.
+Student Okan Turan (2020800186) added.
+2020300462 enrolled in ALC271, 2019300693 moved to waiting list.
+2020200812 added to waiting list of ALC271.
+Shortest walk from GYM_HALL to LIBRARY is 11 minutes.
+Shortest walk from WASHBURN to AB is 7 minutes.
+2020500400 rejected from AST243: already applied.
+2020800266 rejected from AST841: time conflict with AST626.
+2022300524 enrolled in ARC223, 2025500884 moved to waiting list.
+Student Yagmur Yilmaz (2018800402) added.
+Schedule of 2021700895 (Can Toprak):
+- ALC271 (Wed 12:30-13:50, AB): WAITING
+Student registrations:
+- 2018400213: AST841 (WAITING)
+- 2018500100: ARC182 (WAITING)
+- 2018500251: none
+- 2018800402: none
+- 2019100040: AST841 (WAITING), ALC654 (ENROLLED), ALC271 (WAITING)
+- 2019100074: ALC158 (ENROLLED), ALC396 (WAITING)
+- 2019100505: AST841 (ENROLLED), ARC182 (WAITING), ALC137 (ENROLLED), ALC271 (WAITING)
+- 2019200391: AST841 (WAITING), ARC223 (WAITING), ALC271 (WAITING)
+- 2019300693: ALC271 (WAITING)
+- 2019400784: ARC648 (WAITING), ALC255 (WAITING), ARC223 (WAITING), ALC271 (WAITING)
+- 2019400880: ARC686 (ENROLLED), AST306 (ENROLLED)
+- 2019500852: AST841 (WAITING), ARC648 (ENROLLED), ALC271 (WAITING)
+- 2019700593: AST626 (WAITING), ARC223 (WAITING)
+- 2019800085: ALC271 (WAITING)
+- 2020100708: ALC271 (WAITING)
+- 2020200081: AST243 (WAITING)
+- 2020200812: ALC271 (WAITING)
+- 2020300252: AST841 (ENROLLED)
+- 2020300462: ALC158 (ENROLLED), ALC271 (ENROLLED)
+- 2020400680: AST841 (WAITING), ALC255 (ENROLLED), ARC223 (WAITING), ALC396 (ENROLLED)
+- 2020500400: AST243 (WAITING), ALC855 (ENROLLED)
+- 2020800186: none
+- 2020800266: AST626 (WAITING), ARC648 (ENROLLED), ARC223 (WAITING)
+- 2020800520: ARC182 (WAITING), ALC271 (WAITING)
+- 2020800908: AST841 (WAITING), ALC255 (WAITING)
+- 2020800932: none
+- 2021100855: ALC271 (WAITING)
+- 2021200394: ALC158 (ENROLLED), ALC271 (WAITING)
+- 2021200750: ARC648 (ENROLLED), ARC182 (WAITING), AST243 (ENROLLED), ALC271 (WAITING)
+- 2021700895: ALC271 (WAITING)
+- 2021800639: none
+- 2021800679: ALC271 (WAITING)
+- 2022200318: ARC686 (WAITING), ARC182 (WAITING), ALC137 (ENROLLED), ALC271 (WAITING)
+- 2022300094: AST626 (WAITING), ARC182 (ENROLLED), AST243 (WAITING), ALC271 (WAITING)
+- 2022300273: AST841 (WAITING)
+- 2022300524: ARC223 (ENROLLED)
+- 2022300909: none
+- 2022400243: ARC182 (ENROLLED)
+- 2022400507: AST841 (WAITING)
+- 2022500196: ALC271 (WAITING)
+- 2022700977: ARC182 (WAITING)
+- 2022800195: AST841 (ENROLLED), ALC396 (WAITING)
+- 2023700723: ARC182 (WAITING), ALC271 (WAITING)
+- 2023800595: AST841 (WAITING), ALC271 (WAITING)
+- 2024100383: none
+- 2024200474: AST841 (WAITING), ALC672 (ENROLLED), ALC396 (WAITING), ALC271 (WAITING)
+- 2024400918: AST841 (WAITING)
+- 2024500735: ARC182 (WAITING)
+- 2024800216: ALC271 (WAITING)
+- 2024800965: AST841 (WAITING), ALC255 (WAITING)
+- 2025100694: ALC654 (ENROLLED), ALC255 (WAITING)
+- 2025200705: AST626 (ENROLLED), ALC271 (WAITING)
+- 2025300972: ARC182 (WAITING)
+- 2025400927: none
+- 2025500884: ALC255 (WAITING), ARC223 (WAITING), ALC271 (WAITING)
+- 2025800257: AST841 (WAITING)
+- 2025800640: ARC553 (ENROLLED), AST306 (ENROLLED)
+2020200081 enrolled in ALC654, 2019100040 moved to waiting list.
+2022200318 rejected from ALC271: already applied.
+2020100708 is on the waiting list of ALC271.
+2025800257 enrolled in ALC271, 2020300462 moved to waiting list.
+2018400213 rejected from ALC158: time conflict with AST841.
+2024400918 rejected from ARC648: insufficient GPA.
+2022300094 dropped ARC182, 2020800520 promoted from waiting list.
+Shortest walk from J3 to NH is 12 minutes.
+2024200474 rejected from AST626: time conflict with AST841.
+2020200081 added to waiting list of ARC223.
+ERROR
+2019700593 added to waiting list of ALC271.
+2022300273 added to waiting list of ALC271.
+2020800908 rejected from AST626: time conflict with AST841.
+Course ALC329 added.
+Course ALC616 added.
+2020800186 enrolled in ALC329.
+2022200318 rejected from ALC616: time conflict with ALC271.
+2025400927 added to waiting list of ARC223.
+2020300252 enrolled in ALC616.
+Roster for ALC672 (1/5):
+Enrolled: 2024200474 (650)
+Waiting: none
+Shortest walk from ETA to NH is 4 minutes.
+2020300462 rejected from ALC616: insufficient GPA.
+2024800965 added to waiting list of ALC654.
+2021700895 rejected from AST841: insufficient GPA.
+Roster for AST626 (1/1):
+Enrolled: 2025200705 (988)
+Waiting: 2019700593 (754), 2020800266 (500), 2022300094 (475)
+2020100708 enrolled in ARC648, 2020800266 moved to waiting list.
+2019200391 enrolled in ALC329.
+2024100383 added to waiting list of ALC271.
+2022300524 dropped ARC223, 2025500884 promoted from waiting list.
+2025500884 rejected from ALC616: time conflict with ALC271.
+Schedule of 2020200812 (Murat Kalkan):
+- ALC271 (Wed 12:30-13:50, AB): WAITING
+Schedule of 2022700977 (Ahmet_Emir Tunc):
+- ARC182 (Mon 14:30-15:50, GYM_HALL): WAITING
+2022400243 added to waiting list of ALC616.
+2020300462 rejected from ALC271: already applied.
+2025500884 dropped ARC223, 2025400927 promoted from waiting list.
+Shortest walk from J2 to GYM_HALL is 14 minutes.
+2018500251 enrolled in ALC329.
+Schedule of 2020800908 (Efe Kaya):
+- AST841 (Mon 09:00-11:00, AB): WAITING
+- ALC255 (Tue 10:00-12:00, ETA): WAITING
+2019500852 rejected from ALC616: time conflict with ALC271.
+Student Ayse Yilmaz (2020700947) added.
+2024800216 added to waiting list of AST841.
+2022300909 rejected from ALC616: insufficient GPA.
+2018400213 added to waiting list of ARC182.
+2025800257 dropped ALC271, 2024100383 promoted from waiting list.
+2023700723 added to waiting list of ALC654.
+2020300462 has no application for AST841.
+2021200394 dropped ALC158.
+2019100074 dropped ALC158.
+2021800679 rejected from ARC648: insufficient GPA.
+2020300462 rejected from AST243: insufficient GPA.
+2019100074 added to waiting list of ALC616.
+2025800640 added to waiting list of ALC616.
+2018400213 added to waiting list of ALC616.
+2024200474 rejected from ARC223: time conflict with ALC672.
+2020500400 is enrolled in ALC855.
+2021100855 rejected from ALC616: insufficient GPA.
+2019300693 rejected from ALC396: insufficient GPA.
+2020200081 added to waiting list of AST626.
+2019100074 added to waiting list of ALC329.
+Course AST902 added.
+2024200474 added to waiting list of ALC255.
+2019700593 rejected from ALC616: time conflict with ALC271.
+2020400680 dropped ALC255, 2025500884 promoted from waiting list.
+Roster for ARC686 (1/1):
+Enrolled: 2019400880 (725)
+Waiting: 2022200318 (575)
+Student Huseyin Uysal (2025800946) added.
+2021100855 added to waiting list of AST626.
+2020300252 dropped ALC616, 2025800640 promoted from waiting list.
+2022200318 enrolled in ARC553.
+2021200394 rejected from ALC616: time conflict with ALC271.
+2021200750 enrolled in AST902.
+2020500400 dropped ALC855.
+2019100505 rejected from AST243: insufficient GPA.
+Roster for ALC255 (1/1):
+Enrolled: 2025500884 (825)
+Waiting: 2025100694 (775), 2019400784 (750), 2020800908 (729), 2024800965 (700), 2024200474 (650)
+2020200081 dropped ALC654, 2024800965 promoted from waiting list.
+2020300252 is not registered or waiting for AST243.
+Shortest walk from GYM_HALL to NH is 14 minutes.
+2019400880 added to waiting list of ALC616.
+2020700947 added to waiting list of ALC616.
+2019200391 enrolled in ALC855.
+2022300094 rejected from ALC616: time conflict with ALC271.
+Student Serkan Oral (2018500429) added.
+2020800932 rejected from ALC616: insufficient GPA.
+Shortest walk from WASHBURN to NH is 13 minutes.
+2025800946 added to waiting list of ALC255.
+2021800679 rejected from ARC648: insufficient GPA.
+2023700723 added to waiting list of AST306.
+Shortest walk from SARI_BINA to GYM_HALL is 17 minutes.
+2023700723 added to waiting list of AST243.
+2020100708 enrolled in ALC654, 2024800965 moved to waiting list.
+2025800640 is enrolled in ARC553.
+2025800946 added to waiting list of AST841.
+Shortest walk from WASHBURN to WASHBURN is 0 minutes.
+Roster for ALC616 (1/1):
+Enrolled: 2025800640 (875)
+Waiting: 2020700947 (764), 2018400213 (750), 2019400880 (725), 2022400243 (675), 2019100074 (481)
+2020100708 enrolled in ARC686, 2019400880 moved to waiting list.
+2021200750 dropped AST902.
+2023700723 added to waiting list of AST841.
+2024200474 dropped ALC672.
+2018500429 enrolled in ALC616, 2025800640 moved to waiting list.
+2024200474 enrolled in ARC182, 2020800520 moved to waiting list.
+2024100383 dropped ALC271, 2020300462 promoted from waiting list.
+2021200750 dropped AST243, 2020500400 promoted from waiting list.
+2020700947 enrolled in ARC182, 2024200474 moved to waiting list.
+2018500429 dropped ALC616, 2025800640 promoted from waiting list.
+2019700593 rejected from ARC686: insufficient GPA.
+2025500884 dropped ALC255, 2025100694 promoted from waiting list.
+2022400243 rejected from ALC616: already applied.
+2023700723 added to waiting list of ALC329.
+2020300462 dropped ALC271, 2020200812 promoted from waiting list.
+Shortest walk from NH to J1 is 9 minutes.
+2020400680 enrolled in ALC616, 2025800640 moved to waiting list.
+2020400680 dropped ALC616, 2025800640 promoted from waiting list.
+2019100074 enrolled in AST902.
+2022400507 rejected from ALC255: insufficient GPA.
+2025500884 enrolled in ARC686, 2020100708 moved to waiting list.
+2025800640 is enrolled in ALC616.
+2019200391 added to waiting list of AST243.
+2020400680 enrolled in ALC616, 2025800640 moved to waiting list.
+2020200812 rejected from ARC648: insufficient GPA.
+2020300252 rejected from AST841: already applied.
+2021800639 rejected from ARC223: insufficient GPA.
+2025800640 rejected from ARC553: already applied.
+2019400880 added to waiting list of ARC182.
+2021100855 rejected from AST626: already applied.
+2023700723 rejected from ALC255: time conflict with AST243.
+2025200705 rejected from AST306: insufficient GPA.
+2022300909 added to waiting list of AST841.
+2019100040 rejected from AST841: already applied.
+2020500400 enrolled in ALC137.
+2020300462 dropped ALC158.
+2018500429 enrolled in AST626, 2025200705 moved to waiting list.
+Roster for ALC855 (1/3):
+Enrolled: 2019200391 (825)
+Waiting: none
+2025800257 is not registered or waiting for ALC855.
+2024500735 added to waiting list of ALC616.
+ERROR
+ERROR
+2020200812 dropped ALC271, 2019300693 promoted from waiting list.
+2020300252 enrolled in ALC616, 2020400680 moved to waiting list.
+2025800946 rejected from ARC553: time conflict with ALC255.
+2020800520 rejected from AST626: insufficient GPA.
+2025800640 dropped ARC553.
+Shortest walk from ETA to J3 is 16 minutes.
+2021200750 enrolled in AST841, 2019100505 moved to waiting list.
+2025200705 rejected from AST841: time conflict with AST626.
+2025300972 rejected from ARC648: insufficient GPA.
+Roster for ALC329 (3/3):
+Enrolled: 2018500251 (975), 2019200391 (825), 2020800186 (661)
+Waiting: 2023700723 (500), 2019100074 (481)
+2020500400 enrolled in ALC158.
+2019100074 added to waiting list of ALC137.
+2020200812 rejected from AST243: insufficient GPA.
+Course occupancy:
+- ALC137: 3/3 (waiting: 1)
+- ALC255: 1/1 (waiting: 5)
+- ALC271: 1/1 (waiting: 24)
+- ALC329: 3/3 (waiting: 2)
+- ALC396: 1/1 (waiting: 3)
+- ALC616: 1/1 (waiting: 8)
+- ALC654: 2/2 (waiting: 3)
+- ARC182: 2/2 (waiting: 12)
+- ARC223: 1/1 (waiting: 6)
+- ARC648: 3/3 (waiting: 2)
+- ARC686: 1/1 (waiting: 3)
+- AST243: 1/1 (waiting: 4)
+- AST306: 2/2 (waiting: 1)
+- AST626: 1/1 (waiting: 6)
+- AST841: 3/3 (waiting: 18)
+- ALC158: 1/3 (waiting: 0)
+- ALC855: 1/3 (waiting: 0)
+- AST902: 1/4 (waiting: 0)
+- ARC553: 1/5 (waiting: 0)
+- ALC672: 0/5 (waiting: 0)
+2020800266 rejected from ALC329: time conflict with ARC648.
+2019100505 rejected from ALC616: time conflict with ALC271.
+2018500251 enrolled in AST902.
+2025200705 rejected from ALC672: insufficient GPA.
+2024200474 rejected from AST841: already applied.
+2020700947 added to waiting list of AST243.
+Shortest walk from SARI_BINA to NH is 10 minutes.
+2018400213 removed from waiting list of ALC616.
+2018500429 enrolled in ALC616, 2020300252 moved to waiting list.
+2020500400 added to waiting list of ALC396.
+2022300909 rejected from AST902: insufficient GPA.
+2024200474 rejected from AST243: time conflict with ALC255.
+Cannot reach NOWHERE_37 from SARI_BINA.
+2022400507 enrolled in ALC329, 2020800186 moved to waiting list.
+2022500196 rejected from ALC271: already applied.
+2025400927 dropped ARC223, 2020200081 promoted from waiting list.
+2018500429 is enrolled in ALC616.
+Roster for ALC654 (2/2):
+Enrolled: 2025100694 (775), 2020100708 (734)
+Waiting: 2024800965 (700), 2023700723 (500), 2019100040 (386)
+2020800908 removed from waiting list of ALC255.
+2018500429 dropped ALC616, 2020300252 promoted from waiting list.
+ERROR
+2025100694 added to waiting list of ALC616.
+2021700895 rejected from ALC616: insufficient GPA.
+Schedule of 2022300909 (Volkan Karaca):
+- AST841 (Mon 09:00-11:00, AB): WAITING
+2019200391 rejected from ALC616: time conflict with ALC271.
+2021700895 rejected from ALC271: already applied.
+2025800946 added to waiting list of ALC329.
+2022200318 rejected from AST902: insufficient GPA.
+2020200081 enrolled in ARC648, 2021200750 moved to waiting list.
+Shortest walk from ETA to SARI_BINA is 6 minutes.
+2022200318 dropped ARC553.
+2022300094 enrolled in ALC855.
+2018500100 rejected from ALC616: insufficient GPA.
+2022300273 rejected from ALC616: insufficient GPA.
+2022400243 has no application for ARC686.
+Shortest walk from LIBRARY to GYM_HALL is 11 minutes.
+Shortest walk from GYM_HALL to ETA is 18 minutes.
+2021100855 added to waiting list of ARC182.
+2020300252 enrolled in ARC648, 2020200081 moved to waiting list.
+2020800266 added to waiting list of AST306.
+2019400784 added to waiting list of AST841.
+Shortest walk from LIBRARY to LIBRARY is 0 minutes.
+2018500251 rejected from ARC686: time conflict with AST902.
+2019700593 rejected from ALC271: already applied.
+2022200318 rejected from ALC271: already applied.
+ERROR
+2024800216 rejected from ALC855: insufficient GPA.
+2019200391 dropped ALC855.
+2022700977 added to waiting list of ALC329.
+2022300524 enrolled in ALC616, 2020300252 moved to waiting list.
+2018500251 dropped AST902.
+2020500400 enrolled in ALC329, 2019200391 moved to waiting list.
+2020700947 rejected from ALC616: already applied.
+2025200705 rejected from AST841: time conflict with AST626.
+2019700593 is on the waiting list of ALC271.
+2020500400 added to waiting list of ALC616.
+2020100708 rejected from ALC654: already applied.
+2018500251 enrolled in ALC158.
+2020300252 rejected from AST902: insufficient GPA.
+2024800965 added to waiting list of ALC271.
+Shortest walk from WASHBURN to NH is 13 minutes.
+2022700977 removed from waiting list of ALC329.
+2025500884 enrolled in ALC654, 2020100708 moved to waiting list.
+Schedule of 2025200705 (Berk Tekin):
+- AST626 (Mon 08:30-10:00, ETA): WAITING
+- ALC271 (Wed 12:30-13:50, AB): WAITING
+2019400880 removed from waiting list of ALC616.
+Shortest walk from ETA to NH is 4 minutes.
+2022300273 is on the waiting list of ALC271.
+ERROR
+2019200391 enrolled in ALC654, 2025100694 moved to waiting list.
+2023800595 rejected from ALC396: insufficient GPA.
+2018500429 dropped AST626, 2025200705 promoted from waiting list.
+2019400880 added to waiting list of ALC255.
+2023700723 rejected from AST243: already applied.
+Shortest walk from SARI_BINA to KARE is 18 minutes.
+2020500400 rejected from AST626: time conflict with ALC158.
+2025200705 dropped AST626, 2019700593 promoted from waiting list.
+2019400784 rejected from ALC616: time conflict with ALC271.
+2023800595 is on the waiting list of AST841.
+Shortest walk from NH to WASHBURN is 13 minutes.
+Shortest walk from WASHBURN to AB is 7 minutes.
+2025800946 rejected from AST902: time conflict with AST841.
+2025200705 added to waiting list of ALC255.
+2020400680 dropped ALC396, 2020500400 promoted from waiting list.
+Course ALC855 already exists.
+ERROR
+2024500735 rejected from ARC182: already applied.
+2020400680 rejected from ALC271: time conflict with ALC616.
+2020800908 added to waiting list of ALC616.
+2021800639 rejected from ALC672: insufficient GPA.
+2022300909 is not registered or waiting for AST306.
+Roster for ARC648 (3/3):
+Enrolled: 2020300252 (947), 2019500852 (915), 2020100708 (734)
+Waiting: 2020200081 (634), 2021200750 (625), 2020800266 (500), 2019400784 (425)
+2019300693 dropped ALC271, 2025500884 promoted from waiting list.
+Roster for ALC616 (1/1):
+Enrolled: 2022300524 (975)
+Waiting: 2020300252 (947), 2020400680 (925), 2025800640 (875), 2020500400 (867), 2025100694 (775), 2020700947 (764), 2020800908 (729), 2022400243 (675), 2019100074 (481), 2024500735 (408)
+2020300252 enrolled in ALC255, 2025100694 moved to waiting list.
+2019400784 rejected from ARC223: already applied.
+2020200081 rejected from AST243: already applied.
+2019400784 removed from waiting list of ARC648.
+Roster for AST626 (1/1):
+Enrolled: 2019700593 (754)
+Waiting: 2021100855 (679), 2020200081 (634), 2020800266 (500), 2022300094 (475)
+2022300524 dropped ALC616, 2020300252 promoted from waiting list.
+2018500429 enrolled in ALC616, 2020300252 moved to waiting list.
+2022800195 enrolled in ARC223, 2020200081 moved to waiting list.
+2021100855 added to waiting list of ALC654.
+2024500735 rejected from ALC616: already applied.
+2018500100 added to waiting list of ALC329.
+2020300252 dropped ARC648, 2020200081 promoted from waiting list.
+2022400507 rejected from ALC158: insufficient GPA.
+2022800195 removed from waiting list of ALC396.
+2020100708 rejected from ALC616: time conflict with ALC271.
+2020300462 added to waiting list of AST841.
+2025800946 rejected from ALC158: time conflict with AST841.
+2018500251 rejected from AST841: time conflict with ALC158.
+2025400927 enrolled in AST902.
+2022800195 enrolled in ARC553.
+2022300524 added to waiting list of ALC616.
+2020800908 added to waiting list of ALC654.
+2020800932 added to waiting list of ALC255.
+2025800946 rejected from AST626: time conflict with AST841.
+2022700977 added to waiting list of ALC616.
+ERROR
+2020700947 is on the waiting list of AST243.
+2019200391 added to waiting list of AST306.
+Shortest walk from LIBRARY to SARI_BINA is 13 minutes.
+2025400927 dropped AST902.
+Roster for ALC329 (3/3):
+Enrolled: 2022400507 (1025), 2018500251 (975), 2020500400 (867)
+Waiting: 2019200391 (825), 2020800186 (661), 2025800946 (650), 2023700723 (500), 2019100074 (481), 2018500100 (317)
+2020500400 rejected from ALC672: time conflict with ALC137.
+2019500852 rejected from ALC616: time conflict with ALC271.
+Shortest walk from ETA to GYM_HALL is 18 minutes.
+2025300972 rejected from ALC396: insufficient GPA.
+2018500429 dropped ALC616, 2022300524 promoted from waiting list.
+Shortest walk from J2 to SARI_BINA is 7 minutes.
+2019100074 is on the waiting list of ALC396.
+2020200081 added to waiting list of ALC616.
+2019100074 is enrolled in AST902.
+2024400918 enrolled in ALC271, 2025500884 moved to waiting list.
+2022500196 added to waiting list of ALC654.
+2020200081 is not registered or waiting for AST841.
+ERROR
+2022300524 dropped ALC616, 2020200081 promoted from waiting list.
+Roster for ALC255 (1/1):
+Enrolled: 2020300252 (947)
+Waiting: 2025100694 (775), 2019400784 (750), 2019400880 (725), 2024800965 (700), 2025200705 (663), 2024200474 (650), 2025800946 (650), 2020800932 (375)
+2020500400 rejected from ALC158: already applied.
+2025500884 dropped ARC686, 2020100708 promoted from waiting list.
+2020800908 removed from waiting list of ALC616.
+2024400918 dropped ALC271, 2025500884 promoted from waiting list.
+2022300909 rejected from AST902: insufficient GPA.
+2019100040 removed from waiting list of ALC271.
+2022300094 dropped ALC855.
+2019200391 enrolled in ALC855.
+2025800946 rejected from AST902: time conflict with AST841.
+Schedule of 2020800908 (Efe Kaya):
+- AST841 (Mon 09:00-11:00, AB): WAITING
+- ALC654 (Mon 11:30-12:30, KARE): WAITING
+Course occupancy:
+- ALC137: 3/3 (waiting: 1)
+- ALC255: 1/1 (waiting: 8)
+- ALC271: 1/1 (waiting: 23)
+- ALC329: 3/3 (waiting: 6)
+- ALC396: 1/1 (waiting: 2)
+- ALC616: 1/1 (waiting: 10)
+- ALC654: 2/2 (waiting: 8)
+- ARC182: 2/2 (waiting: 13)
+- ARC223: 1/1 (waiting: 6)
+- ARC648: 3/3 (waiting: 2)
+- ARC686: 1/1 (waiting: 2)
+- AST243: 1/1 (waiting: 5)
+- AST306: 2/2 (waiting: 3)
+- AST626: 1/1 (waiting: 4)
+- AST841: 3/3 (waiting: 20)
+- ALC158: 2/3 (waiting: 0)
+- ALC855: 1/3 (waiting: 0)
+- AST902: 1/4 (waiting: 0)
+- ARC553: 1/5 (waiting: 0)
+- ALC672: 0/5 (waiting: 0)
+Student registrations:
+- 2018400213: AST841 (WAITING), ARC182 (WAITING)
+- 2018500100: ALC329 (WAITING), ARC182 (WAITING)
+- 2018500251: ALC158 (ENROLLED), ALC329 (ENROLLED)
+- 2018500429: none
+- 2018800402: none
+- 2019100040: AST841 (WAITING), ALC654 (WAITING)
+- 2019100074: AST902 (ENROLLED), ALC329 (WAITING), ALC137 (WAITING), ALC396 (WAITING), ALC616 (WAITING)
+- 2019100505: AST841 (WAITING), ARC182 (WAITING), ALC137 (ENROLLED), ALC271 (WAITING)
+- 2019200391: AST841 (WAITING), ALC654 (ENROLLED), ALC329 (WAITING), AST243 (WAITING), ARC223 (WAITING), AST306 (WAITING), ALC855 (ENROLLED), ALC271 (WAITING)
+- 2019300693: none
+- 2019400784: AST841 (WAITING), ALC255 (WAITING), ARC223 (WAITING), ALC271 (WAITING)
+- 2019400880: ARC686 (WAITING), ARC182 (WAITING), ALC255 (WAITING), AST306 (ENROLLED)
+- 2019500852: AST841 (WAITING), ARC648 (ENROLLED), ALC271 (WAITING)
+- 2019700593: AST626 (ENROLLED), ARC223 (WAITING), ALC271 (WAITING)
+- 2019800085: ALC271 (WAITING)
+- 2020100708: ARC686 (ENROLLED), ALC654 (WAITING), ARC648 (ENROLLED), ALC271 (WAITING)
+- 2020200081: AST626 (WAITING), ARC648 (ENROLLED), AST243 (WAITING), ARC223 (WAITING), ALC616 (ENROLLED)
+- 2020200812: none
+- 2020300252: AST841 (ENROLLED), ALC255 (ENROLLED), ALC616 (WAITING)
+- 2020300462: AST841 (WAITING)
+- 2020400680: AST841 (WAITING), ARC223 (WAITING), ALC616 (WAITING)
+- 2020500400: ALC158 (ENROLLED), ALC329 (ENROLLED), AST243 (ENROLLED), ALC137 (ENROLLED), ALC396 (ENROLLED), ALC616 (WAITING)
+- 2020700947: ARC182 (ENROLLED), AST243 (WAITING), ALC616 (WAITING)
+- 2020800186: ALC329 (WAITING)
+- 2020800266: AST626 (WAITING), ARC648 (WAITING), ARC223 (WAITING), AST306 (WAITING)
+- 2020800520: ARC182 (WAITING), ALC271 (WAITING)
+- 2020800908: AST841 (WAITING), ALC654 (WAITING)
+- 2020800932: ALC255 (WAITING)
+- 2021100855: AST626 (WAITING), ALC654 (WAITING), ARC182 (WAITING), ALC271 (WAITING)
+- 2021200394: ALC271 (WAITING)
+- 2021200750: AST841 (ENROLLED), ARC648 (WAITING), ARC182 (WAITING), ALC271 (WAITING)
+- 2021700895: ALC271 (WAITING)
+- 2021800639: none
+- 2021800679: ALC271 (WAITING)
+- 2022200318: ARC686 (WAITING), ARC182 (WAITING), ALC137 (ENROLLED), ALC271 (WAITING)
+- 2022300094: AST626 (WAITING), AST243 (WAITING), ALC271 (WAITING)
+- 2022300273: AST841 (WAITING), ALC271 (WAITING)
+- 2022300524: none
+- 2022300909: AST841 (WAITING)
+- 2022400243: ARC182 (ENROLLED), ALC616 (WAITING)
+- 2022400507: AST841 (WAITING), ALC329 (ENROLLED)
+- 2022500196: ALC654 (WAITING), ALC271 (WAITING)
+- 2022700977: ARC182 (WAITING), ALC616 (WAITING)
+- 2022800195: AST841 (ENROLLED), ARC553 (ENROLLED), ARC223 (ENROLLED)
+- 2023700723: AST841 (WAITING), ALC654 (WAITING), ALC329 (WAITING), ARC182 (WAITING), AST243 (WAITING), AST306 (WAITING), ALC271 (WAITING)
+- 2023800595: AST841 (WAITING), ALC271 (WAITING)
+- 2024100383: none
+- 2024200474: AST841 (WAITING), ARC182 (WAITING), ALC255 (WAITING), ALC396 (WAITING), ALC271 (WAITING)
+- 2024400918: AST841 (WAITING)
+- 2024500735: ARC182 (WAITING), ALC616 (WAITING)
+- 2024800216: AST841 (WAITING), ALC271 (WAITING)
+- 2024800965: AST841 (WAITING), ALC654 (WAITING), ALC255 (WAITING), ALC271 (WAITING)
+- 2025100694: ALC654 (WAITING), ALC255 (WAITING), ALC616 (WAITING)
+- 2025200705: ALC255 (WAITING), ALC271 (WAITING)
+- 2025300972: ARC182 (WAITING)
+- 2025400927: none
+- 2025500884: ALC654 (ENROLLED), ALC271 (ENROLLED)
+- 2025800257: AST841 (WAITING)
+- 2025800640: AST306 (ENROLLED), ALC616 (WAITING)
+- 2025800946: AST841 (WAITING), ALC329 (WAITING), ALC255 (WAITING)

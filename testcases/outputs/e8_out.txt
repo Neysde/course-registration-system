@@ -1,0 +1,758 @@
+Student Murat Gunes (2025400348) added.
+Student Ahmet_Emir Cetin (2021700251) added.
+Student Umut Kocak (2018700182) added.
+Student Eren Aydin (2024200831) added.
+Student Koray Gunes (2019500837) added.
+Student Busra Aydin (2021700516) added.
+Student Ceren Kurtulus (2023800943) added.
+Student Ece Uysal (2020700521) added.
+Student Mert Arslan (2023500894) added.
+Student Fatma Dogan (2023700742) added.
+Student Umut Sezer (2020500364) added.
+Student Baris Kaya (2025500579) added.
+Student Seda Tekin (2025500313) added.
+Student Cagri Ucar (2023100428) added.
+Student Doruk Tas (2020200427) added.
+Student Defne Erdem (2019700412) added.
+Student Emre Kalkan (2025100620) added.
+Student Cansu Tas (2019300564) added.
+Student Tolga Erdogan (2025100072) added.
+Student Ceren Polat (2020400315) added.
+Student Fatma Kaya (2019800065) added.
+Student Selin Keskin (2020800346) added.
+Student Busra Ekinci (2021300096) added.
+Student Baris Ekinci (2020200826) added.
+Student Derya Kalkan (2020200934) added.
+Student Mehmet Kara (2018800728) added.
+Student Cem Aksoy (2025100425) added.
+Student Murat Oral (2020300745) added.
+Student Cansu Akbas (2022300205) added.
+Student Cem Ozkan (2019700332) added.
+Student Emre Ozturk (2025300351) added.
+Student Esra Koc (2023200055) added.
+Student Okan Kaplan (2022800306) added.
+Student Ilker Ekinci (2023300222) added.
+Student Volkan Sezer (2025500337) added.
+Student Mehmet Erdogan (2024700947) added.
+Student Selim Toprak (2019500435) added.
+Student Ahmet_Emir Altun (2021300951) added.
+Student Cansu Toprak (2022200049) added.
+Student Elif_Naz Toprak (2025800182) added.
+Student Berk Koc (2022300853) added.
+Student Ali_Kaan Bozkurt (2025200574) added.
+Student Serkan Akbas (2022500517) added.
+Student Ayse Bulut (2025300264) added.
+Student Derya Ozkan (2018200379) added.
+Student Mehmet Kocak (2023200570) added.
+Student Kerem Simsek (2019800018) added.
+Student Deniz Kaya (2021800515) added.
+Course ALC241 added.
+Course ARC181 added.
+Course ALC952 added.
+Course ALC853 added.
+Course ARC206 added.
+Course ALC143 added.
+Course ALC842 added.
+Course ARC568 added.
+Course ARC659 added.
+Course AST732 added.
+Course AST433 added.
+Course ALC149 added.
+Course ARC941 added.
+Course ARC120 added.
+Course AST886 added.
+Course ALC199 added.
+Course ARC774 added.
+2024700947 has no application for ALC853.
+2018700182 enrolled in ALC143.
+Schedule of 2023200570 (Mehmet Kocak): empty.
+2018700182 dropped ALC143.
+ERROR
+2019500837 has no application for ARC774.
+2025500579 rejected from ARC206: insufficient GPA.
+2025300264 rejected from ARC568: insufficient GPA.
+2022500517 enrolled in ARC941.
+2019800065 enrolled in AST886.
+2019800065 dropped AST886.
+2025500337 enrolled in ARC659.
+2020200427 enrolled in ARC774.
+2020200427 dropped ARC774.
+2019500435 enrolled in ALC241.
+2025300351 enrolled in AST886.
+2021700516 rejected from ARC206: insufficient GPA.
+2020700521 enrolled in ALC241.
+2021800515 is not registered or waiting for ARC206.
+2021800515 enrolled in ARC774.
+2022500517 enrolled in ALC853.
+2022200049 enrolled in ALC199.
+2020800346 enrolled in ARC181.
+Schedule of 2023700742 (Fatma Dogan): empty.
+2025300351 dropped AST886.
+2019700412 enrolled in AST886.
+2020700521 enrolled in ARC206.
+2021800515 rejected from ARC774: already applied.
+2025400348 enrolled in ALC143.
+2023800943 enrolled in ARC181.
+2020700521 dropped ALC241.
+2020200826 has no application for AST732.
+2022500517 rejected from ARC941: already applied.
+2025800182 enrolled in ARC941.
+2021700516 enrolled in ALC199.
+2022200049 enrolled in ALC241.
+2021700251 rejected from AST886: insufficient GPA.
+2021800515 dropped ARC774.
+2021300951 enrolled in ALC842.
+2022200049 enrolled in ARC181.
+Schedule of 2021700251 (Ahmet_Emir Cetin): empty.
+2019700412 dropped AST886.
+2025400348 enrolled in ALC199.
+2020200427 enrolled in ARC774.
+Course ARC270 added.
+2025500313 enrolled in ARC206, 2020700521 moved to waiting list.
+2019500435 enrolled in AST886.
+2022800306 added to waiting list of AST886.
+2022800306 is on the waiting list of AST886.
+Schedule of 2022800306 (Okan Kaplan):
+- AST886 (Wed 12:00-13:00, AB): WAITING
+2020200427 dropped ARC774.
+2022500517 enrolled in ALC199.
+Schedule of 2022300853 (Berk Koc): empty.
+2025500337 enrolled in ALC952.
+2025100072 enrolled in ARC659, 2025500337 moved to waiting list.
+2024700947 enrolled in ALC241.
+2022200049 rejected from ALC241: already applied.
+2025500313 rejected from ARC206: already applied.
+2019700412 rejected from ARC206: insufficient GPA.
+2019500435 dropped AST886, 2022800306 promoted from waiting list.
+2021700251 has no application for ALC149.
+2019700412 enrolled in AST433.
+2023200055 enrolled in AST732.
+2023200055 dropped AST732.
+2020500364 enrolled in ARC181, 2020800346 moved to waiting list.
+2022800306 is enrolled in AST886.
+2023700742 enrolled in ALC842, 2021300951 moved to waiting list.
+Student Zeynep Koc (2022100952) added.
+Student Selim Turan (2022800090) added.
+2020800346 enrolled in ALC241, 2024700947 moved to waiting list.
+2025200574 enrolled in AST886, 2022800306 moved to waiting list.
+2021800515 enrolled in AST886, 2025200574 moved to waiting list.
+2099369297 has no application for ALC241.
+2025800182 enrolled in ARC181, 2020500364 moved to waiting list.
+2022500517 dropped ALC199.
+2018800728 rejected from ARC120: insufficient GPA.
+2019300564 added to waiting list of AST886.
+2022800306 rejected from AST886: already applied.
+2018800728 enrolled in ALC952.
+2025200574 enrolled in ALC149.
+2025100072 enrolled in ALC199.
+2022100952 added to waiting list of AST886.
+2025300351 enrolled in ALC149.
+Course ALC246 added.
+2021300951 enrolled in AST433.
+2020400315 has no application for ARC568.
+2023500894 enrolled in ALC199.
+2023200570 enrolled in ARC774.
+Course AST732 already exists.
+2023500894 enrolled in ARC774.
+2025500313 has no application for ARC568.
+2025400348 enrolled in ARC270.
+2025800182 added to waiting list of AST886.
+Roster for ARC941 (2/4):
+Enrolled: 2025800182 (1350), 2022500517 (839)
+Waiting: none
+2020300745 enrolled in ARC774.
+2025100072 enrolled in ARC270.
+2018800728 enrolled in ALC199, 2021700516 moved to waiting list.
+2019700332 added to waiting list of ARC206.
+2020800346 enrolled in ALC149.
+2024700947 rejected from ALC241: already applied.
+2021300951 rejected from AST886: time conflict with ALC842.
+2022500517 added to waiting list of ARC270.
+2025500337 rejected from ARC774: time conflict with ARC659.
+2019500435 enrolled in AST886, 2021800515 moved to waiting list.
+2025400348 rejected from ARC270: already applied.
+2019300564 enrolled in ALC853.
+2020300745 dropped ARC774.
+2019500435 dropped AST886, 2021800515 promoted from waiting list.
+2022300205 enrolled in ALC199, 2023500894 moved to waiting list.
+Roster for ARC941 (2/4):
+Enrolled: 2025800182 (1350), 2022500517 (839)
+Waiting: none
+2023500894 rejected from ARC206: insufficient GPA.
+Schedule of 2022200049 (Cansu Toprak):
+- ALC199 (Tue 08:00-08:50, KARE): ENROLLED
+- ALC241 (Tue 09:30-11:00, ETA): ENROLLED
+- ARC181 (Tue 13:00-15:00, AND): ENROLLED
+ERROR
+2021700251 added to waiting list of ARC181.
+2022200049 dropped ARC181, 2020500364 promoted from waiting list.
+2022300205 dropped ALC199, 2023500894 promoted from waiting list.
+2021800515 dropped AST886, 2019300564 promoted from waiting list.
+2025200574 is on the waiting list of AST886.
+2021800515 enrolled in ALC246.
+Course ARC568 already exists.
+ERROR
+Student 2023100428 already exists.
+2099829870 has no application for ARC659.
+2099835621 has no application for ALC853.
+2022500517 removed from waiting list of ARC270.
+Student Onur Kurtulus (2020300259) added.
+2022200049 dropped ALC241, 2024700947 promoted from waiting list.
+2023200055 enrolled in ALC853.
+2019300564 dropped AST886, 2025800182 promoted from waiting list.
+2021300951 added to waiting list of ARC206.
+2020300259 enrolled in ALC199, 2023500894 moved to waiting list.
+2025800182 dropped AST886, 2025200574 promoted from waiting list.
+2019500435 enrolled in ALC199, 2018800728 moved to waiting list.
+2023500894 rejected from ARC120: insufficient GPA.
+2020800346 added to waiting list of AST886.
+2019500435 rejected from ALC241: already applied.
+2022100952 rejected from ARC206: insufficient GPA.
+2020800346 rejected from ALC241: already applied.
+2019300564 added to waiting list of ALC246.
+Roster for AST433 (2/4):
+Enrolled: 2021300951 (1040), 2019700412 (775)
+Waiting: none
+2025800182 rejected from ARC206: time conflict with ARC181.
+Roster for ALC241 (3/3):
+Enrolled: 2020800346 (1003), 2019500435 (850), 2024700947 (369)
+Waiting: none
+2025800182 rejected from ARC941: already applied.
+2025500337 rejected from ALC241: time conflict with ARC659.
+2025100072 rejected from ALC199: already applied.
+2023100428 enrolled in ARC774.
+Course ARC776 added.
+2025100072 dropped ARC659, 2025500337 promoted from waiting list.
+2023700742 rejected from AST886: time conflict with ALC842.
+Roster for AST732 (0/3):
+Enrolled: none
+Waiting: none
+2019500837 enrolled in ALC199, 2022200049 moved to waiting list.
+2020700521 removed from waiting list of ARC206.
+2023700742 enrolled in ARC776.
+2019700412 rejected from AST433: already applied.
+Roster for ALC241 (3/3):
+Enrolled: 2020800346 (1003), 2019500435 (850), 2024700947 (369)
+Waiting: none
+2025200574 dropped AST886, 2022800306 promoted from waiting list.
+2019500837 enrolled in AST732.
+2025500337 dropped ARC659.
+2025300351 enrolled in AST886, 2022800306 moved to waiting list.
+2019800018 added to waiting list of ALC199.
+2025300351 dropped ALC149.
+2019700332 added to waiting list of ARC270.
+2018800728 rejected from AST433: insufficient GPA.
+2025300264 enrolled in AST732.
+2025400348 enrolled in ARC776.
+2025200574 added to waiting list of AST886.
+2019800065 enrolled in ARC568.
+2020700521 is not registered or waiting for ALC241.
+2019500837 enrolled in ALC952.
+Schedule of 2020400315 (Ceren Polat): empty.
+2019800065 dropped ARC568.
+2021300951 enrolled in ARC776.
+2019500837 enrolled in AST886, 2025300351 moved to waiting list.
+2025200574 rejected from ALC952: time conflict with ALC149.
+2021300096 enrolled in ALC149.
+2023200570 rejected from AST886: insufficient GPA.
+2023200055 rejected from ARC120: insufficient GPA.
+2018200379 rejected from AST886: insufficient GPA.
+ERROR
+2023300222 added to waiting list of AST886.
+2020300259 dropped ALC199, 2022200049 promoted from waiting list.
+2022200049 added to waiting list of AST886.
+2025400348 added to waiting list of AST886.
+2020200826 rejected from AST886: insufficient GPA.
+2020300745 added to waiting list of ARC181.
+Roster for ARC181 (3/3):
+Enrolled: 2025800182 (1350), 2023800943 (825), 2020500364 (725)
+Waiting: 2020800346 (678), 2021700251 (575), 2020300745 (558)
+2019700332 enrolled in ARC776.
+2020500364 enrolled in ARC774.
+Roster for ALC246 (1/1):
+Enrolled: 2021800515 (825)
+Waiting: 2019300564 (718)
+2022300853 enrolled in ARC659.
+2019500837 dropped AST886, 2025300351 promoted from waiting list.
+Schedule of 2025300264 (Ayse Bulut):
+- AST732 (Wed 08:30-09:30, KARE): ENROLLED
+Schedule of 2023300222 (Ilker Ekinci):
+- AST886 (Wed 12:00-13:00, AB): WAITING
+2025300351 enrolled in ALC853, 2023200055 moved to waiting list.
+2023200570 dropped ARC774.
+2025100072 added to waiting list of ALC842.
+2025800182 enrolled in AST886, 2025300351 moved to waiting list.
+2019500435 added to waiting list of ARC270.
+2022800306 rejected from AST886: already applied.
+2020200934 rejected from ARC776: insufficient GPA.
+Student Umut Ozturk (2018400689) added.
+Student 2025300264 already exists.
+2022300205 added to waiting list of AST886.
+2021300951 dropped ARC776.
+2025800182 dropped AST886, 2025300351 promoted from waiting list.
+2020700521 enrolled in ARC120.
+2025500313 dropped ARC206, 2019700332 promoted from waiting list.
+2022300853 dropped ARC659.
+2021300951 dropped AST433.
+2018800728 rejected from AST886: insufficient GPA.
+2023200055 rejected from ALC149: time conflict with ALC853.
+2022800306 removed from waiting list of AST886.
+2020200934 enrolled in ALC241, 2024700947 moved to waiting list.
+2025100425 rejected from AST886: insufficient GPA.
+2022800090 enrolled in ALC241, 2019500435 moved to waiting list.
+2023100428 dropped ARC774.
+2019800018 rejected from ALC143: insufficient GPA.
+ERROR
+ERROR
+2019700332 added to waiting list of AST886.
+2023200055 rejected from ALC149: time conflict with ALC853.
+Student Ahmet Sezer (2024200924) added.
+2019500837 rejected from ARC206: insufficient GPA.
+2025300264 rejected from AST732: already applied.
+Student Ahmet Koc (2018400157) added.
+2024200831 added to waiting list of ALC241.
+2019800065 enrolled in ARC206, 2019700332 moved to waiting list.
+2019300564 enrolled in ARC776.
+2021300096 enrolled in AST732.
+2021800515 enrolled in ARC776, 2019300564 moved to waiting list.
+2025100072 dropped ARC270, 2019500435 promoted from waiting list.
+2025300351 dropped AST886, 2023300222 promoted from waiting list.
+2023200055 rejected from ARC270: insufficient GPA.
+2022200049 rejected from ALC199: already applied.
+2021700251 has no application for ARC568.
+2019800065 dropped ARC206, 2019700332 promoted from waiting list.
+2018400157 enrolled in ALC199, 2022200049 moved to waiting list.
+2019500837 enrolled in AST886, 2023300222 moved to waiting list.
+2019700332 is enrolled in ARC206.
+2019300564 added to waiting list of ARC181.
+2099285772 has no application for AST433.
+2025400348 is on the waiting list of AST886.
+2023800943 rejected from ARC206: insufficient GPA.
+2021300951 enrolled in ALC952.
+2025400348 dropped ARC776, 2019300564 promoted from waiting list.
+Roster for ALC842 (1/1):
+Enrolled: 2023700742 (875)
+Waiting: 2021300951 (715), 2025100072 (712)
+2025100072 enrolled in AST732, 2021300096 moved to waiting list.
+Roster for ARC776 (4/4):
+Enrolled: 2023700742 (1200), 2021800515 (825), 2019700332 (775), 2019300564 (718)
+Waiting: none
+2022100952 enrolled in ALC952.
+2025500579 rejected from AST886: insufficient GPA.
+2020500364 rejected from ALC241: time conflict with ARC774.
+2019300564 enrolled in AST732, 2025100072 moved to waiting list.
+Schedule of 2022800090 (Selim Turan):
+- ALC241 (Tue 09:30-11:00, ETA): ENROLLED
+2019800018 rejected from AST433: insufficient GPA.
+2019700332 dropped ARC206, 2021300951 promoted from waiting list.
+2025800182 enrolled in ARC659.
+2025800182 is enrolled in ARC941.
+2019800018 rejected from ALC246: insufficient GPA.
+2020200934 rejected from ARC776: insufficient GPA.
+2018400157 dropped ALC199, 2022200049 promoted from waiting list.
+2022300205 added to waiting list of ALC241.
+Roster for AST732 (3/3):
+Enrolled: 2019500837 (1225), 2019300564 (1043), 2025300264 (860)
+Waiting: 2025100072 (712), 2021300096 (500)
+Student Levent Kaplan (2025500914) added.
+2025100072 added to waiting list of ARC659.
+2021800515 enrolled in ALC143.
+2021800515 dropped ALC246, 2019300564 promoted from waiting list.
+2022800090 added to waiting list of AST886.
+2019500435 rejected from ALC241: already applied.
+2025300264 added to waiting list of AST886.
+2025300264 enrolled in ALC149.
+2023700742 dropped ARC776.
+2020200427 rejected from ARC206: insufficient GPA.
+2021300096 rejected from AST886: insufficient GPA.
+2019500837 dropped AST732, 2025100072 promoted from waiting list.
+2022300205 removed from waiting list of AST886.
+2019500837 rejected from AST886: already applied.
+Roster for ARC181 (3/3):
+Enrolled: 2025800182 (1350), 2023800943 (825), 2020500364 (725)
+Waiting: 2019300564 (718), 2020800346 (678), 2021700251 (575), 2020300745 (558)
+2020500364 dropped ARC181, 2019300564 promoted from waiting list.
+2025500337 rejected from ALC952: already applied.
+2019300564 enrolled in AST433.
+2018200379 rejected from AST886: insufficient GPA.
+2019700332 added to waiting list of ALC199.
+2023300222 enrolled in AST732, 2025100072 moved to waiting list.
+2019800018 rejected from AST886: insufficient GPA.
+2021300951 rejected from AST886: time conflict with ALC842.
+2025500337 is not registered or waiting for ARC206.
+2022300205 enrolled in ARC206, 2021300951 moved to waiting list.
+2019800018 rejected from ARC776: insufficient GPA.
+2020700521 added to waiting list of ALC853.
+2020700521 rejected from ALC952: time conflict with ARC120.
+2023700742 rejected from ALC842: already applied.
+ERROR
+2020200427 rejected from AST886: insufficient GPA.
+2020300745 rejected from ARC270: insufficient GPA.
+Student Volkan Sonmez (2020100763) added.
+2020300745 added to waiting list of AST886.
+2023300222 is on the waiting list of AST886.
+2019700332 removed from waiting list of ARC270.
+2023800943 added to waiting list of AST732.
+2025100072 enrolled in ARC776.
+2019500435 rejected from ARC270: already applied.
+2020200427 added to waiting list of AST732.
+2020400315 rejected from ARC776: insufficient GPA.
+2019700332 rejected from ARC776: already applied.
+2021700516 rejected from ARC568: insufficient GPA.
+2019500435 dropped ARC270.
+2019500837 dropped AST886, 2022800090 promoted from waiting list.
+2018200379 rejected from AST886: insufficient GPA.
+Roster for AST886 (1/1):
+Enrolled: 2022800090 (1001)
+Waiting: 2023300222 (996), 2025200574 (927), 2022100952 (874), 2025300264 (860), 2025400348 (767), 2022200049 (684), 2020800346 (678), 2020300745 (558), 2019700332 (450)
+2023300222 rejected from AST886: already applied.
+2018200379 rejected from AST886: insufficient GPA.
+2021800515 dropped ARC776.
+2025500914 enrolled in ARC774.
+2023800943 rejected from AST732: already applied.
+2022800090 dropped AST886, 2023300222 promoted from waiting list.
+2022500517 enrolled in AST732, 2025300264 moved to waiting list.
+2024200924 rejected from ARC776: insufficient GPA.
+2018800728 has no application for ARC774.
+2022500517 enrolled in ARC776.
+Student Mert Yildirim (2025300062) added.
+Course ARC270 already exists.
+2022300205 dropped ARC206, 2021300951 promoted from waiting list.
+2025800182 rejected from ARC941: already applied.
+2023300222 dropped AST886, 2025200574 promoted from waiting list.
+2023200055 enrolled in ARC181, 2019300564 moved to waiting list.
+2019300564 rejected from ARC776: already applied.
+2025100072 is enrolled in ARC776.
+2022500517 is enrolled in ARC776.
+2022200049 enrolled in ALC149, 2021300096 moved to waiting list.
+2021700516 rejected from ARC941: insufficient GPA.
+2025300264 is on the waiting list of AST886.
+2025200574 dropped AST886, 2022100952 promoted from waiting list.
+Roster for ALC149 (4/4):
+Enrolled: 2020800346 (1003), 2025200574 (927), 2022200049 (684), 2025300264 (535)
+Waiting: 2021300096 (500)
+2022100952 rejected from AST886: already applied.
+Schedule of 2025100425 (Cem Aksoy): empty.
+2025800182 enrolled in AST433.
+2025300264 is on the waiting list of AST886.
+2022200049 rejected from AST886: already applied.
+2019300564 rejected from ARC776: already applied.
+Schedule of 2023300222 (Ilker Ekinci):
+- AST732 (Wed 08:30-09:30, KARE): ENROLLED
+2025500579 enrolled in ALC952, 2018800728 moved to waiting list.
+2022200049 is on the waiting list of AST886.
+2023500894 dropped ARC774.
+2018400157 enrolled in AST886, 2022100952 moved to waiting list.
+2018200379 rejected from AST886: insufficient GPA.
+Student Harun Oral (2023300571) added.
+2020300259 enrolled in ARC774.
+2019800065 enrolled in ARC776, 2019300564 moved to waiting list.
+2025100620 enrolled in ALC199, 2022200049 moved to waiting list.
+2020800346 rejected from AST886: already applied.
+2020200934 rejected from AST886: insufficient GPA.
+2018800728 enrolled in ARC774.
+2025300062 enrolled in ALC241, 2020200934 moved to waiting list.
+2025800182 rejected from ARC181: already applied.
+2099440207 has no application for ARC568.
+2018400157 enrolled in AST433.
+2021300096 added to waiting list of ALC199.
+Roster for AST433 (4/4):
+Enrolled: 2019300564 (1043), 2025800182 (1025), 2018400157 (900), 2019700412 (775)
+Waiting: none
+2019500435 rejected from ALC199: already applied.
+2020800346 dropped ALC241, 2020200934 promoted from waiting list.
+2022100952 is on the waiting list of AST886.
+2022800306 added to waiting list of AST886.
+2022300205 added to waiting list of ALC853.
+Schedule of 2023700742 (Fatma Dogan):
+- ALC842 (Wed 12:00-13:00, LIBRARY): ENROLLED
+2023200055 rejected from AST433: insufficient GPA.
+2022300205 added to waiting list of AST886.
+2023100428 added to waiting list of AST886.
+2021300096 rejected from ALC842: insufficient GPA.
+2024200831 enrolled in ALC199, 2025100072 moved to waiting list.
+Schedule of 2020300745 (Murat Oral):
+- ARC181 (Tue 13:00-15:00, AND): WAITING
+- AST886 (Wed 12:00-13:00, AB): WAITING
+Schedule of 2018800728 (Mehmet Kara):
+- ALC952 (Mon 12:30-14:00, ETA): WAITING
+- ALC199 (Tue 08:00-08:50, KARE): WAITING
+- ARC774 (Tue 09:00-10:50, ETILER): ENROLLED
+2022800306 enrolled in ARC568.
+2022800306 dropped ARC568.
+2025400348 enrolled in ALC149, 2025300264 moved to waiting list.
+Student Ilker Uysal (2023800961) added.
+Roster for ALC199 (5/5):
+Enrolled: 2019500837 (900), 2019500435 (850), 2025100620 (772), 2024200831 (769), 2025400348 (767)
+Waiting: 2025100072 (712), 2022200049 (684), 2019800018 (656), 2018800728 (500), 2021300096 (500), 2023500894 (450), 2019700332 (450), 2021700516 (279)
+2018400157 enrolled in ALC149, 2022200049 moved to waiting list.
+2020800346 rejected from ARC568: insufficient GPA.
+2022100952 removed from waiting list of AST886.
+2021700251 rejected from AST886: insufficient GPA.
+Student Aslihan Tekin (2022200531) added.
+2025100425 rejected from ARC270: insufficient GPA.
+Schedule of 2019500435 (Selim Toprak):
+- ALC199 (Tue 08:00-08:50, KARE): ENROLLED
+- ALC241 (Tue 09:30-11:00, ETA): WAITING
+2024700947 is not registered or waiting for ALC149.
+Schedule of 2023500894 (Mert Arslan):
+- ALC199 (Tue 08:00-08:50, KARE): WAITING
+2025400348 is enrolled in ALC143.
+2019800018 rejected from AST433: insufficient GPA.
+2023100428 rejected from AST886: already applied.
+2022300205 rejected from ARC774: time conflict with ALC241.
+2025500914 enrolled in ALC199, 2025400348 moved to waiting list.
+2018700182 added to waiting list of AST732.
+2022500517 dropped AST732, 2025300264 promoted from waiting list.
+2023800961 added to waiting list of AST886.
+Schedule of 2023200055 (Esra Koc):
+- ALC853 (Mon 13:30-15:00, SARI_BINA): WAITING
+- ARC181 (Tue 13:00-15:00, AND): ENROLLED
+2022300205 rejected from AST886: already applied.
+ERROR
+2019300564 dropped ALC853, 2020700521 promoted from waiting list.
+2023800961 rejected from ARC776: insufficient GPA.
+2021800515 enrolled in AST886, 2018400157 moved to waiting list.
+2022300205 added to waiting list of AST732.
+2025400348 enrolled in ARC776, 2019700332 moved to waiting list.
+2021300951 added to waiting list of ARC774.
+2019800065 is enrolled in ARC776.
+2024700947 added to waiting list of ARC181.
+Schedule of 2022300205 (Cansu Akbas):
+- ALC853 (Mon 13:30-15:00, SARI_BINA): WAITING
+- ALC241 (Tue 09:30-11:00, ETA): WAITING
+- AST732 (Wed 08:30-09:30, KARE): WAITING
+- AST886 (Wed 12:00-13:00, AB): WAITING
+2021800515 dropped AST886, 2018400157 promoted from waiting list.
+2019500837 dropped ALC952, 2018800728 promoted from waiting list.
+2023300222 rejected from ARC568: insufficient GPA.
+2020300745 enrolled in ALC199, 2024200831 moved to waiting list.
+Schedule of 2020700521 (Ece Uysal):
+- ARC120 (Mon 12:30-13:20, ETA): ENROLLED
+- ALC853 (Mon 13:30-15:00, SARI_BINA): ENROLLED
+Roster for ARC568 (0/2):
+Enrolled: none
+Waiting: none
+2019800065 dropped ARC776, 2019700332 promoted from waiting list.
+Schedule of 2021700251 (Ahmet_Emir Cetin):
+- ARC181 (Tue 13:00-15:00, AND): WAITING
+2025800182 enrolled in AST886, 2018400157 moved to waiting list.
+2019800018 rejected from ALC199: already applied.
+2025500313 is not registered or waiting for ARC120.
+2021300951 dropped ARC206.
+2025400348 dropped ARC270.
+2025300062 dropped ALC241, 2019500435 promoted from waiting list.
+2025100072 rejected from AST886: time conflict with ALC842.
+2025800182 dropped AST433.
+2022800306 rejected from AST886: already applied.
+2020300745 rejected from ARC941: insufficient GPA.
+2024200831 rejected from ALC241: already applied.
+2020500364 dropped ARC774, 2021300951 promoted from waiting list.
+2022200049 is on the waiting list of ALC199.
+2021700516 rejected from ARC941: insufficient GPA.
+2023800961 rejected from AST886: already applied.
+2023200055 added to waiting list of ARC659.
+2023800943 rejected from ARC941: insufficient GPA.
+2023800943 dropped ARC181, 2019300564 promoted from waiting list.
+2025300062 rejected from ARC776: insufficient GPA.
+Roster for ALC246 (1/1):
+Enrolled: 2019300564 (718)
+Waiting: none
+2019300564 enrolled in AST886, 2025800182 moved to waiting list.
+2025300062 enrolled in ARC774, 2021300951 moved to waiting list.
+Schedule of 2019500435 (Selim Toprak):
+- ALC199 (Tue 08:00-08:50, KARE): ENROLLED
+- ALC241 (Tue 09:30-11:00, ETA): ENROLLED
+2023800961 rejected from AST886: already applied.
+2020200826 rejected from AST886: insufficient GPA.
+2025800182 rejected from AST886: already applied.
+2025300351 enrolled in ALC246, 2019300564 moved to waiting list.
+2022200531 added to waiting list of ALC241.
+2019800065 added to waiting list of AST886.
+2023300571 rejected from ARC270: insufficient GPA.
+Schedule of 2025800182 (Elif_Naz Toprak):
+- ARC941 (Mon 11:00-11:50, AB): ENROLLED
+- ARC659 (Tue 10:00-10:50, LIBRARY): ENROLLED
+- ARC181 (Tue 13:00-15:00, AND): ENROLLED
+- AST886 (Wed 12:00-13:00, AB): WAITING
+Roster for AST886 (1/1):
+Enrolled: 2019300564 (1043)
+Waiting: 2025800182 (1025), 2018400157 (900), 2022800306 (875), 2025300264 (860), 2023100428 (850), 2025400348 (767), 2022200049 (684), 2020800346 (678), 2019800065 (625), 2020300745 (558), 2023800961 (525), 2022300205 (497), 2019700332 (450)
+2023700742 dropped ALC842, 2021300951 promoted from waiting list.
+2023800943 rejected from ARC941: insufficient GPA.
+Student 2021700516 already exists.
+2022800306 rejected from ALC842: time conflict with AST886.
+2021300951 enrolled in ARC206.
+2019700332 rejected from ALC199: already applied.
+Roster for ARC941 (2/4):
+Enrolled: 2025800182 (1350), 2022500517 (839)
+Waiting: none
+2022800306 enrolled in ARC774, 2020300259 moved to waiting list.
+2020700521 dropped ALC853, 2023200055 promoted from waiting list.
+2021800515 has no application for ARC120.
+2025100072 rejected from ALC842: already applied.
+2019300564 dropped AST886, 2025800182 promoted from waiting list.
+2023200570 rejected from AST886: insufficient GPA.
+2021300951 dropped ARC206.
+2018400157 rejected from ALC149: already applied.
+2020300259 rejected from ARC776: insufficient GPA.
+2025100072 dropped ARC776, 2019300564 promoted from waiting list.
+Roster for ARC659 (1/1):
+Enrolled: 2025800182 (1350)
+Waiting: 2025100072 (1037), 2023200055 (849)
+2023800961 added to waiting list of ARC659.
+2020100763 enrolled in ALC952, 2018800728 moved to waiting list.
+2021700516 rejected from ARC206: insufficient GPA.
+2021800515 rejected from ALC143: already applied.
+2022300205 enrolled in ARC181, 2019300564 moved to waiting list.
+2025100425 has no application for ARC568.
+ERROR
+2023100428 added to waiting list of AST732.
+2023500894 rejected from ALC199: already applied.
+2025200574 enrolled in AST433.
+2023700742 is not registered or waiting for ALC143.
+2020300745 rejected from ARC181: already applied.
+2024200924 enrolled in ARC181, 2022300205 moved to waiting list.
+2021300951 rejected from ALC241: time conflict with ARC774.
+2021300951 rejected from AST886: time conflict with ALC842.
+2022800306 enrolled in ARC776, 2019300564 moved to waiting list.
+2021700251 removed from waiting list of ARC181.
+2022800306 rejected from AST886: already applied.
+2025500313 added to waiting list of AST886.
+2019500435 rejected from ALC199: already applied.
+2020800346 enrolled in ALC199, 2025100620 moved to waiting list.
+2025400348 dropped ALC143.
+2025300264 removed from waiting list of AST886.
+2025500579 added to waiting list of ARC774.
+Roster for AST732 (3/3):
+Enrolled: 2019300564 (1043), 2023300222 (996), 2025300264 (860)
+Waiting: 2023100428 (850), 2018700182 (849), 2023800943 (825), 2025100072 (712), 2020200427 (625), 2021300096 (500), 2022300205 (497)
+2025800182 is enrolled in AST886.
+2018200379 rejected from ARC776: insufficient GPA.
+2099912168 has no application for ARC774.
+2022500517 is enrolled in ARC776.
+2025800182 dropped AST886, 2018400157 promoted from waiting list.
+2020800346 is on the waiting list of AST886.
+2022100952 added to waiting list of ARC774.
+2021800515 enrolled in ARC776, 2019700332 moved to waiting list.
+2022800306 dropped ARC776, 2019700332 promoted from waiting list.
+2020800346 rejected from ARC270: insufficient GPA.
+2019700332 added to waiting list of AST732.
+2023300222 is not registered or waiting for ARC120.
+2025300264 rejected from AST732: already applied.
+2025300062 rejected from AST886: insufficient GPA.
+2018400157 has no application for ARC659.
+2022800090 enrolled in ARC776, 2019700332 moved to waiting list.
+2025500337 rejected from AST886: insufficient GPA.
+Student 2025200574 already exists.
+2022800090 rejected from ALC241: already applied.
+2025100620 added to waiting list of ARC774.
+2023100428 rejected from AST886: already applied.
+2018400157 dropped AST886, 2025500313 promoted from waiting list.
+2023800961 rejected from ARC774: time conflict with ARC659.
+Roster for ARC941 (2/4):
+Enrolled: 2025800182 (1350), 2022500517 (839)
+Waiting: none
+2022300853 added to waiting list of AST886.
+2025500313 dropped AST886, 2022800306 promoted from waiting list.
+2021300951 rejected from AST886: time conflict with ALC842.
+2022300205 removed from waiting list of AST886.
+2023700742 enrolled in ARC776, 2021800515 moved to waiting list.
+Roster for ALC143 (1/5):
+Enrolled: 2021800515 (825)
+Waiting: none
+2022800090 enrolled in ARC120, 2020700521 moved to waiting list.
+2020200427 enrolled in ALC199, 2019500435 moved to waiting list.
+2023100428 has no application for ARC181.
+2019800065 enrolled in ARC206.
+2022200049 rejected from AST886: already applied.
+2021300951 dropped ALC952, 2018800728 promoted from waiting list.
+2020700521 enrolled in ARC941.
+2021300951 added to waiting list of ALC199.
+2025500313 enrolled in AST886, 2022800306 moved to waiting list.
+Schedule of 2025100072 (Tolga Erdogan):
+- ALC199 (Tue 08:00-08:50, KARE): WAITING
+- ARC659 (Tue 10:00-10:50, LIBRARY): WAITING
+- AST732 (Wed 08:30-09:30, KARE): WAITING
+- ALC842 (Wed 12:00-13:00, LIBRARY): WAITING
+2023100428 enrolled in ALC853, 2023200055 moved to waiting list.
+2020500364 added to waiting list of ARC181.
+2019700332 rejected from AST886: already applied.
+2025100072 enrolled in ARC270.
+2019500435 enrolled in ALC952, 2018800728 moved to waiting list.
+2025400348 enrolled in ARC206, 2019800065 moved to waiting list.
+2023800961 removed from waiting list of ARC659.
+2022500517 dropped ALC853, 2023200055 promoted from waiting list.
+2025500914 is not registered or waiting for ALC853.
+2025200574 rejected from AST433: already applied.
+2021700516 rejected from ALC199: already applied.
+Schedule of 2025800182 (Elif_Naz Toprak):
+- ARC941 (Mon 11:00-11:50, AB): ENROLLED
+- ARC659 (Tue 10:00-10:50, LIBRARY): ENROLLED
+- ARC181 (Tue 13:00-15:00, AND): ENROLLED
+2019800065 is on the waiting list of ARC206.
+2022200531 rejected from ALC241: already applied.
+2025500579 rejected from AST886: insufficient GPA.
+2023500894 added to waiting list of AST732.
+2025500313 dropped AST886, 2022800306 promoted from waiting list.
+2019500837 enrolled in AST886, 2022800306 moved to waiting list.
+2020700521 dropped ARC941.
+2020300745 rejected from AST886: already applied.
+2019500837 dropped AST886, 2022800306 promoted from waiting list.
+2020200934 rejected from ARC776: insufficient GPA.
+2019700332 added to waiting list of ARC206.
+2020300745 dropped ALC199, 2019500435 promoted from waiting list.
+2025800182 is enrolled in ARC941.
+2020300745 rejected from ARC568: insufficient GPA.
+2022200531 rejected from ARC774: time conflict with ALC241.
+2019300564 removed from waiting list of ALC246.
+2019800065 rejected from AST886: already applied.
+2022500517 dropped ARC941.
+2018700182 enrolled in ARC270.
+2021800515 enrolled in AST732, 2025300264 moved to waiting list.
+2024200924 enrolled in ALC149, 2025400348 moved to waiting list.
+2025500914 enrolled in AST886, 2022800306 moved to waiting list.
+2025500914 dropped AST886, 2022800306 promoted from waiting list.
+2020400315 added to waiting list of ALC952.
+2021800515 enrolled in AST886, 2022800306 moved to waiting list.
+2021800515 dropped AST886, 2022800306 promoted from waiting list.
+2022300853 added to waiting list of ALC199.
+2023700742 enrolled in ARC206, 2025400348 moved to waiting list.
+2025100072 is on the waiting list of ARC659.
+2019700332 added to waiting list of ALC149.
+2022300853 rejected from AST886: already applied.
+2019300564 is on the waiting list of ARC776.
+2025300351 is enrolled in ALC246.
+2020200934 dropped ALC241, 2024200831 promoted from waiting list.
+2025500914 dropped ARC774, 2025500579 promoted from waiting list.
+2020300745 rejected from ARC776: insufficient GPA.
+2020700521 enrolled in AST886, 2022800306 moved to waiting list.
+Schedule of 2018400157 (Ahmet Koc):
+- ALC149 (Mon 13:00-14:00, SARI_BINA): ENROLLED
+- AST433 (Tue 08:00-09:00, NH): ENROLLED
+2025200574 dropped AST433.
+2020400315 rejected from ALC149: insufficient GPA.
+2019700332 is on the waiting list of AST886.
+2025400348 rejected from ARC206: already applied.
+Schedule of 2020700521 (Ece Uysal):
+- ARC120 (Mon 12:30-13:20, ETA): WAITING
+- AST886 (Wed 12:00-13:00, AB): ENROLLED
+2023700742 dropped ARC206, 2025400348 promoted from waiting list.
+2025300062 rejected from ARC774: already applied.
+2018400689 rejected from AST886: insufficient GPA.
+ERROR
+2025500914 enrolled in AST886, 2020700521 moved to waiting list.
+Roster for ARC181 (3/3):
+Enrolled: 2025800182 (1350), 2024200924 (884), 2023200055 (849)
+Waiting: 2022300205 (822), 2020500364 (725), 2019300564 (718), 2024700947 (694), 2020800346 (678), 2020300745 (558)
+2021700251 rejected from AST886: insufficient GPA.
+2022800090 dropped ARC120, 2020700521 promoted from waiting list.
+2022500517 enrolled in ALC842, 2021300951 moved to waiting list.
+2022100952 added to waiting list of AST886.
+2023100428 added to waiting list of ARC774.
+2025800182 enrolled in ARC270, 2018700182 moved to waiting list.
+2019700412 added to waiting list of AST886.
+2018800728 dropped ARC774, 2020300259 promoted from waiting list.
+2025400348 rejected from AST886: already applied.
+2020700521 is on the waiting list of AST886.
+2024700947 is on the waiting list of ALC241.

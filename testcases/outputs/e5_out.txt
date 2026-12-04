@@ -1,0 +1,876 @@
+Student Ahmet Acar (2018200171) added.
+Student Burak Uysal (2020700881) added.
+Student Harun Kurtulus (2019200620) added.
+Student Cem Keskin (2025200697) added.
+Student Sinan Toprak (2019300984) added.
+Student Hande Polat (2023800866) added.
+Student Mehmet Yilmaz (2019700511) added.
+Student Mert Gunes (2024300834) added.
+Student Zeynep Kaplan (2025500267) added.
+Student Can Kara (2019400793) added.
+Student Levent Yildiz (2018700063) added.
+Student Tugce Ozdemir (2021700009) added.
+Student Esra Duman (2023400072) added.
+Student Can Tas (2023300059) added.
+Student Ahmet_Emir Tas (2023400198) added.
+Student Ozan Aydin (2024100939) added.
+Student Irem Yilmaz (2022400748) added.
+Student Fatma Kalkan (2022300460) added.
+Student Huseyin Tas (2022100363) added.
+Student Mehmet Keskin (2022200349) added.
+Student Tarik Coskun (2018500031) added.
+Student Huseyin Uysal (2025100330) added.
+Student Ali Ozturk (2021100740) added.
+Student Seda Erdogan (2024800690) added.
+Student Sena Turan (2022800559) added.
+Student Hasan Korkmaz (2019400822) added.
+Student Ahmet Akbas (2021400042) added.
+Student Cagri Gunes (2022100772) added.
+Student Zeynep Erdem (2023200046) added.
+Student Melis Gul (2024400170) added.
+Student Esra Arslan (2021700372) added.
+Student Zeynep_Su Kurt (2025500950) added.
+Student Derya Sonmez (2024400883) added.
+Student Mustafa Ozdemir (2022200648) added.
+Student Irem Kilic (2021300814) added.
+Student Berk Yavuz (2023800592) added.
+Student Ahmet Koc (2022700760) added.
+Student Hande Duman (2020300149) added.
+Student Mustafa Celik (2021200630) added.
+Student Esra Bozkurt (2020200058) added.
+Student Levent Toprak (2020100141) added.
+Student Emre Dogan (2024700014) added.
+Student Ayse Polat (2024700888) added.
+Student Serkan Altun (2023700007) added.
+Student Yagmur Coskun (2021500740) added.
+Student Onur Ekinci (2023400414) added.
+Student Mert Sezer (2020700257) added.
+Student Yagmur Cetin (2021500566) added.
+Course ARC770 added.
+Course ALC279 added.
+Course ALC680 added.
+Course AST495 added.
+Course ARC971 added.
+Course ALC210 added.
+Course ALC990 added.
+Course ARC701 added.
+Course ALC973 added.
+Course AST187 added.
+Course ALC601 added.
+Course AST428 added.
+Course ALC380 added.
+Course ARC820 added.
+Course ALC923 added.
+Course AST549 added.
+Course AST966 added.
+2023400198 enrolled in ARC971.
+2019200620 has no application for ALC380.
+2021400042 enrolled in AST428.
+2020700881 enrolled in ALC210.
+2023400414 has no application for ARC820.
+2022400748 enrolled in AST966.
+2025500950 enrolled in ARC971.
+2023200046 enrolled in ALC973.
+2023700007 enrolled in ARC701.
+2021500566 enrolled in ALC990.
+2025200697 enrolled in ALC210.
+2025200697 enrolled in ALC601.
+Roster for AST428 (1/4):
+Enrolled: 2021400042 (1008)
+Waiting: none
+2020700257 enrolled in AST966.
+2021300814 enrolled in AST187.
+2025500267 enrolled in ALC210.
+2020100141 enrolled in ARC971.
+Roster for AST966 (2/5):
+Enrolled: 2022400748 (825), 2020700257 (800)
+Waiting: none
+2022200349 enrolled in AST966.
+2020100141 is enrolled in ARC971.
+2022100772 enrolled in ALC923.
+2023400414 has no application for ALC973.
+2025500950 enrolled in AST495.
+2020700257 enrolled in AST549.
+2021700372 added to waiting list of AST549.
+2018500031 added to waiting list of ALC923.
+2020200058 enrolled in ARC770.
+Roster for ARC971 (3/5):
+Enrolled: 2020100141 (1000), 2025500950 (675), 2023400198 (516)
+Waiting: none
+2022100772 enrolled in AST966.
+2019300984 enrolled in ARC971.
+2024300834 enrolled in ALC210.
+2018700063 enrolled in ALC973.
+Schedule of 2022700760 (Ahmet Koc): empty.
+2019700511 added to waiting list of ALC923.
+2024400883 enrolled in ALC210, 2025200697 moved to waiting list.
+Course AST264 added.
+ERROR
+Schedule of 2022800559 (Sena Turan): empty.
+2022700760 enrolled in ALC380.
+2024300834 enrolled in ALC990.
+2020700257 enrolled in ARC770.
+Roster for AST966 (4/5):
+Enrolled: 2022100772 (1025), 2022400748 (825), 2020700257 (800), 2022200349 (423)
+Waiting: none
+2019200620 enrolled in ALC680.
+Schedule of 2020700257 (Mert Sezer):
+- AST966 (Tue 11:00-11:50, AND): ENROLLED
+- ARC770 (Tue 13:30-15:00, ETA): ENROLLED
+- AST549 (Wed 13:00-14:00, AND): ENROLLED
+2023200046 enrolled in ALC990, 2021500566 moved to waiting list.
+Roster for ALC990 (2/2):
+Enrolled: 2023200046 (1075), 2024300834 (840)
+Waiting: 2021500566 (570)
+2024100939 enrolled in ALC680.
+2022700760 enrolled in AST428.
+2022300460 enrolled in AST264.
+2023800866 enrolled in ALC990, 2024300834 moved to waiting list.
+2018200171 enrolled in AST549, 2020700257 moved to waiting list.
+2023300059 enrolled in AST264.
+2021500566 added to waiting list of ALC210.
+Student Selim Altun (2021500414) added.
+2020200058 enrolled in ARC971.
+Roster for AST264 (2/2):
+Enrolled: 2023300059 (790), 2022300460 (775)
+Waiting: none
+2018200171 enrolled in AST428.
+2021200630 enrolled in ARC971, 2023400198 moved to waiting list.
+2020700881 enrolled in ARC971, 2025500950 moved to waiting list.
+2023800866 enrolled in AST428.
+Roster for ARC971 (5/5):
+Enrolled: 2021200630 (1252), 2020700881 (1008), 2020100141 (1000), 2019300984 (975), 2020200058 (975)
+Waiting: 2025500950 (675), 2023400198 (516)
+2024700888 added to waiting list of ARC971.
+2020700257 enrolled in ARC971, 2020200058 moved to waiting list.
+2019400822 added to waiting list of ARC971.
+Schedule of 2024400883 (Derya Sonmez):
+- ALC210 (Mon 09:30-10:30, LIBRARY): ENROLLED
+2020200058 added to waiting list of ALC973.
+2022700760 added to waiting list of ARC971.
+2019200620 added to waiting list of ALC990.
+2021500740 enrolled in ARC820.
+Course AST432 added.
+Course ALC701 added.
+2023700007 enrolled in AST966.
+2020700257 enrolled in ALC210, 2020700881 moved to waiting list.
+2019200620 enrolled in AST549, 2018200171 moved to waiting list.
+2021400042 enrolled in ARC971, 2019300984 moved to waiting list.
+2024300834 enrolled in ALC279.
+2099351686 has no application for AST428.
+2019400793 enrolled in AST966, 2022200349 moved to waiting list.
+Roster for ARC971 (5/5):
+Enrolled: 2021200630 (1252), 2020700257 (1125), 2020700881 (1008), 2021400042 (1008), 2020100141 (1000)
+Waiting: 2019300984 (975), 2020200058 (975), 2024700888 (816), 2025500950 (675), 2019400822 (650), 2022700760 (550), 2023400198 (516)
+2024800690 added to waiting list of AST549.
+2020700881 is enrolled in ARC971.
+2022100363 added to waiting list of ARC971.
+2023800592 enrolled in ALC601.
+2024700014 added to waiting list of ARC971.
+2019300984 enrolled in ALC701.
+2018700063 has no application for AST966.
+2024700014 enrolled in AST495.
+Student Pinar Ozkan (2021700394) added.
+Roster for ALC210 (4/4):
+Enrolled: 2024300834 (840), 2024400883 (800), 2020700257 (800), 2025500267 (709)
+Waiting: 2020700881 (683), 2025200697 (588), 2021500566 (570)
+2024300834 enrolled in ALC680.
+2024700888 enrolled in AST264, 2022300460 moved to waiting list.
+2021200630 is enrolled in ARC971.
+2023300059 enrolled in AST428, 2023800866 moved to waiting list.
+2024800690 has no application for ALC701.
+2019400822 added to waiting list of ALC990.
+2024400883 enrolled in ALC601.
+2024700014 has no application for ALC210.
+2021700009 added to waiting list of ARC971.
+Student Ozan Acar (2019800934) added.
+2022300460 has no application for ALC601.
+2024800690 enrolled in ALC210, 2025500267 moved to waiting list.
+2023800592 enrolled in ALC973, 2018700063 moved to waiting list.
+Roster for ARC971 (5/5):
+Enrolled: 2021200630 (1252), 2020700257 (1125), 2020700881 (1008), 2021400042 (1008), 2020100141 (1000)
+Waiting: 2022100363 (976), 2019300984 (975), 2020200058 (975), 2024700888 (816), 2025500950 (675), 2019400822 (650), 2021700009 (575), 2022700760 (550), 2023400198 (516), 2024700014 (400)
+2021700394 added to waiting list of ARC971.
+2024400170 added to waiting list of ALC990.
+2024700014 is enrolled in AST495.
+2018700063 is on the waiting list of ALC973.
+2023700007 added to waiting list of AST549.
+2024800690 added to waiting list of ALC990.
+Schedule of 2023700007 (Serkan Altun):
+- ARC701 (Mon 09:00-11:00, KARE): ENROLLED
+- AST966 (Tue 11:00-11:50, AND): ENROLLED
+- AST549 (Wed 13:00-14:00, AND): WAITING
+2020100141 enrolled in ALC380.
+Schedule of 2019800934 (Ozan Acar): empty.
+2023400414 added to waiting list of AST264.
+2020100141 enrolled in AST264, 2023300059 moved to waiting list.
+Student Nazli Bozkurt (2018300267) added.
+2024800690 enrolled in AST187.
+2020200058 added to waiting list of ALC210.
+2021500740 enrolled in AST966, 2019400793 moved to waiting list.
+2024400170 enrolled in ARC820.
+2018500031 added to waiting list of ALC973.
+2019700511 enrolled in ALC601.
+2022200349 added to waiting list of ALC973.
+2025500950 added to waiting list of ALC210.
+2025100330 added to waiting list of ARC971.
+Roster for AST187 (2/3):
+Enrolled: 2024800690 (850), 2021300814 (575)
+Waiting: none
+Schedule of 2019700511 (Mehmet Yilmaz):
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): ENROLLED
+2024800690 enrolled in ARC770, 2020200058 moved to waiting list.
+2021700394 added to waiting list of AST264.
+2022300460 added to waiting list of ALC601.
+ERROR
+2019800934 added to waiting list of ALC990.
+2018700063 added to waiting list of ALC923.
+2021500566 enrolled in AST428, 2023300059 moved to waiting list.
+2024400170 enrolled in ALC380.
+2019800934 added to waiting list of ARC971.
+2023400198 added to waiting list of ALC973.
+2019200620 added to waiting list of ALC210.
+Roster for AST428 (4/4):
+Enrolled: 2021400042 (1008), 2021500566 (895), 2022700760 (875), 2018200171 (803)
+Waiting: 2023300059 (790), 2023800866 (550)
+2023700007 added to waiting list of ALC923.
+2020700881 added to waiting list of AST549.
+2022400748 enrolled in ALC923, 2022100772 moved to waiting list.
+2020300149 added to waiting list of ARC971.
+2022100772 enrolled in AST428, 2018200171 moved to waiting list.
+Schedule of 2024100939 (Ozan Aydin):
+- ALC680 (Tue 08:30-09:50, AND): ENROLLED
+Student Ilker Yavuz (2022800014) added.
+2024700014 added to waiting list of ALC973.
+2022100363 enrolled in ALC923, 2022400748 moved to waiting list.
+2022200349 added to waiting list of ALC923.
+2019400822 added to waiting list of ALC923.
+2024700888 is on the waiting list of ARC971.
+2018300267 enrolled in ARC971, 2020100141 moved to waiting list.
+2024100939 enrolled in AST432.
+2019400793 enrolled in ALC990, 2023800866 moved to waiting list.
+2019400822 enrolled in AST495.
+2023800592 added to waiting list of ARC971.
+2021500414 enrolled in ALC701.
+2023200046 added to waiting list of ARC770.
+ERROR
+2023400072 added to waiting list of AST264.
+2021700394 enrolled in ARC820, 2021500740 moved to waiting list.
+2021500566 added to waiting list of ARC971.
+2019300984 is enrolled in ALC701.
+2023700007 enrolled in ALC680.
+Schedule of 2023300059 (Can Tas):
+- AST264 (Mon 09:00-09:50, AND): WAITING
+- AST428 (Tue 13:00-14:50, NH): WAITING
+2021700009 added to waiting list of ALC923.
+2023800592 added to waiting list of AST264.
+2018200171 enrolled in ALC601, 2025200697 moved to waiting list.
+2021500414 added to waiting list of ALC210.
+2023400198 added to waiting list of AST264.
+2023800866 enrolled in AST432.
+2099190921 has no application for ALC973.
+Student Ece Kara (2023400577) added.
+2022300460 added to waiting list of ARC971.
+Roster for ALC701 (2/5):
+Enrolled: 2019300984 (650), 2021500414 (325)
+Waiting: none
+2021300814 enrolled in AST432.
+2018300267 enrolled in AST187.
+Student 2022200648 already exists.
+2018200171 added to waiting list of ARC971.
+2019800934 enrolled in ALC380.
+2019700511 enrolled in ARC820, 2021700394 moved to waiting list.
+Student Zeynep_Su Kurtulus (2024500745) added.
+2019800934 added to waiting list of ALC923.
+2022800559 added to waiting list of ARC971.
+2024700014 added to waiting list of ALC210.
+Schedule of 2018500031 (Tarik Coskun):
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ALC973 (Wed 13:00-13:50, AB): WAITING
+2024400170 added to waiting list of ALC973.
+2023400577 added to waiting list of ARC971.
+2020200058 enrolled in AST432, 2023800866 moved to waiting list.
+2019400793 added to waiting list of ARC971.
+2025200697 added to waiting list of ARC820.
+2022400748 enrolled in ALC210, 2020700257 moved to waiting list.
+2018200171 added to waiting list of ALC923.
+2024700888 enrolled in AST432, 2021300814 moved to waiting list.
+2023400198 enrolled in ALC601, 2019700511 moved to waiting list.
+2024500745 added to waiting list of AST549.
+Roster for ARC701 (1/4):
+Enrolled: 2023700007 (1225)
+Waiting: none
+2018300267 enrolled in AST966, 2020700257 moved to waiting list.
+2023400414 added to waiting list of ARC971.
+2021500740 added to waiting list of ARC971.
+2021500414 added to waiting list of AST966.
+Student Levent Sahin (2019300044) added.
+2019200620 enrolled in AST187, 2021300814 moved to waiting list.
+Roster for ARC971 (5/5):
+Enrolled: 2021200630 (1252), 2018300267 (1150), 2020700257 (1125), 2020700881 (1008), 2021400042 (1008)
+Waiting: 2020100141 (1000), 2022100363 (976), 2019300984 (975), 2020200058 (975), 2022800559 (912), 2024700888 (816), 2018200171 (803), 2025100330 (750), 2020300149 (740), 2023400414 (725), 2019800934 (724), 2025500950 (675), 2023400577 (675), 2019400793 (675), 2019400822 (650), 2021700394 (601), 2021700009 (575), 2021500566 (570), 2022700760 (550), 2023800592 (550), 2021500740 (525), 2023400198 (516), 2022300460 (450), 2024700014 (400)
+2019400793 added to waiting list of ARC820.
+2021500740 added to waiting list of ALC990.
+2021700009 enrolled in AST495.
+2019700511 added to waiting list of ALC973.
+2025500267 enrolled in ALC380.
+2020100141 enrolled in ALC701.
+2021700372 added to waiting list of ARC971.
+2024400170 added to waiting list of ARC971.
+2018200171 enrolled in ALC990, 2019400793 moved to waiting list.
+2024700888 added to waiting list of AST966.
+2024800690 enrolled in ALC680.
+Schedule of 2023800592 (Berk Yavuz):
+- AST264 (Mon 09:00-09:50, AND): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): ENROLLED
+- ALC973 (Wed 13:00-13:50, AB): ENROLLED
+ERROR
+Schedule of 2024500745 (Zeynep_Su Kurtulus):
+- AST549 (Wed 13:00-14:00, AND): WAITING
+2019300984 added to waiting list of ALC210.
+2019400793 is on the waiting list of ARC971.
+Roster for ALC923 (1/1):
+Enrolled: 2022100363 (1301)
+Waiting: 2022400748 (1150), 2018200171 (1128), 2022100772 (1025), 2023700007 (900), 2018500031 (872), 2018700063 (775), 2019700511 (750), 2022200349 (748), 2019800934 (724), 2019400822 (650), 2021700009 (575)
+2020700881 added to waiting list of ALC601.
+2019300044 added to waiting list of ARC820.
+2024800690 added to waiting list of ALC923.
+Schedule of 2021700372 (Esra Arslan):
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- AST549 (Wed 13:00-14:00, AND): WAITING
+2021700394 added to waiting list of ALC990.
+Roster for ALC701 (3/5):
+Enrolled: 2020100141 (1000), 2019300984 (650), 2021500414 (325)
+Waiting: none
+2025200697 enrolled in ALC380, 2024400170 moved to waiting list.
+2021200630 has no application for ALC279.
+2023200046 enrolled in ALC380, 2022700760 moved to waiting list.
+2019300044 added to waiting list of AST264.
+2025200697 is enrolled in ALC380.
+2019300984 added to waiting list of ALC923.
+Roster for AST264 (2/2):
+Enrolled: 2020100141 (1325), 2024700888 (816)
+Waiting: 2023300059 (790), 2022300460 (775), 2023400072 (775), 2019300044 (700), 2021700394 (601), 2023800592 (550), 2023400198 (516), 2023400414 (400)
+2018500031 enrolled in AST966, 2018300267 moved to waiting list.
+2021200630 added to waiting list of AST549.
+Student Tolga Demir (2020200934) added.
+Roster for ARC770 (2/2):
+Enrolled: 2024800690 (1175), 2020700257 (1125)
+Waiting: 2020200058 (975), 2023200046 (750)
+2022200648 added to waiting list of ALC210.
+2022300460 is on the waiting list of AST264.
+2023200046 enrolled in ALC601, 2024400883 moved to waiting list.
+2020200058 added to waiting list of ALC923.
+ERROR
+2099038959 has no application for AST966.
+2022800559 enrolled in AST432, 2020200058 moved to waiting list.
+2024500745 enrolled in AST432, 2024100939 moved to waiting list.
+2023200046 enrolled in ALC680, 2024100939 moved to waiting list.
+2025500950 added to waiting list of ALC601.
+2023400577 added to waiting list of ALC601.
+2023300059 enrolled in ARC971, 2021400042 moved to waiting list.
+2021500566 added to waiting list of ALC923.
+2022400748 added to waiting list of ARC971.
+2018500031 added to waiting list of ARC971.
+2019300044 added to waiting list of AST549.
+2019400822 added to waiting list of ALC973.
+2024100939 added to waiting list of AST966.
+ERROR
+2024700014 added to waiting list of ALC990.
+2024100939 added to waiting list of AST549.
+2025200697 added to waiting list of ARC971.
+2023700007 enrolled in AST495, 2024700014 moved to waiting list.
+2019400822 is on the waiting list of ARC971.
+2023300059 added to waiting list of ALC923.
+2022800014 added to waiting list of ARC971.
+2025100330 added to waiting list of ALC210.
+Roster for ARC971 (5/5):
+Enrolled: 2021200630 (1252), 2018300267 (1150), 2020700257 (1125), 2023300059 (1115), 2020700881 (1008)
+Waiting: 2021400042 (1008), 2020100141 (1000), 2022100363 (976), 2019300984 (975), 2020200058 (975), 2022800559 (912), 2018500031 (872), 2022400748 (825), 2024700888 (816), 2018200171 (803), 2024400170 (775), 2025100330 (750), 2020300149 (740), 2023400414 (725), 2019800934 (724), 2025500950 (675), 2023400577 (675), 2019400793 (675), 2019400822 (650), 2021700394 (601), 2025200697 (588), 2021700009 (575), 2021500566 (570), 2022700760 (550), 2023800592 (550), 2021500740 (525), 2023400198 (516), 2022800014 (500), 2022300460 (450), 2021700372 (425), 2024700014 (400)
+ERROR
+2022100772 enrolled in ARC971, 2020700881 moved to waiting list.
+2024400170 added to waiting list of AST264.
+Schedule of 2023200046 (Zeynep Erdem):
+- ALC680 (Tue 08:30-09:50, AND): ENROLLED
+- ALC990 (Tue 12:00-13:00, ETA): ENROLLED
+- ARC770 (Tue 13:30-15:00, ETA): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): ENROLLED
+- ALC380 (Wed 09:30-10:20, ETILER): ENROLLED
+- ALC973 (Wed 13:00-13:50, AB): ENROLLED
+2023200046 added to waiting list of ALC923.
+Roster for AST549 (1/1):
+Enrolled: 2019200620 (993)
+Waiting: 2021200630 (927), 2023700007 (900), 2024800690 (850), 2018200171 (803), 2020700257 (800), 2024500745 (781), 2024100939 (775), 2021700372 (750), 2019300044 (700), 2020700881 (683)
+2019200620 added to waiting list of ALC601.
+2021100740 enrolled in ARC820, 2019700511 moved to waiting list.
+2018700063 added to waiting list of AST264.
+2021200630 enrolled in ALC210, 2024400883 moved to waiting list.
+2025500267 enrolled in ALC680, 2019200620 moved to waiting list.
+2022800559 enrolled in ALC973, 2023800592 moved to waiting list.
+2022200349 has no application for ALC601.
+2020200058 is on the waiting list of ARC971.
+2020100141 enrolled in ALC601, 2023400198 moved to waiting list.
+2018500031 enrolled in ALC210, 2024300834 moved to waiting list.
+2019300984 added to waiting list of ALC601.
+2023400072 added to waiting list of ARC971.
+2022200648 added to waiting list of ARC971.
+Student Ozan Ucar (2023800535) added.
+2018700063 added to waiting list of AST966.
+2024500745 is enrolled in AST432.
+2023400577 added to waiting list of ARC820.
+2021700009 is enrolled in AST495.
+2023800592 added to waiting list of ALC990.
+2021100740 added to waiting list of ALC601.
+2018300267 added to waiting list of ALC601.
+Roster for ARC770 (2/2):
+Enrolled: 2024800690 (1175), 2020700257 (1125)
+Waiting: 2020200058 (975), 2023200046 (750)
+2025500950 added to waiting list of ALC973.
+2024100939 is on the waiting list of ALC680.
+2019400793 added to waiting list of ALC923.
+2021400042 enrolled in AST432, 2024500745 moved to waiting list.
+2022800559 added to waiting list of ALC990.
+2023300059 added to waiting list of AST432.
+2023300059 added to waiting list of AST966.
+2023800592 added to waiting list of ALC923.
+2022800014 added to waiting list of AST432.
+2024500745 added to waiting list of ALC923.
+Schedule of 2021200630 (Mustafa Celik):
+- ALC210 (Mon 09:30-10:30, LIBRARY): ENROLLED
+- ARC971 (Tue 09:00-09:50, KARE): ENROLLED
+- AST549 (Wed 13:00-14:00, AND): WAITING
+2019300984 added to waiting list of ALC990.
+Course AST428 already exists.
+2024400170 added to waiting list of ALC923.
+2021500566 added to waiting list of AST549.
+2022100772 enrolled in ALC380, 2025200697 moved to waiting list.
+2022200349 enrolled in ARC701.
+2019700511 enrolled in AST264, 2024700888 moved to waiting list.
+2025500950 added to waiting list of ALC923.
+Roster for AST549 (1/1):
+Enrolled: 2019200620 (993)
+Waiting: 2021200630 (927), 2023700007 (900), 2021500566 (895), 2024800690 (850), 2018200171 (803), 2020700257 (800), 2024500745 (781), 2024100939 (775), 2021700372 (750), 2019300044 (700), 2020700881 (683)
+Student Zeynep_Su Duman (2019500711) added.
+2023800535 added to waiting list of AST187.
+2023400072 added to waiting list of AST428.
+2019500711 added to waiting list of ARC971.
+2020700257 added to waiting list of AST187.
+2023200046 added to waiting list of AST187.
+Roster for ALC973 (2/2):
+Enrolled: 2023200046 (1075), 2022800559 (912)
+Waiting: 2023800592 (875), 2018500031 (872), 2023400198 (841), 2018700063 (775), 2019700511 (750), 2022200349 (748), 2024700014 (725), 2025500950 (675), 2020200058 (650), 2019400822 (650), 2024400170 (450)
+Schedule of 2024400170 (Melis Gul):
+- AST264 (Mon 09:00-09:50, AND): WAITING
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- ALC990 (Tue 12:00-13:00, ETA): WAITING
+- ARC820 (Tue 13:30-14:20, AND): ENROLLED
+- ALC380 (Wed 09:30-10:20, ETILER): WAITING
+- ALC973 (Wed 13:00-13:50, AB): WAITING
+Roster for AST549 (1/1):
+Enrolled: 2019200620 (993)
+Waiting: 2021200630 (927), 2023700007 (900), 2021500566 (895), 2024800690 (850), 2018200171 (803), 2020700257 (800), 2024500745 (781), 2024100939 (775), 2021700372 (750), 2019300044 (700), 2020700881 (683)
+Student Nazli Sonmez (2024200874) added.
+2023400414 added to waiting list of AST495.
+2022200648 added to waiting list of ALC990.
+2023800535 added to waiting list of ARC971.
+2022700760 added to waiting list of ALC210.
+2023400072 added to waiting list of ALC601.
+2021400042 added to waiting list of AST264.
+2023800535 added to waiting list of AST428.
+2022800014 added to waiting list of ALC923.
+2024100939 added to waiting list of ALC210.
+Roster for ARC971 (5/5):
+Enrolled: 2022100772 (1350), 2021200630 (1252), 2018300267 (1150), 2020700257 (1125), 2023300059 (1115)
+Waiting: 2020700881 (1008), 2021400042 (1008), 2020100141 (1000), 2022100363 (976), 2019300984 (975), 2020200058 (975), 2022800559 (912), 2018500031 (872), 2022400748 (825), 2024700888 (816), 2018200171 (803), 2024400170 (775), 2025100330 (750), 2019500711 (750), 2020300149 (740), 2023400414 (725), 2019800934 (724), 2023800535 (700), 2025500950 (675), 2023400577 (675), 2019400793 (675), 2019400822 (650), 2021700394 (601), 2025200697 (588), 2021700009 (575), 2021500566 (570), 2022700760 (550), 2023800592 (550), 2021500740 (525), 2023400198 (516), 2022800014 (500), 2022300460 (450), 2023400072 (450), 2021700372 (425), 2022200648 (425), 2024700014 (400)
+2020300149 added to waiting list of ALC923.
+2018700063 added to waiting list of ALC990.
+2021400042 is on the waiting list of AST264.
+2019700511 enrolled in AST966, 2022400748 moved to waiting list.
+2019700511 added to waiting list of ARC971.
+2022100772 added to waiting list of ALC990.
+ERROR
+2021300814 added to waiting list of ALC990.
+2024500745 enrolled in ARC701.
+2024300834 enrolled in ARC820, 2024400170 moved to waiting list.
+Roster for ALC601 (4/4):
+Enrolled: 2018200171 (1128), 2023200046 (1075), 2020100141 (1000), 2023800592 (875)
+Waiting: 2023400198 (841), 2018300267 (825), 2024400883 (800), 2019700511 (750), 2020700881 (683), 2025500950 (675), 2023400577 (675), 2019200620 (668), 2021100740 (657), 2019300984 (650), 2025200697 (588), 2022300460 (450), 2023400072 (450)
+Schedule of 2023400198 (Ahmet_Emir Tas):
+- AST264 (Mon 09:00-09:50, AND): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): WAITING
+- ALC973 (Wed 13:00-13:50, AB): WAITING
+2021700372 is on the waiting list of ARC971.
+2023800866 enrolled in ALC279.
+2025500950 enrolled in AST432, 2024700888 moved to waiting list.
+2020300149 added to waiting list of ALC601.
+2019800934 added to waiting list of ARC820.
+2022100363 enrolled in ALC601, 2023800592 moved to waiting list.
+2022800559 enrolled in AST428, 2022700760 moved to waiting list.
+Roster for ALC680 (5/5):
+Enrolled: 2023200046 (1075), 2023700007 (900), 2024800690 (850), 2024300834 (840), 2025500267 (709)
+Waiting: 2019200620 (668), 2024100939 (450)
+2021100740 added to waiting list of ARC971.
+2022200648 added to waiting list of AST549.
+2021700372 added to waiting list of AST264.
+2024100939 added to waiting list of ARC820.
+2021300814 added to waiting list of ALC680.
+2023700007 added to waiting list of ALC601.
+2021300814 added to waiting list of AST264.
+2022300460 added to waiting list of ALC923.
+ERROR
+2022700760 enrolled in AST966, 2021500740 moved to waiting list.
+2023400414 added to waiting list of ALC923.
+2025200697 added to waiting list of ALC923.
+2019400822 added to waiting list of ALC601.
+2022100772 added to waiting list of AST264.
+2024500745 added to waiting list of ARC971.
+2018700063 enrolled in ARC820, 2021100740 moved to waiting list.
+2021100740 added to waiting list of ALC210.
+2022800014 is on the waiting list of ARC971.
+ERROR
+2023400577 added to waiting list of ALC210.
+2024200874 added to waiting list of ARC971.
+2021100740 enrolled in ALC701.
+Schedule of 2024400170 (Melis Gul):
+- AST264 (Mon 09:00-09:50, AND): WAITING
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- ALC990 (Tue 12:00-13:00, ETA): WAITING
+- ARC820 (Tue 13:30-14:20, AND): WAITING
+- ALC380 (Wed 09:30-10:20, ETILER): WAITING
+- ALC973 (Wed 13:00-13:50, AB): WAITING
+ERROR
+2025100330 added to waiting list of ALC279.
+2018300267 is enrolled in ARC971.
+2025200697 enrolled in AST966, 2022700760 moved to waiting list.
+2020300149 added to waiting list of ARC820.
+2018700063 added to waiting list of AST187.
+2021500740 added to waiting list of ALC923.
+2023400414 added to waiting list of AST549.
+2019800934 added to waiting list of AST264.
+2021300814 added to waiting list of ALC923.
+2023700007 added to waiting list of ALC990.
+2019300044 added to waiting list of ARC971.
+2023800866 enrolled in ALC210, 2024800690 moved to waiting list.
+Roster for ALC380 (5/5):
+Enrolled: 2023200046 (1075), 2022100772 (1025), 2020100141 (1000), 2019800934 (724), 2025500267 (709)
+Waiting: 2025200697 (588), 2022700760 (550), 2024400170 (450)
+2018300267 enrolled in ARC820, 2018700063 moved to waiting list.
+2025500267 enrolled in ALC701.
+2021300814 added to waiting list of ARC820.
+2018700063 added to waiting list of ARC971.
+Roster for AST549 (1/1):
+Enrolled: 2019200620 (993)
+Waiting: 2021200630 (927), 2023700007 (900), 2021500566 (895), 2024800690 (850), 2018200171 (803), 2020700257 (800), 2024500745 (781), 2024100939 (775), 2021700372 (750), 2022200648 (750), 2019300044 (700), 2020700881 (683), 2023400414 (400)
+Roster for ALC380 (5/5):
+Enrolled: 2023200046 (1075), 2022100772 (1025), 2020100141 (1000), 2019800934 (724), 2025500267 (709)
+Waiting: 2025200697 (588), 2022700760 (550), 2024400170 (450)
+2019300044 added to waiting list of ALC923.
+2019300044 added to waiting list of ALC601.
+2018500031 added to waiting list of ALC990.
+2023400577 is on the waiting list of ARC820.
+2025200697 added to waiting list of ALC990.
+2024400883 added to waiting list of ALC990.
+Roster for AST428 (4/4):
+Enrolled: 2022800559 (1237), 2022100772 (1025), 2021400042 (1008), 2021500566 (895)
+Waiting: 2022700760 (875), 2018200171 (803), 2023300059 (790), 2023400072 (775), 2023800535 (700), 2023800866 (550)
+2020200934 added to waiting list of ALC380.
+2024200874 added to waiting list of AST495.
+ERROR
+2021500740 enrolled in AST187, 2018300267 moved to waiting list.
+2024500745 added to waiting list of AST966.
+2023800535 added to waiting list of AST264.
+2018300267 added to waiting list of AST549.
+2018500031 is on the waiting list of ALC973.
+2020200934 added to waiting list of ALC923.
+2019800934 added to waiting list of ALC601.
+2023700007 enrolled in ALC380, 2025500267 moved to waiting list.
+ERROR
+2020200058 added to waiting list of AST966.
+2022100363 added to waiting list of ARC820.
+2021100740 added to waiting list of ALC380.
+2021700009 added to waiting list of AST549.
+2023400198 added to waiting list of ALC990.
+2019400793 enrolled in ALC973, 2022800559 moved to waiting list.
+2023800866 added to waiting list of AST187.
+2025500267 added to waiting list of AST495.
+ERROR
+2024700014 added to waiting list of AST966.
+2024700888 enrolled in ALC701, 2021500414 moved to waiting list.
+2023800535 added to waiting list of AST432.
+2022400748 enrolled in ALC380, 2019800934 moved to waiting list.
+2022800014 added to waiting list of ALC601.
+Roster for ARC971 (5/5):
+Enrolled: 2022100772 (1350), 2021200630 (1252), 2018300267 (1150), 2020700257 (1125), 2023300059 (1115)
+Waiting: 2018700063 (1100), 2020700881 (1008), 2021400042 (1008), 2020100141 (1000), 2021100740 (982), 2022100363 (976), 2019300984 (975), 2020200058 (975), 2022800559 (912), 2018500031 (872), 2024200874 (854), 2022400748 (825), 2024700888 (816), 2018200171 (803), 2024500745 (781), 2024400170 (775), 2025100330 (750), 2019500711 (750), 2019700511 (750), 2020300149 (740), 2023400414 (725), 2019800934 (724), 2023800535 (700), 2025500950 (675), 2023400577 (675), 2019400793 (675), 2019400822 (650), 2021700394 (601), 2025200697 (588), 2021700009 (575), 2021500566 (570), 2022700760 (550), 2023800592 (550), 2021500740 (525), 2023400198 (516), 2022800014 (500), 2022300460 (450), 2023400072 (450), 2021700372 (425), 2022200648 (425), 2024700014 (400), 2019300044 (375)
+2020700257 added to waiting list of ALC601.
+2022800559 is on the waiting list of ARC971.
+2019400822 added to waiting list of AST264.
+Roster for ALC923 (1/1):
+Enrolled: 2022100363 (1301)
+Waiting: 2022400748 (1150), 2018200171 (1128), 2024500745 (1106), 2023200046 (1075), 2022100772 (1025), 2019400793 (1000), 2023700007 (900), 2023800592 (875), 2018500031 (872), 2024800690 (850), 2022800014 (825), 2023300059 (790), 2018700063 (775), 2019700511 (750), 2022200349 (748), 2020300149 (740), 2019800934 (724), 2025500950 (675), 2019400822 (650), 2019300984 (650), 2020200058 (650), 2025200697 (588), 2021700009 (575), 2021300814 (575), 2021500566 (570), 2021500740 (525), 2024400170 (450), 2022300460 (450), 2023400414 (400), 2019300044 (375), 2020200934 (362)
+2020200934 added to waiting list of AST264.
+2019400793 added to waiting list of AST264.
+2023300059 added to waiting list of ALC990.
+2021700009 added to waiting list of ALC990.
+2020100141 added to waiting list of ARC820.
+2022200349 is enrolled in ARC701.
+2018300267 added to waiting list of ALC923.
+2021500414 added to waiting list of ALC990.
+Schedule of 2023400577 (Ece Kara):
+- ALC210 (Mon 09:30-10:30, LIBRARY): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- ARC820 (Tue 13:30-14:20, AND): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): WAITING
+2022800559 enrolled in ALC210, 2018500031 moved to waiting list.
+Roster for ALC701 (5/5):
+Enrolled: 2024700888 (1141), 2020100141 (1000), 2025500267 (709), 2021100740 (657), 2019300984 (650)
+Waiting: 2021500414 (325)
+2018200171 enrolled in ALC210, 2023800866 moved to waiting list.
+2021100740 is on the waiting list of ARC971.
+2022200349 added to waiting list of ARC820.
+2022300460 added to waiting list of AST966.
+2023400198 added to waiting list of ALC923.
+2024400883 added to waiting list of ALC279.
+2025100330 added to waiting list of ALC990.
+2022800014 added to waiting list of AST966.
+Roster for ALC923 (1/1):
+Enrolled: 2022100363 (1301)
+Waiting: 2022400748 (1150), 2018200171 (1128), 2024500745 (1106), 2023200046 (1075), 2022100772 (1025), 2019400793 (1000), 2023700007 (900), 2023800592 (875), 2018500031 (872), 2024800690 (850), 2023400198 (841), 2022800014 (825), 2018300267 (825), 2023300059 (790), 2018700063 (775), 2019700511 (750), 2022200349 (748), 2020300149 (740), 2019800934 (724), 2025500950 (675), 2019400822 (650), 2019300984 (650), 2020200058 (650), 2025200697 (588), 2021700009 (575), 2021300814 (575), 2021500566 (570), 2021500740 (525), 2024400170 (450), 2022300460 (450), 2023400414 (400), 2019300044 (375), 2020200934 (362)
+2019300984 added to waiting list of AST495.
+2023800592 added to waiting list of ARC770.
+2019500711 added to waiting list of ARC820.
+2019400822 added to waiting list of ALC380.
+Schedule of 2025100330 (Huseyin Uysal):
+- ALC210 (Mon 09:30-10:30, LIBRARY): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- ALC990 (Tue 12:00-13:00, ETA): WAITING
+- ALC279 (Wed 12:30-13:20, LIBRARY): WAITING
+2025100330 added to waiting list of ARC820.
+2019400822 enrolled in AST966, 2023700007 moved to waiting list.
+Roster for AST549 (1/1):
+Enrolled: 2019200620 (993)
+Waiting: 2021200630 (927), 2023700007 (900), 2021700009 (900), 2021500566 (895), 2024800690 (850), 2018300267 (825), 2018200171 (803), 2020700257 (800), 2024500745 (781), 2024100939 (775), 2021700372 (750), 2022200648 (750), 2019300044 (700), 2020700881 (683), 2023400414 (400)
+ERROR
+Schedule of 2024100939 (Ozan Aydin):
+- ALC210 (Mon 09:30-10:30, LIBRARY): WAITING
+- ALC680 (Tue 08:30-09:50, AND): WAITING
+- AST966 (Tue 11:00-11:50, AND): WAITING
+- ARC820 (Tue 13:30-14:20, AND): WAITING
+- AST432 (Wed 09:00-09:50, ETILER): WAITING
+- AST549 (Wed 13:00-14:00, AND): WAITING
+2022300460 added to waiting list of ALC990.
+2021200630 enrolled in AST495, 2023700007 moved to waiting list.
+2023800866 is on the waiting list of ALC990.
+Roster for AST966 (5/5):
+Enrolled: 2018500031 (1197), 2019700511 (1075), 2022100772 (1025), 2019400822 (975), 2025200697 (913)
+Waiting: 2023700007 (900), 2022700760 (875), 2021500740 (850), 2022400748 (825), 2018300267 (825), 2024700888 (816), 2020700257 (800), 2023300059 (790), 2024500745 (781), 2024100939 (775), 2018700063 (775), 2022300460 (775), 2019400793 (675), 2021500414 (650), 2020200058 (650), 2022800014 (500), 2022200349 (423), 2024700014 (400)
+2020200934 added to waiting list of ALC973.
+2024700014 added to waiting list of ALC601.
+2019200620 enrolled in AST428, 2021500566 moved to waiting list.
+2023800866 added to waiting list of ALC923.
+2018500031 enrolled in AST187, 2021500740 moved to waiting list.
+2021500740 added to waiting list of ALC701.
+2018200171 added to waiting list of AST966.
+2021200630 added to waiting list of ALC923.
+2022400748 enrolled in ALC701, 2019300984 moved to waiting list.
+ERROR
+2021700009 is on the waiting list of ARC971.
+2020300149 added to waiting list of AST264.
+2023400577 has no application for ALC923.
+2019300044 added to waiting list of AST966.
+2022100363 enrolled in ALC990, 2023200046 moved to waiting list.
+2024700888 added to waiting list of ALC923.
+2023800535 added to waiting list of ALC990.
+2019200620 added to waiting list of ALC923.
+2022200349 added to waiting list of ALC601.
+2021500414 added to waiting list of ARC820.
+2021700394 added to waiting list of AST432.
+Student 2021200630 already exists.
+2022400748 added to waiting list of ARC820.
+2021200630 added to waiting list of ALC601.
+2025200697 added to waiting list of AST549.
+2024700888 added to waiting list of AST428.
+2024500745 is on the waiting list of AST432.
+2021700372 added to waiting list of ALC923.
+Schedule of 2021500566 (Yagmur Cetin):
+- ALC210 (Mon 09:30-10:30, LIBRARY): WAITING
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- ALC990 (Tue 12:00-13:00, ETA): WAITING
+- AST428 (Tue 13:00-14:50, NH): WAITING
+- AST549 (Wed 13:00-14:00, AND): WAITING
+2019400822 enrolled in AST187, 2024800690 moved to waiting list.
+2018300267 added to waiting list of AST432.
+2024400883 added to waiting list of ARC971.
+2021200630 added to waiting list of ALC990.
+2022200349 added to waiting list of ALC990.
+2021500740 added to waiting list of ALC210.
+Schedule of 2025200697 (Cem Keskin):
+- ALC210 (Mon 09:30-10:30, LIBRARY): WAITING
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- AST966 (Tue 11:00-11:50, AND): ENROLLED
+- ALC990 (Tue 12:00-13:00, ETA): WAITING
+- ARC820 (Tue 13:30-14:20, AND): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): WAITING
+- ALC380 (Wed 09:30-10:20, ETILER): WAITING
+- AST549 (Wed 13:00-14:00, AND): WAITING
+2022100363 enrolled in ALC701, 2021100740 moved to waiting list.
+2021700394 added to waiting list of ALC923.
+2023400198 added to waiting list of ARC820.
+2020700881 is on the waiting list of ARC971.
+Course ALC973 already exists.
+2019400793 enrolled in ALC380, 2023700007 moved to waiting list.
+2020700257 has no application for ALC923.
+Schedule of 2019300984 (Sinan Toprak):
+- ALC210 (Mon 09:30-10:30, LIBRARY): WAITING
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- ALC990 (Tue 12:00-13:00, ETA): WAITING
+- AST495 (Tue 13:00-15:00, AND): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): WAITING
+- ALC701 (Wed 13:00-13:50, ETA): WAITING
+2021500740 added to waiting list of ALC601.
+2022800014 added to waiting list of ALC973.
+2020200934 added to waiting list of ARC971.
+2024200874 added to waiting list of AST549.
+2022700760 added to waiting list of ALC923.
+2020100141 enrolled in AST966, 2025200697 moved to waiting list.
+2023400577 added to waiting list of ALC923.
+2023400072 added to waiting list of ALC923.
+2022300460 has no application for AST549.
+2024300834 added to waiting list of AST966.
+Roster for ALC279 (2/2):
+Enrolled: 2023800866 (875), 2024300834 (840)
+Waiting: 2024400883 (800), 2025100330 (750)
+2020100141 added to waiting list of ALC923.
+2025500267 added to waiting list of ALC923.
+Schedule of 2023200046 (Zeynep Erdem):
+- AST187 (Mon 11:00-12:00, ETILER): WAITING
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ALC680 (Tue 08:30-09:50, AND): ENROLLED
+- ALC990 (Tue 12:00-13:00, ETA): WAITING
+- ARC770 (Tue 13:30-15:00, ETA): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): ENROLLED
+- ALC380 (Wed 09:30-10:20, ETILER): ENROLLED
+- ALC973 (Wed 13:00-13:50, AB): ENROLLED
+Roster for ARC701 (3/4):
+Enrolled: 2023700007 (1225), 2024500745 (781), 2022200349 (423)
+Waiting: none
+2021700394 is on the waiting list of AST264.
+Schedule of 2025200697 (Cem Keskin):
+- ALC210 (Mon 09:30-10:30, LIBRARY): WAITING
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- AST966 (Tue 11:00-11:50, AND): WAITING
+- ALC990 (Tue 12:00-13:00, ETA): WAITING
+- ARC820 (Tue 13:30-14:20, AND): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): WAITING
+- ALC380 (Wed 09:30-10:20, ETILER): WAITING
+- AST549 (Wed 13:00-14:00, AND): WAITING
+2018200171 added to waiting list of AST432.
+2022800014 added to waiting list of ARC770.
+2019300044 added to waiting list of ALC380.
+2021400042 enrolled in ALC601, 2020100141 moved to waiting list.
+2022100363 enrolled in ALC380, 2019400793 moved to waiting list.
+2020700257 added to waiting list of ALC923.
+2021500740 added to waiting list of ALC380.
+2021700394 enrolled in ALC279, 2024300834 moved to waiting list.
+2022300460 added to waiting list of ALC701.
+2020100141 enrolled in AST187, 2019400822 moved to waiting list.
+2023400414 added to waiting list of AST187.
+Roster for ALC701 (5/5):
+Enrolled: 2022100363 (1301), 2022400748 (1150), 2024700888 (1141), 2020100141 (1000), 2025500267 (709)
+Waiting: 2021100740 (657), 2019300984 (650), 2021500740 (525), 2022300460 (450), 2021500414 (325)
+2021400042 enrolled in ALC923, 2022100363 moved to waiting list.
+2020200058 added to waiting list of ALC990.
+2024400170 added to waiting list of ALC601.
+2023400198 added to waiting list of ALC380.
+2019500711 added to waiting list of ALC701.
+Roster for ARC971 (5/5):
+Enrolled: 2022100772 (1350), 2021200630 (1252), 2018300267 (1150), 2020700257 (1125), 2023300059 (1115)
+Waiting: 2018700063 (1100), 2020700881 (1008), 2021400042 (1008), 2020100141 (1000), 2021100740 (982), 2022100363 (976), 2019300984 (975), 2020200058 (975), 2022800559 (912), 2018500031 (872), 2024200874 (854), 2022400748 (825), 2024700888 (816), 2018200171 (803), 2024500745 (781), 2024400170 (775), 2025100330 (750), 2019500711 (750), 2019700511 (750), 2020300149 (740), 2023400414 (725), 2019800934 (724), 2023800535 (700), 2020200934 (687), 2025500950 (675), 2023400577 (675), 2019400793 (675), 2019400822 (650), 2021700394 (601), 2025200697 (588), 2021700009 (575), 2021500566 (570), 2022700760 (550), 2023800592 (550), 2021500740 (525), 2023400198 (516), 2022800014 (500), 2024400883 (475), 2022300460 (450), 2023400072 (450), 2021700372 (425), 2022200648 (425), 2024700014 (400), 2019300044 (375)
+2021500414 added to waiting list of ARC971.
+Roster for AST428 (4/4):
+Enrolled: 2022800559 (1237), 2022100772 (1025), 2021400042 (1008), 2019200620 (993)
+Waiting: 2021500566 (895), 2022700760 (875), 2024700888 (816), 2018200171 (803), 2023300059 (790), 2023400072 (775), 2023800535 (700), 2023800866 (550)
+2022200349 added to waiting list of ARC971.
+2022200648 added to waiting list of AST966.
+ERROR
+2024200874 enrolled in ALC601, 2023200046 moved to waiting list.
+2021400042 enrolled in ALC973, 2019400793 moved to waiting list.
+2022100772 is enrolled in ALC380.
+2019700511 added to waiting list of ALC990.
+2023400577 enrolled in AST549, 2019200620 moved to waiting list.
+2020700257 added to waiting list of ALC380.
+2024100939 added to waiting list of AST187.
+2024200874 added to waiting list of ALC923.
+Schedule of 2024500745 (Zeynep_Su Kurtulus):
+- ARC701 (Mon 09:00-11:00, KARE): ENROLLED
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- AST966 (Tue 11:00-11:50, AND): WAITING
+- AST432 (Wed 09:00-09:50, ETILER): WAITING
+- AST549 (Wed 13:00-14:00, AND): WAITING
+2024800690 added to waiting list of AST432.
+2023400577 added to waiting list of ALC990.
+2020200934 added to waiting list of ARC820.
+2022400748 enrolled in ALC601, 2018200171 moved to waiting list.
+2024700888 enrolled in ALC990, 2018200171 moved to waiting list.
+2020700257 added to waiting list of ALC990.
+2020300149 added to waiting list of ALC990.
+2024100939 added to waiting list of ALC601.
+2021700009 added to waiting list of ALC210.
+2020300149 enrolled in AST549, 2023400577 moved to waiting list.
+2019500711 added to waiting list of AST264.
+2021700372 added to waiting list of AST495.
+2023200046 enrolled in ALC210, 2022800559 moved to waiting list.
+2023800866 added to waiting list of ARC971.
+Roster for ALC601 (4/4):
+Enrolled: 2021400042 (1333), 2022100363 (1301), 2024200874 (1179), 2022400748 (1150)
+Waiting: 2018200171 (1128), 2023200046 (1075), 2020100141 (1000), 2021200630 (927), 2023700007 (900), 2023800592 (875), 2023400198 (841), 2018300267 (825), 2022800014 (825), 2024400883 (800), 2020700257 (800), 2019700511 (750), 2022200349 (748), 2020300149 (740), 2024700014 (725), 2019800934 (724), 2020700881 (683), 2025500950 (675), 2023400577 (675), 2019200620 (668), 2021100740 (657), 2019300984 (650), 2019400822 (650), 2025200697 (588), 2021500740 (525), 2022300460 (450), 2023400072 (450), 2024400170 (450), 2024100939 (450), 2019300044 (375)
+ERROR
+2025100330 enrolled in AST187, 2019200620 moved to waiting list.
+2023400072 added to waiting list of ALC990.
+2020200058 added to waiting list of AST187.
+2021300814 added to waiting list of ALC601.
+2024400883 added to waiting list of ARC820.
+2021500566 added to waiting list of ALC380.
+Schedule of 2022800014 (Ilker Yavuz):
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- AST966 (Tue 11:00-11:50, AND): WAITING
+- ARC770 (Tue 13:30-15:00, ETA): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): WAITING
+- AST432 (Wed 09:00-09:50, ETILER): WAITING
+- ALC973 (Wed 13:00-13:50, AB): WAITING
+2022200648 added to waiting list of ALC923.
+2022100772 added to waiting list of AST187.
+2018500031 added to waiting list of ALC601.
+2024100939 added to waiting list of ALC990.
+2022800014 added to waiting list of ALC990.
+2023300059 added to waiting list of AST187.
+2018300267 added to waiting list of AST264.
+2023400198 added to waiting list of AST187.
+Roster for AST432 (3/3):
+Enrolled: 2022800559 (1237), 2021400042 (1008), 2025500950 (1000)
+Waiting: 2024800690 (850), 2018300267 (825), 2024700888 (816), 2018200171 (803), 2023300059 (790), 2024500745 (781), 2024100939 (775), 2023800535 (700), 2020200058 (650), 2021700394 (601), 2021300814 (575), 2023800866 (550), 2022800014 (500)
+2021500414 added to waiting list of ALC923.
+2019200620 added to waiting list of AST432.
+2022700760 added to waiting list of ALC601.
+2021700394 is on the waiting list of ARC971.
+ERROR
+Schedule of 2022300460 (Fatma Kalkan):
+- AST264 (Mon 09:00-09:50, AND): WAITING
+- ALC923 (Mon 14:30-15:20, ETILER): WAITING
+- ARC971 (Tue 09:00-09:50, KARE): WAITING
+- AST966 (Tue 11:00-11:50, AND): WAITING
+- ALC990 (Tue 12:00-13:00, ETA): WAITING
+- ALC601 (Wed 08:00-08:50, SARI_BINA): WAITING
+- ALC701 (Wed 13:00-13:50, ETA): WAITING
+2020700881 added to waiting list of AST966.

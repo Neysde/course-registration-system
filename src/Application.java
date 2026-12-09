@@ -1,7 +1,5 @@
-/**
- * one application of a student to a course
- * its score and time are never change even when it moves between lists
- */
+// one application of a student to a course
+// its score and time never change, even when it moves between lists
 public class Application {
 
     final Student student;

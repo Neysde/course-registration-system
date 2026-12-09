@@ -66,7 +66,7 @@ public class Main {
             if (line.isEmpty()) {
                 continue;
             }
-            String[] p = line.split(" "); // splitting on one space is faster than "\\s+"
+            String[] p = line.split(" "); // splitting on one space does not use a regex, so it is faster than "\\s+"
 
             String result;
             switch (p[0]) {
@@ -159,7 +159,7 @@ public class Main {
             return "Course " + code + " already exists.";
         }
         Course c = new Course(code, Integer.parseInt(capacity), parseHundredths(minGpa), day, start, end, building);
-        if (graph != null) {
+        if (currentPhase == 2) {
             c.buildingNode = graph.nodeId(building); // the building is only used in phase 2
         }
         courses.put(code, c); // add course hashtable and list
@@ -389,9 +389,6 @@ public class Main {
 
     // walking time between the buildings of two courses
     static int walkingTime(Course from, Course to) {
-        if (from.building.equals(to.building)) {
-            return 0;
-        }
         return graph.distance(from.buildingNode, to.buildingNode);
     }
 
@@ -424,7 +421,6 @@ public class Main {
             sb.append(apps[i].student.id).append(" (").append(apps[i].score).append(')');
         }
     }
-
 
     // keeps sortedStudents sorted by id.
     // only the students added since the last report are sorted, then merged with the old sorted part.

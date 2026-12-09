@@ -44,8 +44,7 @@ public class MergeSort {
         }
     }
 
-
-    //merges a[aLo, aHi) and b[bLo, bHi) into out starting at outPos. on ties the item from a comes first so the sort stays stable.
+    // merges a[aLo, aHi) and b[bLo, bHi) into out starting at outPos. on ties the item from a comes first so the sort stays stable.
     public static <T> void merge(T[] a, int aLo, int aHi, T[] b, int bLo, int bHi, T[] out, int outPos, Ordering<T> order) {
         int i = aLo;
         int j = bLo;

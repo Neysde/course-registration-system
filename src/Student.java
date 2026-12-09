@@ -1,9 +1,7 @@
 import java.util.ArrayList;
 
-/**
- * a student and its schedule
- * the schedule holds both enrolled and waiting applications and kept sorted by day and start time.
- */
+// a student and its schedule
+// the schedule holds both enrolled and waiting applications and is kept sorted by day and start time
 public class Student {
 
     final String id;
@@ -30,7 +28,7 @@ public class Student {
         int lo = 0;
         int hi = schedule.size();
         while (lo < hi) {
-            int mid = lo + (hi-lo)/2; // right shift 1 (to divide by 2) to prevent overflow
+            int mid = lo + (hi - lo) / 2; // middle of lo and hi, written this way to prevent overflow
             if (schedule.get(mid).course.weekStart <= weekTime) {
                 lo = mid + 1;
             } else {

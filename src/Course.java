@@ -1,6 +1,4 @@
-/**
- * a course which has one session each week, its students and its waiting list.
- */
+// a course which has one session each week, its students and its waiting list
 public class Course {
 
     // day names in order, their index will be used for sorting

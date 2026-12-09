@@ -1,4 +1,3 @@
-
 // a binary heap of applications which also supports removing any element.
 // as a max heap the strongest application is on top and as a min heap the weakest one is on top.
 // every application remembers its own index so removal does not need a search (O(1)).
@@ -30,7 +29,6 @@ public class ApplicationHeap {
         return strongestOnTop ? a.strongerThan(b) : b.strongerThan(a);
     }
 
-
     void add(Application app) {
         if (size == items.length) {
             Application[] bigger = new Application[size * 2];
@@ -45,7 +43,7 @@ public class ApplicationHeap {
         siftUp(size - 1);
     }
 
-    /** removes and returns the top application */
+    // removes and returns the top application
     Application poll() {
         if (size == 0) {
             return null;
@@ -55,7 +53,7 @@ public class ApplicationHeap {
         return top;
     }
 
-    /** removes the given application, it must be inside this heap */
+    // removes the given application, it must be inside this heap
     void remove(Application app) {
         int i = app.heapIndex;
         size--;
@@ -105,7 +103,7 @@ public class ApplicationHeap {
             if (!above(items[child], app)) { // (max heap, parent is stronger. min heap, parent is weaker. in these cases we exit the loop)
                 break;
             }
-            place(items[child], i); // put the selected child into parent's hole)
+            place(items[child], i); // put the selected child into parent's hole
             i = child;
         }
         place(app, i); // put the selected to be percolated down into the hole left

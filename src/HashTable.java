@@ -26,7 +26,7 @@ public class HashTable<V> {
 
     // spreads the bits of the string hash so that similar keys land in different slots
     private static int hash(String key) {
-        // polynomial hash. for each character, multiply the resultby 31 and add the character
+        // polynomial hash. for each character, multiply the result by 31 and add the character
         int h = 0;
         for (int i = 0; i < key.length(); i++) {
             h = 31 * h + key.charAt(i);

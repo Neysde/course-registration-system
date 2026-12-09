@@ -119,11 +119,11 @@ public class CampusGraph {
             cachedSources++; // we cached a source so increase it by 1
             return dist[b]; // return the dist[b] (this gives the b's shortest walking distance from a) from the latest created dist array we put in cache[a]
         }
-        // if the cache is full run a search that stops as soon as b is settled
+        // if the cache is full run a search that stops as soon as b is known
         return dijkstra(a, b, tempDist);
     }
 
-    //fills dist with the shortest walking times from source. if target is not -1 the search stops when target is settled and its distance is returned.
+    // fills dist with the shortest walking times from source. if target is not -1 the search stops when target is known and its distance is returned.
     private int dijkstra(int source, int target, int[] dist) {
         for (int v = 0; v < nodeCount; v++) { // every node starts unknown distance at inf
             dist[v] = INF;
@@ -147,6 +147,6 @@ public class CampusGraph {
                 }
             }
         }
-        return target < 0 ? 0 : dist[target]; // if target is -1 we do not have a proper target we used the dijkstra to fill the dist array for all nodes' shortest walking time to source
+        return target < 0 ? 0 : dist[target]; // a full run (target -1) only fills dist so 0 is not used, otherwise target was never reached and dist[target] is INF
     }
 }

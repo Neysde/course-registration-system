@@ -3,16 +3,11 @@ public class MergeSort {
 
     // sorts the whole array with the given order
     public static <T> void sort(T[] array, Ordering<T> order) {
-        sort(array, array.length, order);
-    }
-
-    // sorts the first n items of the array
-    public static <T> void sort(T[] array, int n, Ordering<T> order) {
-        if (n < 2) {
-            return;
+        if (array.length < 2) {
+            return; // nothing to sort
         }
-        T[] buffer = array.clone();
-        sortRange(array, buffer, 0, n, order);
+        T[] buffer = array.clone(); // extra space used while merging
+        sortRange(array, buffer, 0, array.length, order);
     }
 
     // sorts array[lo, hi) using buffer as extra space

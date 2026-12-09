@@ -35,8 +35,9 @@ public class CampusGraph {
     private int[][] cache; // cache[v] holds the distances from v, or null
     private int cachedSources;
 
-    // reused arrays for dijkstra so that each run does not allocate again
-    private long[] heap;
+    // reused for every dijkstra run so that each run does not allocate again
+    private DistanceHeap queue; // the unknown nodes that were reached, closest on top
+    private boolean[] known; // known[v] is true once the shortest distance to v is final
     private int[] tempDist;
 
     // returns the id of the node, or -1 if it is not on the map
@@ -89,7 +90,8 @@ public class CampusGraph {
         edges = null; // not needed any more
 
         cache = new int[nodeCount][];
-        heap = new long[2 * edgeCount + 2];
+        queue = new DistanceHeap(nodeCount);
+        known = new boolean[nodeCount];
         tempDist = new int[nodeCount];
     }
 
@@ -120,63 +122,29 @@ public class CampusGraph {
     }
 
     /**
-     * fills dist with the shortest walking times from source.
-     * if target is not -1 the search stops when target is settled and its distance is returned.
-     * heap entries pack the distance in the high 32 bits and the node in the low 32 bits.
+     * fills dist with the shortest walking times from source, as in the lecture's dijkstra with a binary heap.
+     * if target is not -1 the search stops when target becomes known and its distance is returned.
      */
     private int dijkstra(int source, int target, int[] dist) {
         for (int v = 0; v < nodeCount; v++) {
             dist[v] = INF;
+            known[v] = false;
         }
         dist[source] = 0;
-        int size = 0;
-        heap[size++] = ((long) 0 << 32) | source;
-        while (size > 0) {
-            // pop the smallest entry
-            long top = heap[0];
-            long last = heap[--size];
-            int i = 0;
-            while (true) {
-                int child = 2 * i + 1;
-                if (child >= size) {
-                    break;
-                }
-                if (child + 1 < size && heap[child + 1] < heap[child]) {
-                    child++;
-                }
-                if (heap[child] >= last) {
-                    break;
-                }
-                heap[i] = heap[child];
-                i = child;
-            }
-            heap[i] = last;
-
-            int d = (int) (top >>> 32);
-            int v = (int) top;
-            if (d > dist[v]) {
-                continue; // an old entry, a shorter one was already used
-            }
+        queue.start(dist);
+        queue.insertOrDecrease(source);
+        while (!queue.isEmpty()) {
+            int v = queue.deleteMin(); // the unknown node with the smallest distance
+            known[v] = true; // its distance is final now
             if (v == target) {
-                return d;
+                return dist[v];
             }
             for (int k = adjStart[v]; k < adjStart[v + 1]; k++) {
-                int u = adjTo[k];
-                int nd = d + adjW[k];
-                if (nd < dist[u]) {
-                    dist[u] = nd;
-                    // push the new entry and move it up
-                    long entry = ((long) nd << 32) | u;
-                    int j = size++;
-                    while (j > 0) {
-                        int parent = (j - 1) >>> 1;
-                        if (heap[parent] <= entry) {
-                            break;
-                        }
-                        heap[j] = heap[parent];
-                        j = parent;
-                    }
-                    heap[j] = entry;
+                int w = adjTo[k];
+                // relax the path v - w if it gives w a shorter distance
+                if (!known[w] && dist[v] + adjW[k] < dist[w]) {
+                    dist[w] = dist[v] + adjW[k];
+                    queue.insertOrDecrease(w); // decreaseKey, or insert if w was not reached before
                 }
             }
         }

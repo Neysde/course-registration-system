@@ -1,14 +1,12 @@
-/**
- * a stable merge sort written by hand, used for every sorted output.
- */
+// a stable merge sort
 public class MergeSort {
 
-    /** sorts the whole array with the given order */
+    // sorts the whole array with the given order
     public static <T> void sort(T[] array, Ordering<T> order) {
         sort(array, array.length, order);
     }
 
-    /** sorts the first n items of the array */
+    // sorts the first n items of the array
     public static <T> void sort(T[] array, int n, Ordering<T> order) {
         if (n < 2) {
             return;
@@ -17,13 +15,13 @@ public class MergeSort {
         sortRange(array, buffer, 0, n, order);
     }
 
-    /** sorts array[lo, hi) using buffer as extra space */
+    // sorts array[lo, hi) using buffer as extra space
     private static <T> void sortRange(T[] array, T[] buffer, int lo, int hi, Ordering<T> order) {
-        if (hi - lo <= 16) {
+        if (hi - lo <= 16) { // if array is small,
             insertionSort(array, lo, hi, order);
             return;
         }
-        int mid = (lo + hi) >>> 1;
+        int mid = lo + ((hi - lo) / 2); // prevents overflow
         sortRange(array, buffer, lo, mid, order);
         sortRange(array, buffer, mid, hi, order);
         // both halves are already in order, nothing to merge

@@ -1,21 +1,21 @@
 /**
- * a course with one weekly session, its enrolled students and its waiting list.
+ * a course which has one session each week, its students and its waiting list.
  */
 public class Course {
 
-    // day names in calendar order, their index is used for sorting
+    // day names in order, their index will be used for sorting
     static final String[] DAYS = {"Mon", "Tue", "Wed", "Thu", "Fri"};
 
     final String code;
-    final String department; // leading letters of the code
-    final int capacity;
+    final String department; // department code of the lecture (like CMPE)
+    final int capacity; // course capacity
     final int minGpa; // multiplied by 100 like the student gpa
     final String day;
-    final String startText; // times kept as given, for printing
+    final String startText; // course start time and end time texts written in input kept for printing
     final String endText;
-    final int start; // minutes from midnight
-    final int end;
-    final int weekStart; // start counted in minutes from monday 00:00, used to order a schedule
+    final int start; // minutes from midnight (00:00) (midnight-start time)
+    final int end; // (midnight-end time)
+    final int weekStart; // course start time counted in minutes from monday 00:00. used to order a schedule (can do a single comparison, normally need to compare days first)
     final String building;
     int buildingNode = -1; // node id of the building in the campus map (phase 2 only)
 
@@ -44,13 +44,13 @@ public class Course {
         this.department = code.substring(0, i);
     }
 
-    /** turns "HH:MM" into minutes from midnight */
+    // turns "HH:MM" into minutes from midnight
     static int parseTime(String text) {
         int colon = text.indexOf(':');
-        return Integer.parseInt(text.substring(0, colon)) * 60 + Integer.parseInt(text.substring(colon + 1));
+        return Integer.parseInt(text.substring(0, colon)) * 60 + Integer.parseInt(text.substring(colon + 1)); // converts hour into minutes than adds remaining minutes
     }
 
-    /** returns 0 for Mon up to 4 for Fri */
+    // returns 0 to 4 from Mon to Fri
     static int dayIndex(String day) {
         for (int i = 0; i < DAYS.length; i++) {
             if (DAYS[i].equals(day)) {

@@ -21,10 +21,10 @@ import java.util.ArrayList;
 public class Main {
 
     // all students and courses, found by id or code
-    static final HashTable<Student> students = new HashTable<>(1 << 16);
-    static final HashTable<Course> courses = new HashTable<>(1 << 12);
+    static final HashTable<Student> students = new HashTable<>(600000); // we set our expectations as max student given in description
+    static final HashTable<Course> courses = new HashTable<>(10000); // max courses given in description
 
-    // students and courses in the order they were added, used by the reports
+    // students and courses in the order they were added (used by the reports)
     static final ArrayList<Student> studentList = new ArrayList<>();
     static final ArrayList<Course> courseList = new ArrayList<>();
 
@@ -147,7 +147,7 @@ public class Main {
             return "Student " + id + " already exists.";
         }
         Student s = new Student(id, name, surname, department, Integer.parseInt(year), parseHundredths(gpa));
-        students.put(id, s);
+        students.put(id, s); // add student to hashtable and list
         studentList.add(s);
         return "Student " + name + " " + surname + " (" + id + ") added.";
     }
@@ -162,7 +162,7 @@ public class Main {
         if (graph != null) {
             c.buildingNode = graph.nodeId(building); // the building is only used in phase 2
         }
-        courses.put(code, c);
+        courses.put(code, c); // add course hashtable and list
         courseList.add(c);
         return "Course " + code + " added.";
     }
@@ -174,34 +174,36 @@ public class Main {
         if (s == null || c == null) {
             return "ERROR";
         }
-        String rejected = studentId + " rejected from " + courseCode + ": ";
+        String rejected = studentId + " rejected from " + courseCode + ": "; // rejection string (we append the reason after it)
 
-        // 1. already applied
+        // already applied
         if (s.findApplication(c) != null) {
             return rejected + "already applied.";
         }
-        // 2. gpa
+        // gpa
         if (s.gpa < c.minGpa) {
             return rejected + "insufficient GPA.";
         }
-        // find the sessions right before and right after c on the same day
+        // find the courses right before and right after our c on the same day
         int pos = s.countUpTo(c.weekStart);
-        Course prev = pos > 0 ? s.schedule.get(pos - 1).course : null;
-        Course next = pos < s.schedule.size() ? s.schedule.get(pos).course : null;
+        Course prev = pos > 0 ? s.schedule.get(pos - 1).course : null; // course right before
+        Course next = pos < s.schedule.size() ? s.schedule.get(pos).course : null; // course right after
+        // whether the prev and next courses in the same day? (if they are not in the same day we do not have to worry about their time conflicts)
         if (prev != null && !prev.day.equals(c.day)) {
             prev = null;
         }
         if (next != null && !next.day.equals(c.day)) {
             next = null;
         }
-        // 3. time conflict, the session before is checked first
+        // time conflict, the session before is checked first
         if (prev != null && prev.end > c.start) {
             return rejected + "time conflict with " + prev.code + ".";
         }
         if (next != null && c.end > next.start) {
             return rejected + "time conflict with " + next.code + ".";
         }
-        // 4. walking time between the neighbour sessions, phase 2 only
+
+        // walking time between the neighbour sessions for phase 2
         if (currentPhase == 2) {
             if (prev != null && walkingTime(prev, c) > c.start - prev.end) {
                 return rejected + "cannot reach on time.";
@@ -211,15 +213,16 @@ public class Main {
             }
         }
 
-        // the student is eligible, create the application
+        // student passed the checks it is eligible so create the application to the given course
         Application app = new Application(s, c, applicationClock++);
         s.addToSchedule(app);
 
+        // if course is not full
         if (c.enrolled.size() < c.capacity) {
             enroll(app);
             return studentId + " enrolled in " + courseCode + ".";
         }
-        // the course is full, try to take the seat of the weakest enrolled student
+        // if course is full try to take the seat of the student with least score
         Application weakest = c.enrolled.peek();
         if (app.strongerThan(weakest)) {
             c.enrolled.remove(weakest);
@@ -227,7 +230,7 @@ public class Main {
             enroll(app);
             return studentId + " enrolled in " + courseCode + ", " + weakest.student.id + " moved to waiting list.";
         }
-        putOnWaitingList(app);
+        putOnWaitingList(app); // if student cannot take the seat put it into waiting list
         return studentId + " added to waiting list of " + courseCode + ".";
     }
 
@@ -243,12 +246,12 @@ public class Main {
             return studentId + " is not registered or waiting for " + courseCode + ".";
         }
         s.removeFromSchedule(app);
-        if (!app.enrolled) {
+        if (!app.enrolled) { // if student is not in main list remove it from waiting list
             c.waiting.remove(app);
             return studentId + " removed from waiting list of " + courseCode + ".";
         }
         c.enrolled.remove(app);
-        if (c.waiting.isEmpty()) {
+        if (c.waiting.isEmpty()) { // we cannot put the strongest student in the waiting list to actual list since there is no student in waiting list
             return studentId + " dropped " + courseCode + ".";
         }
         // the strongest waiting student takes the free seat
@@ -261,11 +264,14 @@ public class Main {
         // TODO
         Student s = students.get(studentId);
         Course c = courses.get(courseCode);
-        // only a missing course is an error here, an unknown student simply has no application
+        // only a missing course is an error here. an unknown student simply prints has no application message
         if (c == null) {
             return "ERROR";
         }
-        Application app = s == null ? null : s.findApplication(c);
+        Application app = null;
+        if (s != null) {
+            app = s.findApplication(c); // find the application that student made
+        }
         if (app == null) {
             return studentId + " has no application for " + courseCode + ".";
         }
@@ -282,7 +288,7 @@ public class Main {
             return "ERROR";
         }
         StringBuilder sb = new StringBuilder();
-        sb.append("Schedule of ").append(s.id).append(" (").append(s.name).append(' ').append(s.surname).append("):");
+        sb.append("Schedule of ").append(s.id).append(" (").append(s.name).append(' ').append(s.surname).append("):"); // always printed part unless error
         if (s.schedule.isEmpty()) {
             return sb.append(" empty.").toString();
         }
@@ -303,42 +309,45 @@ public class Main {
             return "ERROR";
         }
         StringBuilder sb = new StringBuilder();
-        sb.append("Roster for ").append(c.code).append(" (").append(c.enrolled.size()).append('/').append(c.capacity)
-                .append("):\nEnrolled: ");
-        appendRoster(sb, c.enrolled.sortedStrongestFirst());
+        sb.append("Roster for ").append(c.code).append(" (").append(c.enrolled.size()).append('/').append(c.capacity).append("):\nEnrolled: "); // always printed part unless error
+        appendRoster(sb, c.enrolled.sortedStrongestFirst()); // we sort the heap, write every enrolled student (with id and score) then append to the output.
         sb.append("\nWaiting: ");
-        appendRoster(sb, c.waiting.sortedStrongestFirst());
+        appendRoster(sb, c.waiting.sortedStrongestFirst()); // similar logic with enrolled heap
         return sb.toString();
     }
 
     static String courseOccupancy() {
         // TODO
         Course[] list = new Course[courseList.size()];
-        for (int i = 0; i < list.length; i++) {
+        for (int i = 0; i < list.length; i++) { // copy the entries of courseList to list
             list[i] = courseList.get(i);
         }
-        // higher fill ratio first, compared with cross multiplication to stay exact
-        MergeSort.sort(list, (a, b) -> {
-            long left = (long) a.enrolled.size() * b.capacity;
-            long right = (long) b.enrolled.size() * a.capacity;
-            if (left != right) {
-                return left > right;
+        // higher fill ratio first compared with cross multiplication
+        MergeSort.sort(list, new Ordering<Course>() {
+            @Override
+            public boolean before(Course a, Course b) { // is a's ratio is bigger than b (if yes, a comes before b)
+                long left = (long) a.enrolled.size() * b.capacity;
+                long right = (long) b.enrolled.size() * a.capacity;
+                if (left != right) {
+                    return left > right;
+                }
+                return a.code.compareTo(b.code) < 0; // if ratios are equal ties are broken by course code in ascending order
             }
-            return a.code.compareTo(b.code) < 0;
         });
         StringBuilder sb = new StringBuilder("Course occupancy:");
-        for (Course c : list) {
+        for (Course c : list) { // append the output for each course from the sorted list
             sb.append("\n- ").append(c.code).append(": ").append(c.enrolled.size()).append('/').append(c.capacity)
                     .append(" (waiting: ").append(c.waiting.size()).append(')');
         }
         return sb.toString();
     }
 
+    // list all students sorted by id in ascending order
     static String studentRegistration() {
         // TODO
-        updateSortedStudents();
+        updateSortedStudents(); // sort the unsorted students first and update our sortedStudents array
         StringBuilder sb = new StringBuilder("Student registrations:");
-        for (int i = 0; i < sortedCount; i++) {
+        for (int i = 0; i < sortedCount; i++) { // get every student one by one check whether their schedule is empty, if empty put none, if not, iterate through its schedule and put its course and their status
             Student s = sortedStudents[i];
             sb.append("\n- ").append(s.id).append(": ");
             if (s.schedule.isEmpty()) {
@@ -356,6 +365,7 @@ public class Main {
         return sb.toString();
     }
 
+    // shortest walk from nodeA to nodeB
     static String route(int phase, String nodeA, String nodeB) {
         if (phase == 1) {
             return "ERROR";
@@ -370,20 +380,14 @@ public class Main {
         return "Shortest walk from " + nodeA + " to " + nodeB + " is " + d + " minutes.";
     }
 
-    // ------------------------------------------------------------------ helpers
+    // helper methods
 
-    /** turns a number with two decimals like "3.50" into an integer like 350, without using doubles */
+    // turns a number with two decimals (like 3.20 to 320)
     static int parseHundredths(String text) {
-        int dot = text.indexOf('.');
-        if (dot < 0) {
-            return Integer.parseInt(text) * 100;
-        }
-        int whole = dot == 0 ? 0 : Integer.parseInt(text.substring(0, dot));
-        String fraction = (text.substring(dot + 1) + "00").substring(0, 2);
-        return whole * 100 + Integer.parseInt(fraction);
+        return Integer.parseInt(text.replace(".", ""));
     }
 
-    /** walking time between the buildings of two courses */
+    // walking time between the buildings of two courses
     static int walkingTime(Course from, Course to) {
         if (from.building.equals(to.building)) {
             return 0;
@@ -391,11 +395,13 @@ public class Main {
         return graph.distance(from.buildingNode, to.buildingNode);
     }
 
+    // enrolls the student to that course
     static void enroll(Application app) {
         app.enrolled = true;
         app.course.enrolled.add(app);
     }
 
+    // puts the student to waiting list of that course
     static void putOnWaitingList(Application app) {
         app.enrolled = false;
         app.course.waiting.add(app);
@@ -405,7 +411,7 @@ public class Main {
         return app.enrolled ? "ENROLLED" : "WAITING";
     }
 
-    /** writes "id (score), id (score), ..." or "none" for an empty list */
+    // writes "id (score), id (score), ..." or "none" for an empty list
     static void appendRoster(StringBuilder sb, Application[] apps) {
         if (apps.length == 0) {
             sb.append("none");
@@ -419,24 +425,28 @@ public class Main {
         }
     }
 
-    /**
-     * keeps sortedStudents sorted by id.
-     * only the students added since the last report are sorted, then merged with the old sorted part.
-     */
+
+    // keeps sortedStudents sorted by id.
+    // only the students added since the last report are sorted, then merged with the old sorted part.
     static void updateSortedStudents() {
         int total = studentList.size();
         if (sortedCount == total) {
             return;
         }
-        Ordering<Student> byId = (a, b) -> a.id.compareTo(b.id) < 0;
+        Ordering<Student> byId = new Ordering<Student>() {
+            @Override
+            public boolean before(Student a, Student b) { // our compare function for students
+                return a.id.compareTo(b.id) < 0;
+            }
+        };
         int newCount = total - sortedCount;
-        Student[] fresh = new Student[newCount];
+        Student[] fresh = new Student[newCount]; // unsorted students
         for (int i = 0; i < newCount; i++) {
             fresh[i] = studentList.get(sortedCount + i);
         }
-        MergeSort.sort(fresh, byId);
-        Student[] merged = new Student[total];
-        MergeSort.merge(sortedStudents, 0, sortedCount, fresh, 0, newCount, merged, 0, byId);
+        MergeSort.sort(fresh, byId); // sort the unsorted students
+        Student[] merged = new Student[total]; // the array we merge previously sorted array and newly sorted array
+        MergeSort.merge(sortedStudents, 0, sortedCount, fresh, 0, newCount, merged, 0, byId); // merge the newly sorted ones with previously sorted array and put them into merged
         sortedStudents = merged;
         sortedCount = total;
     }

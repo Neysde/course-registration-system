@@ -23,7 +23,9 @@ public class MergeSort {
         if (!order.before(array[mid], array[mid - 1])) {
             return;
         }
-        System.arraycopy(array, lo, buffer, lo, hi - lo);
+        for (int i = lo; i < hi; i++) { // copy the range into the buffer, then merge it back into array
+            buffer[i] = array[i];
+        }
         merge(buffer, lo, mid, buffer, mid, hi, array, lo, order);
     }
 

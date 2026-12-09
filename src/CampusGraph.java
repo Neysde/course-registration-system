@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 // the campus map as an undirected weighted graph. walking times are found with dijkstra
 // and the results of some sources are cached because the same buildings are asked about again and again.
 public class CampusGraph {
@@ -9,11 +11,21 @@ public class CampusGraph {
     private final HashTable<Integer> nodeIds = new HashTable<>(); // name, id table we work with ids of that names.
     private int nodeCount;
 
+    // one path of the map: its two end nodes and its walking time
+    private static class Edge {
+        final int a;
+        final int b;
+        final int minutes;
+
+        Edge(int a, int b, int minutes) {
+            this.a = a;
+            this.b = b;
+            this.minutes = minutes;
+        }
+    }
+
     // edges collected while reading, every path is stored once
-    private int[] edgeA = new int[16];
-    private int[] edgeB = new int[16];
-    private int[] edgeW = new int[16];
-    private int edgeCount;
+    private ArrayList<Edge> edges = new ArrayList<>();
 
     // adjacency in compressed form. the neighbours of node v are at adjStart[v] .. adjStart[v + 1] - 1
     private int[] adjStart;
@@ -45,47 +57,36 @@ public class CampusGraph {
 
     // stores one undirected path
     void addPath(String a, String b, int minutes) {
-        if (edgeCount == edgeA.length) {
-            edgeA = grow(edgeA);
-            edgeB = grow(edgeB);
-            edgeW = grow(edgeW);
-        }
-        edgeA[edgeCount] = getOrCreate(a);
-        edgeB[edgeCount] = getOrCreate(b);
-        edgeW[edgeCount] = minutes;
-        edgeCount++;
-    }
-
-    // doubles the array size
-    private static int[] grow(int[] array) {
-        int[] bigger = new int[array.length * 2];
-        System.arraycopy(array, 0, bigger, 0, array.length);
-        return bigger;
+        edges.add(new Edge(getOrCreate(a), getOrCreate(b), minutes));
     }
 
     // builds the adjacency arrays, called once after all paths are read
     void build() {
+        int edgeCount = edges.size();
         adjStart = new int[nodeCount + 1];
         for (int e = 0; e < edgeCount; e++) {
-            adjStart[edgeA[e] + 1]++;
-            adjStart[edgeB[e] + 1]++;
+            Edge edge = edges.get(e);
+            adjStart[edge.a + 1]++;
+            adjStart[edge.b + 1]++;
         }
         for (int v = 0; v < nodeCount; v++) {
             adjStart[v + 1] += adjStart[v];
         }
         adjTo = new int[2 * edgeCount];
         adjW = new int[2 * edgeCount];
-        int[] next = new int[nodeCount];
-        System.arraycopy(adjStart, 0, next, 0, nodeCount);
-        for (int e = 0; e < edgeCount; e++) {
-            int a = edgeA[e];
-            int b = edgeB[e];
-            adjTo[next[a]] = b;
-            adjW[next[a]++] = edgeW[e];
-            adjTo[next[b]] = a;
-            adjW[next[b]++] = edgeW[e];
+        int[] next = new int[nodeCount]; // next free slot in the block of each node
+        for (int v = 0; v < nodeCount; v++) {
+            next[v] = adjStart[v];
         }
-        edgeA = edgeB = edgeW = null; // not needed any more
+        for (int e = 0; e < edgeCount; e++) {
+            Edge edge = edges.get(e);
+            // store the path at both ends, since it can be walked in both directions
+            adjTo[next[edge.a]] = edge.b;
+            adjW[next[edge.a]++] = edge.minutes;
+            adjTo[next[edge.b]] = edge.a;
+            adjW[next[edge.b]++] = edge.minutes;
+        }
+        edges = null; // not needed any more
 
         cache = new int[nodeCount][];
         heap = new long[2 * edgeCount + 2];

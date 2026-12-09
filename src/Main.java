@@ -66,7 +66,7 @@ public class Main {
             if (line.isEmpty()) {
                 continue;
             }
-            String[] p = line.split("\\s+");
+            String[] p = line.split(" "); // splitting on one space does not use a regex, so it is faster than "\\s+"
 
             String result;
             switch (p[0]) {
@@ -125,7 +125,7 @@ public class Main {
             if (line.isEmpty()) {
                 continue;
             }
-            String[] p = line.split("\\s+");
+            String[] p = line.split(" "); // splitting on one space does not use a regex, so it is faster than "\\s+"
             String nodeA = p[0];
             String nodeB = p[1];
             int minutes = Integer.parseInt(p[2]);

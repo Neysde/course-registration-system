@@ -6,7 +6,10 @@ public class MergeSort {
         if (array.length < 2) {
             return; // nothing to sort
         }
-        T[] buffer = array.clone(); // extra space used while merging
+        // extra space used while merging, it starts empty since sortRange copies each range into it before merging
+        // new T[n] is not allowed in java, so we make an Object array and use it as a T array
+        @SuppressWarnings("unchecked")
+        T[] buffer = (T[]) new Object[array.length];
         sortRange(array, buffer, 0, array.length, order);
     }
 

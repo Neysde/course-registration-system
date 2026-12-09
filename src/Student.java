@@ -30,7 +30,7 @@ public class Student {
         int lo = 0;
         int hi = schedule.size();
         while (lo < hi) {
-            int mid = (lo + hi) >>> 1; // right shift 1 (to divide by 2) to prevent overflow
+            int mid = lo + (hi-lo)/2; // right shift 1 (to divide by 2) to prevent overflow
             if (schedule.get(mid).course.weekStart <= weekTime) {
                 lo = mid + 1;
             } else {

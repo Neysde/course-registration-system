@@ -5,13 +5,13 @@ import java.util.ArrayList;
 public class CampusGraph {
 
     static final int INF = Integer.MAX_VALUE; // marker of unreachable
-    // at most this many distance arrays are kept in memory
+
     private static final int MAX_CACHED_SOURCES = 256; // how many results are saved
 
     private final HashTable<Integer> nodeIds = new HashTable<>(); // name, id table we work with ids of that names.
     private int nodeCount;
 
-    // one path of the map: its two end nodes and its walking time
+    // one path of the map. its two end nodes and its walking time
     private static class Edge {
         final int a;
         final int b;
@@ -24,15 +24,15 @@ public class CampusGraph {
         }
     }
 
-    // edges collected while reading, every path is stored once
+    // edges collected while reading. every path is stored once
     private ArrayList<Edge> edges = new ArrayList<>();
 
     // adjacency in compressed form. the neighbours of node v are at adjStart[v] .. adjStart[v + 1] - 1
-    private int[] adjStart;
+    private int[] adjStart; // keeps the index of where node v's adjacent vertices and that adjacent's walking time begins.
     private int[] adjTo;
     private int[] adjW;
 
-    private int[][] cache; // cache[v] holds the distances from v, or null
+    private int[][] cache; // cache[v] holds the distances from v or null
     private int cachedSources;
 
     // reused for every dijkstra run so that each run does not allocate again
@@ -65,29 +65,31 @@ public class CampusGraph {
     void build() {
         int edgeCount = edges.size();
         adjStart = new int[nodeCount + 1];
-        for (int e = 0; e < edgeCount; e++) {
+        for (int e = 0; e < edgeCount; e++) { // we shift by 1 since we want first node's adjacency index starting in 0
             Edge edge = edges.get(e);
             adjStart[edge.a + 1]++;
             adjStart[edge.b + 1]++;
         }
-        for (int v = 0; v < nodeCount; v++) {
+        for (int v = 0; v < nodeCount; v++) { // each entry becomes its own count plus everything before it
             adjStart[v + 1] += adjStart[v];
         }
-        adjTo = new int[2 * edgeCount];
+        adjTo = new int[2 * edgeCount]; // every path stored twice since graph is undirected
         adjW = new int[2 * edgeCount];
-        int[] next = new int[nodeCount]; // next free slot in the block of each node
+        int[] next = new int[nodeCount]; // next free slot in the block of each node (we need to keep this since node's neighbors come in the input in mixed with other node's neighbors)
         for (int v = 0; v < nodeCount; v++) {
             next[v] = adjStart[v];
         }
         for (int e = 0; e < edgeCount; e++) {
             Edge edge = edges.get(e);
-            // store the path at both ends, since it can be walked in both directions
-            adjTo[next[edge.a]] = edge.b;
-            adjW[next[edge.a]++] = edge.minutes;
+            // store the path at both ends since graph is undirected
+
+            adjTo[next[edge.a]] = edge.b;  // put the neighbor of the node into empty index of a's adjacency list
+            adjW[next[edge.a]++] = edge.minutes; // put the minute similar to a's adjacency weight list (then increase a's next since we filled that index)
+
+            // similar to b since graph is undirected
             adjTo[next[edge.b]] = edge.a;
             adjW[next[edge.b]++] = edge.minutes;
         }
-        edges = null; // not needed any more
 
         cache = new int[nodeCount][];
         queue = new DistanceHeap(nodeCount);
@@ -95,9 +97,9 @@ public class CampusGraph {
         tempDist = new int[nodeCount];
     }
 
-    /** walking time between two node ids, INF if one of them is missing or they are not connected */
+    // walking time between two node ids. INF if one of them is missing or they are not connected
     int distance(int a, int b) {
-        if (a < 0 || b < 0) {
+        if (a < 0 || b < 0) { // at least one node of them not exists
             return INF;
         }
         if (a == b) {
@@ -121,16 +123,14 @@ public class CampusGraph {
         return dijkstra(a, b, tempDist);
     }
 
-    /**
-     * fills dist with the shortest walking times from source, as in the lecture's dijkstra with a binary heap.
-     * if target is not -1 the search stops when target becomes known and its distance is returned.
-     */
+    //fills dist with the shortest walking times from source. if target is not -1 the search stops when target is settled and its distance is returned.
+    // heap entries pack the distance in the high 32 bits and the node in the low 32 bits.
     private int dijkstra(int source, int target, int[] dist) {
-        for (int v = 0; v < nodeCount; v++) {
+        for (int v = 0; v < nodeCount; v++) { // every node starts unknown distance at inf
             dist[v] = INF;
             known[v] = false;
         }
-        dist[source] = 0;
+        dist[source] = 0; // source is at distance 0
         queue.start(dist);
         queue.insertOrDecrease(source);
         while (!queue.isEmpty()) {

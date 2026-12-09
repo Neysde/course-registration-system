@@ -7,7 +7,6 @@ public class MergeSort {
             return; // nothing to sort
         }
         // extra space used while merging, it starts empty since sortRange copies each range into it before merging
-        // new T[n] is not allowed in java, so we make an Object array and use it as a T array
         @SuppressWarnings("unchecked")
         T[] buffer = (T[]) new Object[array.length];
         sortRange(array, buffer, 0, array.length, order);
@@ -22,7 +21,7 @@ public class MergeSort {
         int mid = lo + ((hi - lo) / 2); // prevents overflow
         sortRange(array, buffer, lo, mid, order);
         sortRange(array, buffer, mid, hi, order);
-        // both halves are already in order no need to merge (right array's biggest item is smaller than the left array's smaller item)
+        // right half's smallest item is not before left half's biggest item so both halves are already in order no need to merge
         if (!order.before(array[mid], array[mid - 1])) {
             return;
         }

@@ -1,6 +1,4 @@
 // min heap of node ids for dijkstra, ordered by the distance of each node.
-// it works like the binary heap in the lecture: deleteMin gives the closest node and
-// decreaseKey moves a node up after its distance got smaller.
 public class DistanceHeap {
 
     private final int[] nodes; // the heap array, it holds node ids
@@ -30,7 +28,7 @@ public class DistanceHeap {
         return size == 0;
     }
 
-    // adds node v, or moves it up if it is already in the heap and its distance got smaller
+    // adds node v or moves it up if it is already in the heap and its distance got smaller
     void insertOrDecrease(int v) {
         if (pos[v] == -1) {
             nodes[size] = v;
@@ -46,7 +44,7 @@ public class DistanceHeap {
         pos[min] = -1;
         size--;
         if (size > 0) {
-            place(nodes[size], 0); // the last node fills the root, then it moves down
+            place(nodes[size], 0); // the last node fills the root then we percolate it down
             percolateDown(0);
         }
         return min;

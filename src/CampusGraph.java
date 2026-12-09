@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 
 // the campus map as an undirected weighted graph. walking times are found with dijkstra
-// and the results of some sources are cached because the same buildings are asked about again and again.
+// and the results of some sources are cached because the same buildings are asked about again
 public class CampusGraph {
 
     static final int INF = Integer.MAX_VALUE; // marker of unreachable
@@ -40,7 +40,7 @@ public class CampusGraph {
     private boolean[] known; // known[v] is true once the shortest distance to v is final
     private int[] tempDist;
 
-    // returns the id of the node, or -1 if it is not on the map
+    // returns the id of the node or -1 if it is not on the map
     int nodeId(String name) {
         Integer id = nodeIds.get(name);
         return id == null ? -1 : id;
@@ -113,18 +113,17 @@ public class CampusGraph {
             return cache[b][a];
         }
         if (cachedSources < MAX_CACHED_SOURCES) {
-            int[] dist = new int[nodeCount];
-            dijkstra(a, -1, dist);
-            cache[a] = dist;
-            cachedSources++;
-            return dist[b];
+            int[] dist = new int[nodeCount]; // dist array stores the shortest walking time of nodes from the source
+            dijkstra(a, -1, dist); // we used the dijkstra to fill the dist array for all nodes' shortest walking time to source
+            cache[a] = dist; // we cached this source a's shortest walking distance for all nodes
+            cachedSources++; // we cached a source so increase it by 1
+            return dist[b]; // return the dist[b] (this gives the b's shortest walking distance from a) from the latest created dist array we put in cache[a]
         }
-        // the cache is full, run a search that stops as soon as b is settled
+        // if the cache is full run a search that stops as soon as b is settled
         return dijkstra(a, b, tempDist);
     }
 
     //fills dist with the shortest walking times from source. if target is not -1 the search stops when target is settled and its distance is returned.
-    // heap entries pack the distance in the high 32 bits and the node in the low 32 bits.
     private int dijkstra(int source, int target, int[] dist) {
         for (int v = 0; v < nodeCount; v++) { // every node starts unknown distance at inf
             dist[v] = INF;
@@ -132,22 +131,22 @@ public class CampusGraph {
         }
         dist[source] = 0; // source is at distance 0
         queue.start(dist);
-        queue.insertOrDecrease(source);
+        queue.insertOrDecrease(source); // puts the source into the queue
         while (!queue.isEmpty()) {
             int v = queue.deleteMin(); // the unknown node with the smallest distance
             known[v] = true; // its distance is final now
-            if (v == target) {
+            if (v == target) { // we reached the target
                 return dist[v];
             }
-            for (int k = adjStart[v]; k < adjStart[v + 1]; k++) {
+            for (int k = adjStart[v]; k < adjStart[v + 1]; k++) { // neighbors of v
                 int w = adjTo[k];
                 // relax the path v - w if it gives w a shorter distance
-                if (!known[w] && dist[v] + adjW[k] < dist[w]) {
-                    dist[w] = dist[v] + adjW[k];
-                    queue.insertOrDecrease(w); // decreaseKey, or insert if w was not reached before
+                if (!known[w] && dist[v] + adjW[k] < dist[w]) { // is walking from v to w better than the best distance found for w so far?
+                    dist[w] = dist[v] + adjW[k]; // if thats the case set dist[w] to walking from v
+                    queue.insertOrDecrease(w); // decrease key or insert if w was not reached before
                 }
             }
         }
-        return target < 0 ? 0 : dist[target];
+        return target < 0 ? 0 : dist[target]; // if target is -1 we do not have a proper target we used the dijkstra to fill the dist array for all nodes' shortest walking time to source
     }
 }

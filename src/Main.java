@@ -66,7 +66,7 @@ public class Main {
             if (line.isEmpty()) {
                 continue;
             }
-            String[] p = line.split(" "); // splitting on one space does not use a regex, so it is faster than "\\s+"
+            String[] p = line.split(" "); // splitting on one space is faster than "\\s+"
 
             String result;
             switch (p[0]) {

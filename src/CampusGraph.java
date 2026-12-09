@@ -1,15 +1,12 @@
-/**
- * the campus map as an undirected weighted graph.
- * walking times are found with dijkstra, and the results of some sources are cached
- * because the same buildings are asked about again and again.
- */
+// the campus map as an undirected weighted graph. walking times are found with dijkstra
+// and the results of some sources are cached because the same buildings are asked about again and again.
 public class CampusGraph {
 
-    static final int INF = Integer.MAX_VALUE;
+    static final int INF = Integer.MAX_VALUE; // marker of unreachable
     // at most this many distance arrays are kept in memory
-    private static final int MAX_CACHED_SOURCES = 256;
+    private static final int MAX_CACHED_SOURCES = 256; // how many results are saved
 
-    private final HashTable<Integer> nodeIds = new HashTable<>();
+    private final HashTable<Integer> nodeIds = new HashTable<>(); // name, id table we work with ids of that names.
     private int nodeCount;
 
     // edges collected while reading, every path is stored once
@@ -18,7 +15,7 @@ public class CampusGraph {
     private int[] edgeW = new int[16];
     private int edgeCount;
 
-    // adjacency in compressed form: the neighbours of node v are at adjStart[v] .. adjStart[v + 1] - 1
+    // adjacency in compressed form. the neighbours of node v are at adjStart[v] .. adjStart[v + 1] - 1
     private int[] adjStart;
     private int[] adjTo;
     private int[] adjW;
@@ -30,13 +27,13 @@ public class CampusGraph {
     private long[] heap;
     private int[] tempDist;
 
-    /** returns the id of the node, or -1 if it is not on the map */
+    // returns the id of the node, or -1 if it is not on the map
     int nodeId(String name) {
         Integer id = nodeIds.get(name);
         return id == null ? -1 : id;
     }
 
-    /** returns the id of the node, creating it if it is new */
+    // returns the id of the node, creating it if it is new
     private int getOrCreate(String name) {
         Integer id = nodeIds.get(name);
         if (id == null) {
@@ -46,7 +43,7 @@ public class CampusGraph {
         return id;
     }
 
-    /** stores one undirected path */
+    // stores one undirected path
     void addPath(String a, String b, int minutes) {
         if (edgeCount == edgeA.length) {
             edgeA = grow(edgeA);
@@ -59,13 +56,14 @@ public class CampusGraph {
         edgeCount++;
     }
 
+    // doubles the array size
     private static int[] grow(int[] array) {
         int[] bigger = new int[array.length * 2];
         System.arraycopy(array, 0, bigger, 0, array.length);
         return bigger;
     }
 
-    /** builds the adjacency arrays, called once after all paths are read */
+    // builds the adjacency arrays, called once after all paths are read
     void build() {
         adjStart = new int[nodeCount + 1];
         for (int e = 0; e < edgeCount; e++) {

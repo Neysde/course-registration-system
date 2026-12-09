@@ -12,14 +12,14 @@ public class MergeSort {
 
     // sorts array[lo, hi) using buffer as extra space
     private static <T> void sortRange(T[] array, T[] buffer, int lo, int hi, Ordering<T> order) {
-        if (hi - lo <= 16) { // if array is small,
+        if (hi - lo <= 16) { // if array is small, insertion sort is faster
             insertionSort(array, lo, hi, order);
             return;
         }
         int mid = lo + ((hi - lo) / 2); // prevents overflow
         sortRange(array, buffer, lo, mid, order);
         sortRange(array, buffer, mid, hi, order);
-        // both halves are already in order, nothing to merge
+        // both halves are already in order no need to merge (right array's biggest item is smaller than the left array's smaller item)
         if (!order.before(array[mid], array[mid - 1])) {
             return;
         }
@@ -27,7 +27,7 @@ public class MergeSort {
         merge(buffer, lo, mid, buffer, mid, hi, array, lo, order);
     }
 
-    /** small ranges are faster with insertion sort */
+    // insertion sort
     private static <T> void insertionSort(T[] array, int lo, int hi, Ordering<T> order) {
         for (int i = lo + 1; i < hi; i++) {
             T item = array[i];
@@ -40,12 +40,9 @@ public class MergeSort {
         }
     }
 
-    /**
-     * merges a[aLo, aHi) and b[bLo, bHi) into out starting at outPos.
-     * on ties the item from a comes first, so the sort stays stable.
-     */
-    public static <T> void merge(T[] a, int aLo, int aHi, T[] b, int bLo, int bHi, T[] out, int outPos,
-                                 Ordering<T> order) {
+
+    //merges a[aLo, aHi) and b[bLo, bHi) into out starting at outPos. on ties the item from a comes first so the sort stays stable.
+    public static <T> void merge(T[] a, int aLo, int aHi, T[] b, int bLo, int bHi, T[] out, int outPos, Ordering<T> order) {
         int i = aLo;
         int j = bLo;
         int k = outPos;
